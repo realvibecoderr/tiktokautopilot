@@ -14,8 +14,12 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import hashlib
 import json
+import os
 import random
+import re
+import ssl
 import subprocess
 import sys
 import tempfile
@@ -61,9 +65,22 @@ def probe_duration(path: Path) -> float:
 
 
 # ---------------------------------------------------------------- narration
+def _use_env_ca(edge_tts_module) -> None:
+    """edge-tts pins certifi's CA list; honor SSL_CERT_FILE (e.g. behind a
+    TLS-inspecting proxy such as the cloud sandbox) by swapping its context."""
+    cafile = os.environ.get("SSL_CERT_FILE")
+    if not cafile or not os.path.exists(cafile):
+        return
+    ctx = ssl.create_default_context(cafile=cafile)
+    import edge_tts.communicate as comm
+    if hasattr(comm, "SSL_CTX"):
+        comm.SSL_CTX = ctx
+
+
 async def _tts(text: str, voice: str, rate: str, mp3: Path) -> list[Word]:
     import edge_tts
 
+    _use_env_ca(edge_tts)
     words: list[Word] = []
     comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
     with open(mp3, "wb") as f:
@@ -118,28 +135,58 @@ def placeholder_image(prompt: str, path: Path, seed: int) -> None:
     img.save(path, quality=92)
 
 
-def fetch_image(prompt: str, path: Path, seed: int, offline: bool) -> None:
+# Pollinations free tier: 1 image per ~45 s per network. A key from
+# https://enter.pollinations.ai lifts the limit (env POLLINATIONS_API_KEY).
+POLL_KEY = os.environ.get("POLLINATIONS_API_KEY", "")
+MIN_INTERVAL = 0 if POLL_KEY else 46.0
+_last_request = 0.0
+
+
+def fetch_image(prompt: str, path: Path, seed: int, offline: bool,
+                cache_dir: Path | None = None) -> None:
+    global _last_request
     if offline:
         placeholder_image(prompt, path, seed)
         return
     full = f"{prompt}, {IMAGE_STYLE}"
+    cached = None
+    if cache_dir:
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        key = hashlib.md5(f"{full}|{seed}".encode()).hexdigest()
+        cached = cache_dir / f"{key}.jpg"
+        if cached.exists():
+            path.write_bytes(cached.read_bytes())
+            return
     url = (
         "https://image.pollinations.ai/prompt/" + urllib.parse.quote(full)
         + f"?width={W}&height={H}&seed={seed}&nologo=true&model=flux"
     )
-    for attempt in range(4):
+    headers = {"Authorization": f"Bearer {POLL_KEY}"} if POLL_KEY else {}
+    for attempt in range(60):  # the free limit is per network and may be shared
+        wait = _last_request + MIN_INTERVAL - time.time()
+        if wait > 0:
+            time.sleep(wait)
         try:
-            r = requests.get(url, timeout=180)
+            r = requests.get(url, headers=headers, timeout=180)
             if r.ok and r.headers.get("content-type", "").startswith("image"):
                 path.write_bytes(r.content)
                 img = Image.open(path).convert("RGB")
                 if img.size != (W, H):
                     img = _cover(img)
                 img.save(path, quality=92)
+                if cached:
+                    cached.write_bytes(path.read_bytes())
+                _last_request = time.time()
                 return
-        except requests.RequestException:
-            pass
-        time.sleep(5 * (attempt + 1))
+            m = re.search(r"Retry after (\d+)s", r.text)
+            if m:  # rate limited: wait exactly as long as asked
+                print(f"  . rate limited ({r.status_code}), retry in {m.group(1)}s")
+                time.sleep(int(m.group(1)) + 1)  # be first in line when it opens
+                continue
+            print(f"  ! image HTTP {r.status_code}: {r.text[:120]}")
+        except requests.RequestException as e:
+            print(f"  ! image request error: {e}")
+        time.sleep(min(5 * (attempt + 1), 30))
     print(f"  ! image failed, using placeholder: {prompt[:50]}")
     placeholder_image(prompt, path, seed)
 
@@ -235,7 +282,7 @@ def render(script_path: Path, out_dir: Path, offline: bool = False) -> Path:
     voice = script.get("voice", DEFAULT_VOICE)
     rate = script.get("rate", "+8%")
     out_dir.mkdir(parents=True, exist_ok=True)
-    seed_base = abs(hash(vid)) % 100000
+    seed_base = int(hashlib.md5(vid.encode()).hexdigest(), 16) % 100000  # stable across runs
 
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp)
@@ -244,7 +291,8 @@ def render(script_path: Path, out_dir: Path, offline: bool = False) -> Path:
             print(f"[{vid}] scene {i + 1}/{len(script['scenes'])}")
             wav, words, dur = narrate(scene["text"], voice, rate, work, i, offline)
             img = work / f"scene{i:02d}.jpg"
-            fetch_image(scene["image_prompt"], img, seed_base + i, offline)
+            fetch_image(scene["image_prompt"], img, seed_base + i, offline,
+                        out_dir / ".image-cache")
             clip = work / f"scene{i:02d}.mp4"
             scene_clip(img, wav, dur, clip, i)
             clips.append(clip)
