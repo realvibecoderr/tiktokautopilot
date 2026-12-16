@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-16-why-printer-ink-is-so-expensive",
+  "title": "Why printer ink costs more than champagne",
+  "hook_text": "INK COSTS MORE THAN CHAMPAGNE",
+  "caption": "Why your printer is cheap but the ink is not 🖨️ #money #economics",
+  "hashtags": [
+    "money",
+    "economics",
+    "printer",
+    "didyouknow",
+    "business"
+  ],
+  "scenes": [
+    {
+      "text": "Ounce for ounce, the ink in your printer can cost more than fancy champagne. And that is not an accident.",
+      "image_prompt": "drop of black ink falling into a crystal champagne glass, high speed photography, dark background"
+    },
+    {
+      "text": "Consumer Reports once measured inkjet ink at roughly thirteen to seventy five dollars per ounce. That is up to nine thousand six hundred dollars a gallon.",
+      "image_prompt": "tiny ink cartridge on a luxury jewelry display stand, spotlight, glass reflections"
+    },
+    {
+      "text": "Here is the secret. Printer companies often sell the printer itself cheaply, sometimes close to cost. The printer is not the product. It is the doorway.",
+      "image_prompt": "cheap home printer sitting alone on a desk with a glowing open door behind it, surreal"
+    },
+    {
+      "text": "This is called the razor and blades model. Give people the handle cheap, then earn your money on the blades they have to buy again and again.",
+      "image_prompt": "classic shaving razor surrounded by dozens of replacement blades arranged in a circle, studio light"
+    },
+    {
+      "text": "And the cartridges are made to keep you loyal. Many contain small chips that talk to the printer, and some printers reject cartridges from other brands.",
+      "image_prompt": "macro shot of a tiny electronic chip on a printer cartridge, glowing circuit lines, blue light"
+    },
+    {
+      "text": "But it gets worse. Some printers refuse to print at all when a single color cartridge is empty, even if you only want a black and white page.",
+      "image_prompt": "printer with a red warning light blinking in a dark office at night, frustrated mood"
+    },
+    {
+      "text": "The way out? Compare the cost per page before you buy, not the printer price. Refillable ink tank printers cost more up front, but often far less over time.",
+      "image_prompt": "modern printer with transparent ink tanks filled with colorful ink, clean bright desk"
+    },
+    {
+      "text": "So next time a printer looks like a bargain, remember: they are not selling you a printer. They are selling you a subscription to ink. Follow for more money secrets hiding in plain sight.",
+      "image_prompt": "printer on a pedestal with chains made of ink cartridges wrapped around it, dramatic cinematic light"
+    }
+  ]
+}
