@@ -93,6 +93,24 @@ async def _tts(text: str, voice: str, rate: str, mp3: Path) -> list[Word]:
     return words
 
 
+def _restore_punctuation(words: list[Word], text: str) -> list[Word]:
+    """edge-tts word boundaries drop punctuation; copy it back from the script
+    so caption groups break at sentence ends instead of running across them."""
+    tokens = text.split()
+    norm = lambda t: re.sub(r"[^a-z0-9]", "", t.lower())
+    ti = 0
+    for w in words:
+        key = norm(w.text)
+        for j in range(ti, min(ti + 3, len(tokens))):
+            if key and norm(tokens[j]).startswith(key):
+                trail = re.search(r"[.,?!:;]+$", tokens[j])
+                if trail and norm(tokens[j]) == key and not w.text.endswith(trail.group()):
+                    w.text += trail.group()
+                ti = j + 1
+                break
+    return words
+
+
 def narrate(text: str, voice: str, rate: str, workdir: Path, idx: int,
             offline: bool) -> tuple[Path, list[Word], float]:
     wav = workdir / f"scene{idx:02d}.wav"
@@ -113,6 +131,7 @@ def narrate(text: str, voice: str, rate: str, workdir: Path, idx: int,
             if attempt == 2:
                 raise
             time.sleep(3)
+    words = _restore_punctuation(words, text)
     # pad a short pause after each scene so cuts don't feel rushed
     run(["ffmpeg", "-y", "-i", str(mp3), "-af", "apad=pad_dur=0.25",
          "-ar", "44100", "-ac", "2", str(wav)])
