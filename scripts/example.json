@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-16-why-movie-popcorn-costs-so-much",
+  "title": "Why movie theater popcorn costs so much",
+  "hook_text": "YOUR $9 POPCORN COSTS 50 CENTS",
+  "caption": "The real reason cinema popcorn is so expensive 🍿 #money #economics",
+  "hashtags": ["money", "economics", "finance", "didyouknow", "business"],
+  "scenes": [
+    {"text": "That bucket of popcorn you just paid nine dollars for? It cost the theater about fifty cents to make. And they are not ripping you off by accident.",
+     "image_prompt": "giant overflowing bucket of popcorn in a dark movie theater lobby, glowing price tag"},
+    {"text": "Here is the secret. When a blockbuster comes out, the studio can take up to seventy percent of every ticket you buy in the first weeks. Sometimes even more.",
+     "image_prompt": "hollywood studio executive counting stacks of cinema tickets, golden light"},
+    {"text": "So the theater barely makes money on the movie itself. The film is just the bait that gets you through the door.",
+     "image_prompt": "fishing hook made of a film reel, cinematic dark background"},
+    {"text": "The real business is the snack counter. Popcorn has profit margins of around eighty to ninety percent, higher than almost anything else you can legally sell.",
+     "image_prompt": "busy cinema snack counter with neon lights and people buying popcorn"},
+    {"text": "And it is salty on purpose. Salty popcorn makes you thirsty, and soda is the second most profitable item in the building.",
+     "image_prompt": "close up of salt falling on popcorn next to a huge cold soda cup with condensation"},
+    {"text": "That is also why most theaters ban outside food. Without the snack counter, many of them simply could not survive.",
+     "image_prompt": "security guard at cinema entrance stopping a person with a bag of snacks, dramatic"},
+    {"text": "So next time you see that price, remember: you are not paying for popcorn. You are paying for the movie theater to exist. Follow for more money secrets hiding in plain sight.",
+     "image_prompt": "empty movie theater seats with a single popcorn bucket glowing on the screen light"}
+  ]
+}
