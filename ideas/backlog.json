@@ -12,8 +12,19 @@
       "title": "Why stores love when you forget your gift card",
       "hook": "STORES PROFIT FROM YOUR FORGOTTEN GIFT CARD",
       "angle": "Billions in gift card value is never redeemed every year; retailers book it as pure profit ('breakage'). Perfect right after Christmas.",
-      "beats": ["Gift cards are the top requested gift", "A chunk never gets spent", "Accountants call it breakage and count it as revenue", "Store gets your cash months early, interest-free", "People who do redeem usually overspend the card value", "Some US states make unclaimed balances go to the state", "Payoff: check your drawer, use them now"],
-      "sources": ["https://en.wikipedia.org/wiki/Gift_card", "https://en.wikipedia.org/wiki/Breakage_(accounting)"],
+      "beats": [
+        "Gift cards are the top requested gift",
+        "A chunk never gets spent",
+        "Accountants call it breakage and count it as revenue",
+        "Store gets your cash months early, interest-free",
+        "People who do redeem usually overspend the card value",
+        "Some US states make unclaimed balances go to the state",
+        "Payoff: check your drawer, use them now"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gift_card",
+        "https://en.wikipedia.org/wiki/Breakage_(accounting)"
+      ],
       "score": 9,
       "timely": true,
       "expires": "2027-01-20",
@@ -25,8 +36,17 @@
       "title": "Why gyms want you to never show up",
       "hook": "YOUR GYM WANTS YOU TO QUIT",
       "angle": "Budget gyms sell far more memberships than they have room for, betting most January sign-ups stop coming.",
-      "beats": ["January sign-up spike", "Gym capacity vs members sold", "Most members rarely attend", "Cheap monthly fee is designed to be forgotten", "Cancellation made hard on purpose (FTC click-to-cancel fights)", "Payoff: the inactive member is the best customer"],
-      "sources": ["https://en.wikipedia.org/wiki/Planet_Fitness"],
+      "beats": [
+        "January sign-up spike",
+        "Gym capacity vs members sold",
+        "Most members rarely attend",
+        "Cheap monthly fee is designed to be forgotten",
+        "Cancellation made hard on purpose (FTC click-to-cancel fights)",
+        "Payoff: the inactive member is the best customer"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Planet_Fitness"
+      ],
       "score": 9,
       "timely": true,
       "expires": "2027-01-31",
@@ -38,8 +58,19 @@
       "title": "Why IKEA makes you walk through a maze",
       "hook": "IKEA'S MAZE IS ON PURPOSE",
       "angle": "The one-way path, cheap hot dogs and the marketplace section are designed so you buy things you did not plan to buy (the Gruen effect).",
-      "beats": ["You came for one shelf", "One-way path through every room", "Showrooms make you imagine owning it", "Cheap food keeps you in the store longer", "Marketplace with small cheap items at the end", "Flat-pack: you do the work, they save on shipping", "Payoff: the maze is the product"],
-      "sources": ["https://en.wikipedia.org/wiki/Gruen_transfer", "https://en.wikipedia.org/wiki/IKEA"],
+      "beats": [
+        "You came for one shelf",
+        "One-way path through every room",
+        "Showrooms make you imagine owning it",
+        "Cheap food keeps you in the store longer",
+        "Marketplace with small cheap items at the end",
+        "Flat-pack: you do the work, they save on shipping",
+        "Payoff: the maze is the product"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gruen_transfer",
+        "https://en.wikipedia.org/wiki/IKEA"
+      ],
       "score": 8,
       "timely": false,
       "expires": null,
@@ -51,8 +82,17 @@
       "title": "Why Costco's hot dog has cost $1.50 since 1985",
       "hook": "THIS HOT DOG HASN'T CHANGED PRICE SINCE 1985",
       "angle": "Costco keeps the $1.50 hot dog combo as a loss leader; the real business is membership fees.",
-      "beats": ["$1.50 since 1985 despite inflation", "Founder reportedly said he'd kill you if you raised it", "Costco built its own hot dog plant", "Most profit comes from membership fees, not goods", "Cheap hot dog = reason to renew", "Payoff: you are paying for the club, not the hot dog"],
-      "sources": ["https://en.wikipedia.org/wiki/Costco"],
+      "beats": [
+        "$1.50 since 1985 despite inflation",
+        "Founder reportedly said he'd kill you if you raised it",
+        "Costco built its own hot dog plant",
+        "Most profit comes from membership fees, not goods",
+        "Cheap hot dog = reason to renew",
+        "Payoff: you are paying for the club, not the hot dog"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Costco"
+      ],
       "score": 8,
       "timely": false,
       "expires": null,
@@ -64,8 +104,17 @@
       "title": "The billion dollar business of failed New Year's resolutions",
       "hook": "COMPANIES BET ON YOU GIVING UP",
       "angle": "Diet apps, gyms and language apps time their biggest ad spend for January because most resolutions fail within weeks.",
-      "beats": ["January is peak sign-up month", "Most resolutions are abandoned within weeks", "Annual plans paid upfront", "Ads are cheapest to convert in January", "'Quitters day' in mid-January", "Payoff: the business model is built on quitting"],
-      "sources": ["https://en.wikipedia.org/wiki/New_Year%27s_resolution"],
+      "beats": [
+        "January is peak sign-up month",
+        "Most resolutions are abandoned within weeks",
+        "Annual plans paid upfront",
+        "Ads are cheapest to convert in January",
+        "'Quitters day' in mid-January",
+        "Payoff: the business model is built on quitting"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_Year%27s_resolution"
+      ],
       "score": 7,
       "timely": true,
       "expires": "2027-01-20",
@@ -77,8 +126,18 @@
       "title": "Airlines make more money from miles than from flying",
       "hook": "AIRLINES ARE SECRETLY BANKS",
       "angle": "Airlines sell miles to credit card banks for billions; during 2020 loyalty programs were valued higher than the airlines themselves.",
-      "beats": ["You think airlines sell seats", "They sell miles to banks", "Credit card partnerships worth billions per year", "2020: United and Delta borrowed against their loyalty programs", "Airlines can devalue miles anytime, like printing money", "Payoff: the plane is a marketing tool for a bank"],
-      "sources": ["https://en.wikipedia.org/wiki/MileagePlus", "https://en.wikipedia.org/wiki/Frequent-flyer_program"],
+      "beats": [
+        "You think airlines sell seats",
+        "They sell miles to banks",
+        "Credit card partnerships worth billions per year",
+        "2020: United and Delta borrowed against their loyalty programs",
+        "Airlines can devalue miles anytime, like printing money",
+        "Payoff: the plane is a marketing tool for a bank"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MileagePlus",
+        "https://en.wikipedia.org/wiki/Frequent-flyer_program"
+      ],
       "score": 9,
       "timely": false,
       "expires": null,
@@ -90,8 +149,17 @@
       "title": "Why prices end in .99",
       "hook": "$9.99 IS A TRICK ON YOUR BRAIN",
       "angle": "Charm pricing: the left-digit effect makes $9.99 feel much cheaper than $10. History plus the psychology.",
-      "beats": ["Everything ends in 99", "Left-digit effect explained", "Theory: forced cashiers to open register, recording sale", "Studies show sales lift", "Luxury brands avoid .99 on purpose", "Payoff: round the price up in your head"],
-      "sources": ["https://en.wikipedia.org/wiki/Psychological_pricing"],
+      "beats": [
+        "Everything ends in 99",
+        "Left-digit effect explained",
+        "Theory: forced cashiers to open register, recording sale",
+        "Studies show sales lift",
+        "Luxury brands avoid .99 on purpose",
+        "Payoff: round the price up in your head"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Psychological_pricing"
+      ],
       "score": 7,
       "timely": false,
       "expires": null,
@@ -103,8 +171,16 @@
       "title": "Why the hotel minibar costs so much",
       "hook": "THAT $8 WATER IS A SENSOR TRAP",
       "angle": "Many minibars have weight sensors that charge you the moment you lift an item, and the markup pays for staff restocking.",
-      "beats": ["$8 for a small water", "Weight sensors bill you on lift", "Restocking costs staff time", "Many hotels are removing minibars", "Payoff: convenience tax"],
-      "sources": ["https://en.wikipedia.org/wiki/Minibar"],
+      "beats": [
+        "$8 for a small water",
+        "Weight sensors bill you on lift",
+        "Restocking costs staff time",
+        "Many hotels are removing minibars",
+        "Payoff: convenience tax"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minibar"
+      ],
       "score": 6,
       "timely": false,
       "expires": null,
@@ -116,8 +192,18 @@
       "title": "Monopoly was invented to warn you about monopolies",
       "hook": "MONOPOLY WAS MADE TO HATE LANDLORDS",
       "angle": "Lizzie Magie's 1904 Landlord's Game was a critique of landlords; a man sold a copy to Parker Brothers and got rich. Good family-game season topic.",
-      "beats": ["Christmas board game night", "1904: Lizzie Magie patents The Landlord's Game", "Two rule sets: one shows monopoly ruins everyone", "Charles Darrow sells a version to Parker Brothers in 1935", "Magie got $500", "Payoff: the game teaches the opposite of what it was meant to"],
-      "sources": ["https://en.wikipedia.org/wiki/The_Landlord%27s_Game", "https://en.wikipedia.org/wiki/Lizzie_Magie"],
+      "beats": [
+        "Christmas board game night",
+        "1904: Lizzie Magie patents The Landlord's Game",
+        "Two rule sets: one shows monopoly ruins everyone",
+        "Charles Darrow sells a version to Parker Brothers in 1935",
+        "Magie got $500",
+        "Payoff: the game teaches the opposite of what it was meant to"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Landlord%27s_Game",
+        "https://en.wikipedia.org/wiki/Lizzie_Magie"
+      ],
       "score": 8,
       "timely": true,
       "expires": "2027-01-05",
@@ -129,16 +215,50 @@
       "title": "Who really pays for free shipping",
       "hook": "FREE SHIPPING IS NEVER FREE",
       "angle": "Free-shipping thresholds make you add items you did not need; the cost is built into prices. Timely with holiday shopping and returns.",
-      "beats": ["Peak online shopping season", "Thresholds push basket size up", "Shipping cost hidden in item price", "Returns are so costly many get liquidated or binned", "Amazon Prime turned it into a subscription", "Payoff: the threshold is the product"],
-      "sources": ["https://en.wikipedia.org/wiki/Free_shipping"],
+      "beats": [
+        "Peak online shopping season",
+        "Thresholds push basket size up",
+        "Shipping cost hidden in item price",
+        "Returns are so costly many get liquidated or binned",
+        "Amazon Prime turned it into a subscription",
+        "Payoff: the threshold is the product"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Free_shipping"
+      ],
       "score": 7,
       "timely": true,
       "expires": "2027-01-15",
       "status": "new",
       "added_at": "2026-12-19"
+    },
+    {
+      "id": "2026-12-19-why-milk-is-at-the-back",
+      "title": "Why the milk is always at the back of the store",
+      "status": "used",
+      "video_id": "2026-12-19-why-milk-is-at-the-back",
+      "added_at": "2026-12-19",
+      "source": "daily video run"
+    },
+    {
+      "id": "2026-12-19-why-airlines-sell-more-seats",
+      "title": "Why airlines sell more tickets than seats",
+      "status": "used",
+      "video_id": "2026-12-19-why-airlines-sell-more-seats",
+      "added_at": "2026-12-19",
+      "source": "daily video run"
     }
   ],
   "formats": [
+    {
+      "name": "Would you eat this at Grandma's?",
+      "status": "in_test",
+      "suggested_by": "Master (2026-12-19)",
+      "why": "Minimal white screen, two dishes per round, calm voice names them. Low effort to watch, invites comments (score, 'my grandma made this'), endless supply of dishes. Cheap: only free images + edge-tts.",
+      "example": "scripts/grandma/2026-12-19-grandma-round-1.json",
+      "pipeline_needs": "Done: autopilot/grandma.py. Script JSON = intro, outro, 10 dish pairs. Images cached per dish in cache/dishes/.",
+      "idea_rules": "Scout adds new pair lists to 'grandma_rounds': 10 pairs, each one 'questionable' retro dish vs one comfort dish, no repeats across rounds; themes possible (Christmas, German Oma, 70s party food, school lunch)."
+    },
     {
       "name": "Price-reveal countdown",
       "why": "Same voice+images pipeline, but structured as 'guess the real cost' with a number reveal at the end; strong retention because viewers wait for the answer.",
@@ -151,5 +271,6 @@
       "example": null,
       "pipeline_needs": "Only the script writer: add 'Part N' to hook_text and caption."
     }
-  ]
+  ],
+  "grandma_rounds": []
 }

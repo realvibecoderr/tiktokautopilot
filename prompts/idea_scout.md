@@ -34,10 +34,16 @@ other runs write to it too.
 4. If you find a promising new low-cost format, add it to `formats` (name,
    why it works, example link, what our pipeline would need). Do not change
    the pipeline yourself.
-5. Housekeeping: set `status: "stale"` on new ideas past `expires`. Never
+5. Format "Would you eat this at Grandma's?" (see `formats`): add 1-2 new
+   rounds to `grandma_rounds`, each `{"id", "theme", "pairs": [[dish, dish] x10],
+   "status": "new", "added_at"}`. Each pair = one questionable retro dish vs one
+   comfort dish, named so an image model can draw it. Never reuse a dish from
+   an earlier round. Rotate themes (holidays, German/Polish/Italian grandma,
+   70s party food, school lunch, war-time recipes).
+6. Housekeeping: set `status: "stale"` on new ideas past `expires`. Never
    delete entries and never touch entries with status `used` or `in_progress`
    (the video run sets those).
-6. Write the file back (valid JSON, 2-space indent), update `updated_at`, and
+7. Write the file back (valid JSON, 2-space indent), update `updated_at`, and
    append a short line to `ideas/scout_log.md`: date, how many ideas added,
    top pick.
 
