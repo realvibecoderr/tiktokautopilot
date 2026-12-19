@@ -9,9 +9,10 @@ python -m autopilot.render scripts/example.json --offline  # pipeline test, no n
 ```
 
 Needs ffmpeg with libass. Network hosts: `speech.platform.bing.com` (voice),
-`image.pollinations.ai` (images). Pollinations free tier allows one image per
-~45 s, so a video with 8 scenes takes about 6 minutes; set `POLLINATIONS_API_KEY`
-to lift the limit. Fetched images are cached in `output/.image-cache/`.
+`api.bfl.ai` + `*.bfl.ai` (FLUX 3.1 Fast images, key in header `x-key` or env
+`BFL_API_KEY`), `image.pollinations.ai` (free fallback when FLUX has no key or
+credit; one image per ~45 s, `POLLINATIONS_API_KEY` lifts the limit).
+`IMAGE_PROVIDER=pollinations` skips FLUX. Fetched images are cached in `output/.image-cache/`.
 
 Output: `output/<id>.mp4` plus `output/<id>.json` (caption, hashtags, duration,
 whether it is long enough for Creator Rewards).
