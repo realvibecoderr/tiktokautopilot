@@ -1,8 +1,8 @@
 # Daily autopilot run (at least 2 videos per day)
 
 Run this once per day. Goal: at least two finished, monetizable videos
-(65-90 s) for the finance/economics explainer account, delivered where Master
-can post them. Do it all without asking questions; report the result at the end.
+(65-90 s) for the finance/economics explainer account, posted to TikTok
+automatically. Do it all without asking questions; report the result at the end.
 
 ## 1. Get the latest code
 
@@ -58,8 +58,18 @@ images or captions.
 - If the Mac is reachable (`device_commit_files`), also copy them to
   `/Users/lenn.art/Movies/TikTok-Videos/<YYYY-MM-DD>/`.
 - Commit the new scripts (not the MP4s) and push your branch.
-- Posting: automatic posting via Buffer is not set up yet (no login in the
-  browser, no API host). Once it is, post each video as soon as it is ready.
+- Posting (automatic, via the Buffer API): once both videos passed the
+  checks, run
+  `python -m autopilot.post output/<id1>.json output/<id2>.json`
+  It uploads each MP4 to Buffer and schedules it on the TikTok channel with
+  caption, hashtags and the AI-generated label: video 1 at 18:00, video 2 at
+  21:00 (Berlin; a time already past is posted right away). The key is a
+  network secret on the cloud environment (api.buffer.com and
+  uploads.buffer.com), so nothing has to be exported. If posting fails with
+  401/403, say in the report that the Buffer key is missing or invalid; the
+  files are still delivered. Never post a video twice: write the returned
+  post ids into `posted.json` in the day's videos folder and skip ids already
+  listed there.
 
 ## 5. Report
 

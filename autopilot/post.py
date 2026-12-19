@@ -1,0 +1,155 @@
+"""Post rendered videos to TikTok through the Buffer API.
+
+Usage:
+    python -m autopilot.post output/<id>.json [output/<id2>.json ...] [--times 18:00,21:00] [--now]
+
+Each JSON is the metadata file that autopilot.render writes next to the MP4.
+The video is uploaded to Buffer's upload service, then a TikTok post is
+created with the caption, the hashtags and the "AI-generated" disclosure.
+
+Posts are spread over the day: the n-th video goes out at the n-th time of
+--times (Europe/Berlin). A time that has already passed today is posted now,
+or with --now everything is posted at once.
+
+The API key comes from BUFFER_API_KEY. In the cloud environment it is stored
+as a network secret for api.buffer.com and uploads.buffer.com, so the proxy
+adds the real Authorization header and the placeholder below is replaced.
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import datetime as dt
+import json
+import os
+import sys
+import time
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import requests
+
+API = "https://api.buffer.com"
+UPLOADS = "https://uploads.buffer.com/uploads"
+TZ = ZoneInfo("Europe/Berlin")
+DEFAULT_TIMES = "18:00,21:00"
+
+
+def _key() -> str:
+    return os.environ.get("BUFFER_API_KEY") or "placeholder-replaced-by-proxy"
+
+
+def _headers(extra: dict | None = None) -> dict:
+    h = {"Authorization": f"Bearer {_key()}"}
+    h.update(extra or {})
+    return h
+
+
+def gql(query: str, variables: dict | None = None) -> dict:
+    r = requests.post(API, json={"query": query, "variables": variables or {}},
+                      headers=_headers(), timeout=60)
+    r.raise_for_status()
+    body = r.json()
+    if body.get("errors"):
+        raise RuntimeError(f"Buffer API error: {body['errors']}")
+    return body["data"]
+
+
+def tiktok_channel() -> tuple[str, str]:
+    """Returns (organization id, TikTok channel id)."""
+    orgs = gql("{ account { organizations { id } } }")["account"]["organizations"]
+    for org in orgs:
+        chans = gql("query($o: OrganizationId!){ channels(input:{organizationId:$o}) { id service } }",
+                    {"o": org["id"]})["channels"]
+        for ch in chans:
+            if ch["service"] == "tiktok":
+                return org["id"], ch["id"]
+    raise RuntimeError("No TikTok channel connected in Buffer")
+
+
+def upload_video(path: Path, org_id: str) -> str:
+    def b64(s: str) -> str:
+        return base64.b64encode(s.encode()).decode()
+
+    data = path.read_bytes()
+    headers = _headers({
+        "Tus-Resumable": "1.0.0",
+        "Content-Type": "application/offset+octet-stream",
+        "Upload-Length": str(len(data)),
+        "Upload-Metadata": f"filename {b64(path.name)},organizationId {b64(org_id)}",
+    })
+    for attempt in range(4):
+        r = requests.post(UPLOADS, data=data, headers=headers, timeout=600)
+        if r.status_code in (200, 201):
+            return r.json()["id"]
+        if r.status_code in (429, 502, 503, 504):
+            time.sleep(int(r.headers.get("Retry-After", 30)))
+            continue
+        break
+    raise RuntimeError(f"Upload failed ({r.status_code}): {r.text[:300]}")
+
+
+def caption_text(meta: dict) -> str:
+    caption = meta.get("caption", "").strip()
+    tags = [f"#{h}" for h in meta.get("hashtags", []) if f"#{h}" not in caption]
+    return " ".join([caption, *tags]).strip()
+
+
+CREATE = """mutation($input: CreatePostInput!){ createPost(input:$input){
+  ... on PostActionSuccess { post { id status dueAt } }
+  ... on MutationError { message } } }"""
+
+
+def create_post(channel_id: str, asset_id: str, text: str, due: dt.datetime | None) -> dict:
+    inp = {
+        "channelId": channel_id,
+        "text": text,
+        "schedulingType": "automatic",
+        "mode": "customScheduled" if due else "shareNow",
+        "aiAssisted": True,
+        "assets": [{"video": {"id": asset_id, "metadata": {"thumbnailOffset": 1500}}}],
+        "metadata": {"tiktok": {"isAiGenerated": True}},
+    }
+    if due:
+        inp["dueAt"] = due.astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z")
+    res = gql(CREATE, {"input": inp})["createPost"]
+    if "post" not in res:
+        raise RuntimeError(f"createPost failed: {res.get('message')}")
+    return res["post"]
+
+
+def slot(times: list[str], i: int) -> dt.datetime | None:
+    """The i-th posting time today (Berlin); None means post now."""
+    if i >= len(times):
+        return None
+    h, m = map(int, times[i].split(":"))
+    now = dt.datetime.now(TZ)
+    t = now.replace(hour=h, minute=m, second=0, microsecond=0)
+    return t if t > now + dt.timedelta(minutes=5) else None
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("meta", nargs="+", help="metadata JSON(s) written by autopilot.render")
+    ap.add_argument("--times", default=DEFAULT_TIMES, help="Berlin times, comma separated")
+    ap.add_argument("--now", action="store_true", help="post everything immediately")
+    args = ap.parse_args()
+
+    times = [] if args.now else [t.strip() for t in args.times.split(",") if t.strip()]
+    org_id, channel_id = tiktok_channel()
+    results = []
+    for i, mpath in enumerate(args.meta):
+        mpath = Path(mpath)
+        meta = json.loads(mpath.read_text())
+        video = mpath.parent / meta.get("file", mpath.with_suffix(".mp4").name)
+        asset = upload_video(video, org_id)
+        post = create_post(channel_id, asset, caption_text(meta), slot(times, i))
+        results.append({"id": meta.get("id"), "post_id": post["id"],
+                        "status": post["status"], "dueAt": post.get("dueAt")})
+        print(json.dumps(results[-1]), flush=True)
+    if not results:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
