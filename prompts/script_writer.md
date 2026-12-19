@@ -8,7 +8,8 @@ models, money history, everyday economics). English. No investment advice, no
 unsure, research it on the web first or drop it.
 
 Rules that decide whether TikTok pays out:
-- Spoken text 190-230 words, so the video lands between 65 and 90 seconds.
+- Spoken text 215-250 words, so the video lands between 65 and 90 seconds
+  (the voice is fast: 203 words gave only 60.6 s).
   Under 61 seconds earns nothing.
 - Scene 1 is the hook: a surprising, concrete claim in the first sentence.
   No intro, no "hey guys".

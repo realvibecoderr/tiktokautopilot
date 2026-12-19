@@ -3,23 +3,45 @@
   "title": "Why the milk is always at the back of the store",
   "hook_text": "THE MILK IS HIDING ON PURPOSE",
   "caption": "Why supermarkets make you walk to the back for milk 🥛 #money #economics #grocery #didyouknow #business",
-  "hashtags": ["money", "economics", "grocery", "didyouknow", "business"],
+  "hashtags": [
+    "money",
+    "economics",
+    "grocery",
+    "didyouknow",
+    "business"
+  ],
   "scenes": [
-    {"text": "You walk into a supermarket for one thing. Milk. And somehow you walk out with a full bag and a receipt twice as long as you planned.",
-     "image_prompt": "shopper leaving a bright supermarket at night carrying an overflowing paper grocery bag, cinematic"},
-    {"text": "That is not an accident. Look where the milk is. In almost every store, it sits in the far back corner.",
-     "image_prompt": "long empty supermarket aisle with glowing refrigerated milk shelves far away at the end, symmetrical perspective"},
-    {"text": "Part of the reason is practical. Milk has to go straight from the delivery trucks into the big coolers, and the loading docks are in the back.",
-     "image_prompt": "refrigerated delivery truck at a supermarket loading dock at dawn, workers unloading crates of milk"},
-    {"text": "But stores also know something about you. Milk, eggs and bread are what people buy most often. So the trip to get them is planned like a tour.",
-     "image_prompt": "overhead view of a supermarket floor plan with a winding glowing path through the aisles, blueprint style"},
-    {"text": "Here is the trick. The more of the store you see, the more you buy. Retail researchers call it impulse buying, and stores are designed to trigger it.",
-     "image_prompt": "hand reaching for colorful snacks on an end-of-aisle display, warm spotlight, shallow depth of field"},
-    {"text": "That is why candy waits at the checkout, why the produce at the entrance looks so fresh, and why the layout keeps changing, so you have to search.",
-     "image_prompt": "supermarket checkout lane lined with candy and gum, soft neon light, cinematic"},
-    {"text": "And it works. A large share of what ends up in shopping carts was never on the list.",
-     "image_prompt": "crumpled handwritten shopping list lying in a full shopping cart, dramatic lighting"},
-    {"text": "So next time you only need milk, walk straight there and straight back. Your wallet will notice. Follow for more money tricks hiding in plain sight.",
-     "image_prompt": "single carton of milk on a supermarket conveyor belt, empty store, moody cinematic light"}
+    {
+      "text": "You walk into a supermarket for one thing. Milk. And somehow you walk out with a full bag and a receipt twice as long as you planned.",
+      "image_prompt": "shopper leaving a bright supermarket at night carrying an overflowing paper grocery bag, cinematic"
+    },
+    {
+      "text": "That is not an accident. Look where the milk is. In almost every store, it sits in the far back corner.",
+      "image_prompt": "long empty supermarket aisle with glowing refrigerated milk shelves far away at the end, symmetrical perspective"
+    },
+    {
+      "text": "Part of the reason is practical. Milk has to go straight from the delivery trucks into the big coolers, and the loading docks are in the back.",
+      "image_prompt": "refrigerated delivery truck at a supermarket loading dock at dawn, workers unloading crates of milk"
+    },
+    {
+      "text": "But stores also know something about you. Milk, eggs and bread are what people buy most often. So the trip to get them is planned like a tour. Every quick trip for milk takes you past hundreds of other products first.",
+      "image_prompt": "overhead view of a supermarket floor plan with a winding glowing path through the aisles, blueprint style"
+    },
+    {
+      "text": "Here is the trick. The longer you walk and the more of the store you see, the more you buy. Retail researchers call it impulse buying, and stores are designed to trigger it.",
+      "image_prompt": "hand reaching for colorful snacks on an end-of-aisle display, warm spotlight, shallow depth of field"
+    },
+    {
+      "text": "That is why candy waits at the checkout, why the produce at the entrance looks so fresh, and why the layout keeps changing, so you have to search.",
+      "image_prompt": "supermarket checkout lane lined with candy and gum, soft neon light, cinematic"
+    },
+    {
+      "text": "And it works. A large share of what ends up in shopping carts was never on the list. And those extra items are often the ones with the highest profit margins, like snacks, drinks and ready meals.",
+      "image_prompt": "crumpled handwritten shopping list lying in a full shopping cart, dramatic lighting"
+    },
+    {
+      "text": "So next time you only need milk, walk straight there and straight back. Your wallet will notice. Follow for more money tricks hiding in plain sight.",
+      "image_prompt": "single carton of milk on a supermarket conveyor belt, empty store, moody cinematic light"
+    }
   ]
 }

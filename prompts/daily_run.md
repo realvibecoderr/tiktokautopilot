@@ -36,7 +36,7 @@ Then: `pip install -r requirements.txt` and
 ## 3. Write and render
 
 Write `scripts/<YYYY-MM-DD>-<slug>.json` for each video (schema:
-`scripts/example.json`), check 190-230 spoken words, then render:
+`scripts/example.json`), check 215-250 spoken words, then render:
 
 ```
 python -m autopilot.render scripts/<file>.json --out output
