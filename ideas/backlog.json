@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "used_topics_before_queue": [
     "why movie popcorn costs so much",
     "why america killed the penny",
@@ -29,7 +29,9 @@
       "timely": true,
       "expires": "2027-01-20",
       "status": "new",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "script": "scripts/2026-12-20-gift-card-breakage.json",
+      "note": "2026-12-20: script written (branch claude/project-thread-3e1a9j), render failed: free image limit blocked. Render this script next run."
     },
     {
       "id": "2026-12-19-gym-january-business-model",
@@ -51,7 +53,9 @@
       "timely": true,
       "expires": "2027-01-31",
       "status": "new",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "script": "scripts/2026-12-20-gym-january-business-model.json",
+      "note": "2026-12-20: script written (branch claude/project-thread-3e1a9j), render failed: free image limit blocked. Render this script next run."
     },
     {
       "id": "2026-12-19-ikea-maze-layout",
@@ -247,6 +251,389 @@
       "video_id": "2026-12-19-why-airlines-sell-more-seats",
       "added_at": "2026-12-19",
       "source": "daily video run"
+    },
+    {
+      "id": "2026-12-20-holiday-returns-pallets",
+      "title": "Where your returned Christmas gifts really go",
+      "hook": "YOUR RETURN PROBABLY GETS DUMPED",
+      "angle": "Americans send back well over $150 billion of holiday purchases; a return costs the store so much that many items are sold by the pallet to liquidators or thrown away instead of going back on the shelf.",
+      "beats": [
+        "Right after Christmas, return lines explode",
+        "About 17% of holiday buys come back",
+        "A return can cost the store around a quarter of the item's price",
+        "Inspecting and repacking often costs more than the item",
+        "So returns get sold by the pallet to liquidators",
+        "Some get trashed; that is why more stores now charge return fees",
+        "Payoff: 'free returns' are priced into everything you buy"
+      ],
+      "sources": [
+        "https://chainstoreage.com/nrf-consumers-expected-return-nearly-850b-merchandise-2025",
+        "https://bstock.com/blog/what-goes-up-the-returns-reality-behind-record-holiday-spending/"
+      ],
+      "score": 9,
+      "timely": true,
+      "expires": "2027-01-31",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-lottery-jackpot-not-real",
+      "title": "Why the billion-dollar lottery jackpot is not a billion",
+      "hook": "THE BILLION JACKPOT DOESN'T EXIST",
+      "angle": "The advertised jackpot is the annuity paid over 30 years; the cash option is roughly half, and taxes take a big bite on top. Big jackpots are engineered by making the odds worse.",
+      "beats": [
+        "Headline: $1.7 billion jackpot",
+        "That number is a 30-year annuity, not cash",
+        "Take the lump sum and it roughly halves",
+        "Then federal and state taxes",
+        "2015: Powerball made the odds worse on purpose (1 in 292 million)",
+        "Worse odds = more rollovers = bigger headlines = more tickets",
+        "Payoff: the jackpot size is marketing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Powerball",
+        "https://www.washingtontimes.com/news/2025/dec/21/jackpot-powerball-climbs-16-billion-among-largest-lottery-prizes-ever/"
+      ],
+      "score": 9,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-super-bowl-ad-10-million",
+      "title": "Why companies pay $10 million for 30 seconds of TV",
+      "hook": "$333,000 PER SECOND OF TV",
+      "angle": "A Super Bowl LX ad hit a record of up to $10 million for 30 seconds, and slots sold out months early. Why that is still cheap for advertisers: the last place 100+ million people watch ads live together.",
+      "beats": [
+        "$10 million for 30 seconds = over $300k per second",
+        "Price roughly doubled in a decade",
+        "Sold out by September",
+        "Live sports is the last mass audience that doesn't skip ads",
+        "The ad becomes news: replays, rankings, social clips for free",
+        "Plus the cost of making the ad, often millions more",
+        "Payoff: they are buying the week of talk, not 30 seconds"
+      ],
+      "sources": [
+        "https://www.aol.com/articles/super-bowl-ads-hit-record-201618553.html",
+        "https://en.wikipedia.org/wiki/Super_Bowl_advertising"
+      ],
+      "score": 8,
+      "timely": true,
+      "expires": "2027-02-15",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-shrinkflation",
+      "title": "Why your snacks are shrinking but the price is not",
+      "hook": "YOUR CHIPS BAG IS LYING TO YOU",
+      "angle": "Shrinkflation: companies cut package contents instead of raising prices because shoppers notice price changes far more than weight changes.",
+      "beats": [
+        "Same bag, same price, fewer chips",
+        "The word: shrinkflation",
+        "Shoppers remember prices, not grams",
+        "Tricks: deeper bottoms, more air, thinner bars",
+        "Toilet paper with fewer sheets, same roll size",
+        "France made stores put warning labels on shrunk products",
+        "Payoff: check the price per unit, not the price"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shrinkflation"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-casino-no-clocks",
+      "title": "Why casinos have no clocks and no windows",
+      "hook": "CASINOS WANT YOU TO LOSE TIME",
+      "angle": "Casino floors are designed as mazes with no clocks, no windows and chips instead of cash so players lose track of time and money.",
+      "beats": [
+        "You walk in at 8 pm and suddenly it's 3 am",
+        "No clocks, no windows on the floor",
+        "Maze layout: exits are hard to find",
+        "Chips instead of cash make money feel like plastic",
+        "Free drinks keep you seated",
+        "The house edge is small, but time does the rest",
+        "Payoff: every design choice buys more of your hours"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casino",
+        "https://en.wikipedia.org/wiki/House_advantage"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-champagne-price",
+      "title": "Why real Champagne costs so much more than sparkling wine",
+      "hook": "YOU'RE PAYING FOR A NAME",
+      "angle": "Only wine from the Champagne region may use the name; strict rules (minimum 15 months aging, hand harvest) plus luxury branding drive the price, while similar sparkling wine costs a fraction.",
+      "beats": [
+        "New Year's Eve: the pop of the cork",
+        "Only one region in France may say 'Champagne'",
+        "Grapes must be hand-picked",
+        "Bottles age at least 15 months on the yeast",
+        "Land in Champagne costs a fortune per hectare",
+        "Big luxury groups own famous houses",
+        "Payoff: much of the price is the protected name"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Champagne",
+        "https://en.wikipedia.org/wiki/Champagne_(wine_region)"
+      ],
+      "score": 7,
+      "timely": true,
+      "expires": "2027-01-01",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-tipflation-screens",
+      "title": "Why every screen now asks you for a tip",
+      "hook": "THE TIP SCREEN IS DESIGNED TO GUILT YOU",
+      "angle": "Card terminals made tipping prompts free to add everywhere; preset buttons start high and the cashier watches, so people tip where they never used to.",
+      "beats": [
+        "You buy a bottle of water and the screen asks for 20%",
+        "Tablets made tip prompts free to add",
+        "Preset buttons start at 18-25% (anchoring)",
+        "'No tip' is small and the cashier is watching",
+        "Tips can replace wage raises",
+        "People report 'tip fatigue'",
+        "Payoff: the screen is a nudge machine"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gratuity",
+        "https://en.wikipedia.org/wiki/Anchoring_effect"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-streamflation",
+      "title": "Why streaming got as expensive as cable",
+      "hook": "STREAMING BECAME CABLE AGAIN",
+      "angle": "Streaming services lost money for years to grow, now they raise prices, add ad tiers and crack down on password sharing; paying for several services costs about as much as cable did.",
+      "beats": [
+        "Streaming was sold as the cheap cable killer",
+        "Years of losses to win subscribers",
+        "Then price hikes: Netflix standard now $19.99",
+        "Ad tiers: you pay and still watch ads",
+        "Password sharing crackdown",
+        "Shows spread across many services",
+        "Payoff: the bundle came back, just in apps"
+      ],
+      "sources": [
+        "https://qz.com/netflix-raises-streaming-plans-2026",
+        "https://nerdist.com/article/every-streaming-price-increase-in-2026/"
+      ],
+      "score": 7,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-ticketmaster-fees",
+      "title": "Why a $50 concert ticket costs $80 at checkout",
+      "hook": "THE $16 BILLION TICKET FEE",
+      "angle": "The FTC says Ticketmaster added $16.4 billion in fees from 2019 to 2024, with prices rising 30% or more at checkout. One company runs ticketing for most big venues, so fans cannot shop around.",
+      "beats": [
+        "You see $50, you pay $80",
+        "FTC lawsuit: $16.4 billion in added fees 2019-2024",
+        "Fees up to 44% on top of the ticket",
+        "Ticketmaster handles 80%+ of major venue ticketing",
+        "Brokers with fake accounts buy and resell at a markup",
+        "Venues and the platform share the fees",
+        "Payoff: the fee is the business, not the ticket"
+      ],
+      "sources": [
+        "https://www.pbs.org/newshour/nation/ftc-sues-ticketmaster-saying-it-uses-illegal-tactics-to-make-fans-pay-more-for-live-events",
+        "https://www.nhpr.org/2025-09-18/ftc-sues-live-nation-and-ticketmaster-alleging-illegal-resale-tactics"
+      ],
+      "score": 9,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-beef-cattle-75-year-low",
+      "title": "Why beef is more expensive than ever",
+      "hook": "AMERICA RAN OUT OF COWS",
+      "angle": "The US cattle herd is the smallest since 1951 (about 86 million head), and ground beef hit record prices above $7 a pound. Drought, old ranchers and a parasite mean relief may not come before 2028.",
+      "beats": [
+        "Ground beef hit a record $7 per pound",
+        "The US has fewer cattle than in 1951",
+        "Drought forced ranchers to sell their breeding cows",
+        "A cow takes about two years to become beef",
+        "The border closed to Mexican cattle over the screwworm parasite",
+        "Average rancher is getting older, few young ones",
+        "Payoff: you cannot print cows, prices stay high until about 2028"
+      ],
+      "sources": [
+        "https://www.farmprogress.com/farm-business/u-s-cattle-herd-stays-at-75-year-low-keeping-beef-prices-high",
+        "https://theweek.com/business/economy/75-year-cattle-low-high-beef-prices"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-bnpl-christmas",
+      "title": "Why you can now pay for Christmas in four installments",
+      "hook": "$21 BILLION CHRISTMAS ON CREDIT",
+      "angle": "Adobe expects shoppers to spend about $21 billion with buy now pay later this holiday season, mostly on phones. The model earns from merchant fees and late fees, and it makes people buy more.",
+      "beats": [
+        "Christmas gifts paid in 4 slices",
+        "Adobe: about $21.3 billion BNPL this holiday season",
+        "82% of it on phones",
+        "Who pays: stores pay fees of a few percent because baskets get bigger",
+        "Late fees and stacking several plans",
+        "The January bill arrives",
+        "Payoff: no interest does not mean free"
+      ],
+      "sources": [
+        "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+        "https://fortune.com/2025/12/05/us-consumers-financially-strained-bnpl-black-friday-cyber-monday/"
+      ],
+      "score": 8,
+      "timely": true,
+      "expires": "2027-01-31",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-slotting-fees",
+      "title": "Why brands pay supermarkets for shelf space",
+      "hook": "YOUR SUPERMARKET SELLS SHELVES, NOT FOOD",
+      "angle": "Manufacturers pay grocery stores slotting fees just to get a product on the shelf, often off the books. Placement fees were estimated at over $200 billion a year, which is why small brands struggle.",
+      "beats": [
+        "The shelf is rented, not the product sold",
+        "Slotting fee = pay to get on the shelf",
+        "Eye-level spots cost the most",
+        "Goldman Sachs: over $200 billion in placement fees (2015)",
+        "Only about 4 of 10 new products survive",
+        "Small brands cannot afford it",
+        "Payoff: the store earns before you buy anything"
+      ],
+      "sources": [
+        "https://www.npr.org/transcripts/721829024",
+        "https://www.justice.gov/atr/economics-slotting-contracts"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-rolex-waitlist",
+      "title": "Why you cannot just walk in and buy a Rolex",
+      "hook": "ROLEX DOES NOT WANT YOUR MONEY",
+      "angle": "Popular Rolex models are almost never in stock, and some resell far above retail right after purchase. Rolex says demand simply exceeds production, critics call it controlled scarcity; either way the shortage is the marketing.",
+      "beats": [
+        "You have the money, they still say no",
+        "Empty display cases at the dealer",
+        "Resale premium for some models far above retail",
+        "Rolex: we cannot make more without losing quality",
+        "Dealers pick buyers by purchase history",
+        "Scarcity makes the watch a status symbol",
+        "Payoff: the hardest watch to buy is the best ad"
+      ],
+      "sources": [
+        "https://timeandtidewatches.com/what-if-there-were-no-more-rolex-waitlists/",
+        "https://www.thedrum.com/opinion/2024/05/29/why-can-t-you-buy-rolex-the-power-building-exclusivity-through-scarcity"
+      ],
+      "score": 7,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-car-dealer-laws",
+      "title": "Why you cannot buy a new car straight from the factory",
+      "hook": "BUYING A CAR DIRECT IS ILLEGAL",
+      "angle": "In the US, state franchise laws from the 1930s onward stop most carmakers from selling new cars directly to you, so a dealer sits in the middle. Tesla built a store on tribal land to get around it.",
+      "beats": [
+        "You can order a phone from Apple, but not a Ford from Ford",
+        "State franchise laws protect dealers",
+        "Started in the 1930s when makers outsourced sales",
+        "All 50 states limit makers competing with their dealers",
+        "Dealer lobby is one of the strongest in state politics",
+        "Tesla workaround: tribal land in New Mexico",
+        "Payoff: the middleman is written into law"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Direct-to-consumer_automobile_selling_in_the_United_States",
+        "https://www.npr.org/sections/money/2013/02/19/172402376/why-buying-a-car-never-changes"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-nye-uber-surge",
+      "title": "Why your Uber costs 6x on New Year's Eve",
+      "hook": "THE MOST EXPENSIVE RIDE OF THE YEAR",
+      "angle": "Right after midnight on New Year's Eve, ride demand jumps by about 180% in 30 minutes; Uber once charged around 6x in New York at 2 a.m. Surge pricing is an algorithm that raises the price until enough drivers show up.",
+      "beats": [
+        "A $15 ride became $100+",
+        "Demand jumps about 180% right after midnight",
+        "Fixed number of drivers, everyone leaves at once",
+        "Algorithm raises prices to pull drivers out",
+        "6x surge in NYC at 2 a.m. (2015)",
+        "Hotels and restaurants do the same with set menus",
+        "Payoff: you pay the price of everyone leaving at once"
+      ],
+      "sources": [
+        "https://money.cnn.com/2015/01/02/technology/uber-surge-pricing/",
+        "https://www.cbsnews.com/news/uber-lyft-surge-pricing-new-years-eve"
+      ],
+      "score": 7,
+      "timely": true,
+      "expires": "2027-01-02",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-coffee-price-cup",
+      "title": "Why your coffee keeps getting more expensive",
+      "hook": "YOUR COFFEE IS A CLIMATE STORY",
+      "angle": "Brazil grows about 40% of the world's coffee; drought and frost pushed arabica to around $4 a pound in early 2026. But beans are a small part of a cafe latte, so even when beans fall the cup does not.",
+      "beats": [
+        "Coffee doubled in a few years",
+        "Brazil grows about 40% of the world's coffee",
+        "Drought and frost wiped out harvests",
+        "Several years of global supply deficits",
+        "Shipping and energy costs added on top",
+        "Beans are only a small part of your latte price",
+        "Payoff: prices go up like a rocket, down like a feather"
+      ],
+      "sources": [
+        "https://www.dripos.com/counter-talk/the-coffee-bean-rollercoaster",
+        "https://gulfnews.com/your-money/saving-investment/coffee-bean-costs-are-fallingso-why-isnt-your-cup-getting-any-cheaper-1.500213653"
+      ],
+      "score": 7,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
     }
   ],
   "formats": [
@@ -272,5 +659,150 @@
       "pipeline_needs": "Only the script writer: add 'Part N' to hook_text and caption."
     }
   ],
-  "grandma_rounds": []
+  "grandma_rounds": [
+    {
+      "id": "2026-12-20-grandma-christmas",
+      "theme": "Christmas dinner at Grandma's",
+      "pairs": [
+        [
+          "Mincemeat pie with suet",
+          "Gingerbread cookies"
+        ],
+        [
+          "Lutefisk",
+          "Roast turkey with gravy"
+        ],
+        [
+          "Oyster stuffing",
+          "Mashed potatoes with butter"
+        ],
+        [
+          "Eggnog with raw egg",
+          "Hot chocolate with marshmallows"
+        ],
+        [
+          "Canned cranberry sauce log",
+          "Honey glazed ham"
+        ],
+        [
+          "Boiled Brussels sprouts",
+          "Crispy roast potatoes"
+        ],
+        [
+          "Carp in jelly",
+          "Potato pierogi"
+        ],
+        [
+          "Head cheese",
+          "Frosted sugar cookies"
+        ],
+        [
+          "Chitterlings",
+          "Baked macaroni and cheese"
+        ],
+        [
+          "Turkey neck soup",
+          "Cinnamon rolls"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-grandma-70s-party",
+      "theme": "Grandma's 1970s party buffet",
+      "pairs": [
+        [
+          "Pineapple hedgehog with cheese and cocktail onions",
+          "Pigs in a blanket"
+        ],
+        [
+          "Tuna mousse mold",
+          "Deviled eggs"
+        ],
+        [
+          "Liver pate ring",
+          "Swedish meatballs"
+        ],
+        [
+          "Olive and cream cheese log",
+          "Cheese fondue"
+        ],
+        [
+          "Banana candle salad",
+          "Black Forest cake"
+        ],
+        [
+          "Vienna sausages in barbecue sauce",
+          "Mini quiche"
+        ],
+        [
+          "Celery sticks stuffed with cheese spread",
+          "Potato salad"
+        ],
+        [
+          "Mayonnaise and peanut butter sandwich",
+          "Club sandwich"
+        ],
+        [
+          "Shrimp mousse",
+          "Chicken a la king"
+        ],
+        [
+          "Watergate salad",
+          "Pineapple upside-down cake"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-grandma-german-oma",
+      "theme": "German Oma's Sunday table",
+      "pairs": [
+        [
+          "Sauerkraut with pork knuckle",
+          "Apple strudel with vanilla sauce"
+        ],
+        [
+          "Blood and liver sausage plate",
+          "Potato dumplings with roast pork"
+        ],
+        [
+          "Pickled pork in aspic",
+          "Spaetzle with melted cheese"
+        ],
+        [
+          "Tripe stew",
+          "Schnitzel with fries"
+        ],
+        [
+          "Herring salad with beets",
+          "Potato pancakes with applesauce"
+        ],
+        [
+          "Pig trotters with peas",
+          "Beef roulade with red cabbage"
+        ],
+        [
+          "Raw minced pork on a bread roll",
+          "Bratwurst with mustard"
+        ],
+        [
+          "Sour lung stew",
+          "Chicken fricassee with rice"
+        ],
+        [
+          "Buttermilk soup with dumplings",
+          "Plum cake with whipped cream"
+        ],
+        [
+          "Cheese with mold mites",
+          "Soft pretzel with butter"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-20"
+    }
+  ]
 }

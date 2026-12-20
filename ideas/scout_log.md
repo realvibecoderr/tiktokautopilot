@@ -1,3 +1,5 @@
 # Scout log
 
 - 2026-12-19: queue started with 10 topics (manual seed run). Top pick: gift card breakage (timely after Christmas).
+- 2026-12-20: added 8 topics + 2 grandma rounds (Christmas, 70s party buffet); 0 marked stale. Top pick: where returned Christmas gifts really go (timely until end of January), runner-up: the billion-dollar lottery jackpot that isn't.
+- 2026-12-20 (2. Lauf): added 8 topics + 1 grandma round (German Oma's Sunday table); 0 marked stale. Top pick: Ticketmaster's $16.4 billion in checkout fees (score 9), runner-up: America ran out of cows (beef at 75-year herd low).
