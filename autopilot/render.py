@@ -182,7 +182,7 @@ def fetch_image(prompt: str, path: Path, seed: int, offline: bool,
         + f"?width={W}&height={H}&seed={seed}&nologo=true&model=flux"
     )
     headers = {"Authorization": f"Bearer {POLL_KEY}"} if POLL_KEY else {}
-    for attempt in range(60):  # the free limit is per network and may be shared
+    for attempt in range(1500):  # the free limit is per network and may be shared
         wait = _last_request + MIN_INTERVAL - time.time()
         if wait > 0:
             time.sleep(wait)
@@ -201,14 +201,15 @@ def fetch_image(prompt: str, path: Path, seed: int, offline: bool,
             m = re.search(r"Retry after (\d+)s", r.text)
             if m:  # rate limited: wait exactly as long as asked
                 print(f"  . rate limited ({r.status_code}), retry in {m.group(1)}s")
-                time.sleep(int(m.group(1)) + 1)  # be first in line when it opens
+                secs = int(m.group(1))
+                time.sleep(secs if secs > 2 else 0.5)  # be first in line when it opens
                 continue
             print(f"  ! image HTTP {r.status_code}: {r.text[:120]}")
         except requests.RequestException as e:
             print(f"  ! image request error: {e}")
         time.sleep(min(5 * (attempt + 1), 30))
-    print(f"  ! image failed, using placeholder: {prompt[:50]}")
-    placeholder_image(prompt, path, seed)
+    # Never ship a placeholder in a real video: fail loudly instead.
+    raise RuntimeError(f"image failed after retries: {prompt[:50]}")
 
 
 def _cover(img: Image.Image) -> Image.Image:
