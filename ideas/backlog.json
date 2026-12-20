@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "used_topics_before_queue": [
     "why movie popcorn costs so much",
     "why america killed the penny",
@@ -28,7 +28,7 @@
       "score": 9,
       "timely": true,
       "expires": "2027-01-20",
-      "status": "new",
+      "status": "in_progress",
       "added_at": "2026-12-19"
     },
     {
@@ -50,7 +50,7 @@
       "score": 9,
       "timely": true,
       "expires": "2027-01-31",
-      "status": "new",
+      "status": "in_progress",
       "added_at": "2026-12-19"
     },
     {
@@ -247,6 +247,197 @@
       "video_id": "2026-12-19-why-airlines-sell-more-seats",
       "added_at": "2026-12-19",
       "source": "daily video run"
+    },
+    {
+      "id": "2026-12-20-holiday-returns-pallets",
+      "title": "Where your returned Christmas gifts really go",
+      "hook": "YOUR RETURN PROBABLY GETS DUMPED",
+      "angle": "Americans send back well over $150 billion of holiday purchases; a return costs the store so much that many items are sold by the pallet to liquidators or thrown away instead of going back on the shelf.",
+      "beats": [
+        "Right after Christmas, return lines explode",
+        "About 17% of holiday buys come back",
+        "A return can cost the store around a quarter of the item's price",
+        "Inspecting and repacking often costs more than the item",
+        "So returns get sold by the pallet to liquidators",
+        "Some get trashed; that is why more stores now charge return fees",
+        "Payoff: 'free returns' are priced into everything you buy"
+      ],
+      "sources": [
+        "https://chainstoreage.com/nrf-consumers-expected-return-nearly-850b-merchandise-2025",
+        "https://bstock.com/blog/what-goes-up-the-returns-reality-behind-record-holiday-spending/"
+      ],
+      "score": 9,
+      "timely": true,
+      "expires": "2027-01-31",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-lottery-jackpot-not-real",
+      "title": "Why the billion-dollar lottery jackpot is not a billion",
+      "hook": "THE BILLION JACKPOT DOESN'T EXIST",
+      "angle": "The advertised jackpot is the annuity paid over 30 years; the cash option is roughly half, and taxes take a big bite on top. Big jackpots are engineered by making the odds worse.",
+      "beats": [
+        "Headline: $1.7 billion jackpot",
+        "That number is a 30-year annuity, not cash",
+        "Take the lump sum and it roughly halves",
+        "Then federal and state taxes",
+        "2015: Powerball made the odds worse on purpose (1 in 292 million)",
+        "Worse odds = more rollovers = bigger headlines = more tickets",
+        "Payoff: the jackpot size is marketing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Powerball",
+        "https://www.washingtontimes.com/news/2025/dec/21/jackpot-powerball-climbs-16-billion-among-largest-lottery-prizes-ever/"
+      ],
+      "score": 9,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-super-bowl-ad-10-million",
+      "title": "Why companies pay $10 million for 30 seconds of TV",
+      "hook": "$333,000 PER SECOND OF TV",
+      "angle": "A Super Bowl LX ad hit a record of up to $10 million for 30 seconds, and slots sold out months early. Why that is still cheap for advertisers: the last place 100+ million people watch ads live together.",
+      "beats": [
+        "$10 million for 30 seconds = over $300k per second",
+        "Price roughly doubled in a decade",
+        "Sold out by September",
+        "Live sports is the last mass audience that doesn't skip ads",
+        "The ad becomes news: replays, rankings, social clips for free",
+        "Plus the cost of making the ad, often millions more",
+        "Payoff: they are buying the week of talk, not 30 seconds"
+      ],
+      "sources": [
+        "https://www.aol.com/articles/super-bowl-ads-hit-record-201618553.html",
+        "https://en.wikipedia.org/wiki/Super_Bowl_advertising"
+      ],
+      "score": 8,
+      "timely": true,
+      "expires": "2027-02-15",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-shrinkflation",
+      "title": "Why your snacks are shrinking but the price is not",
+      "hook": "YOUR CHIPS BAG IS LYING TO YOU",
+      "angle": "Shrinkflation: companies cut package contents instead of raising prices because shoppers notice price changes far more than weight changes.",
+      "beats": [
+        "Same bag, same price, fewer chips",
+        "The word: shrinkflation",
+        "Shoppers remember prices, not grams",
+        "Tricks: deeper bottoms, more air, thinner bars",
+        "Toilet paper with fewer sheets, same roll size",
+        "France made stores put warning labels on shrunk products",
+        "Payoff: check the price per unit, not the price"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shrinkflation"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-casino-no-clocks",
+      "title": "Why casinos have no clocks and no windows",
+      "hook": "CASINOS WANT YOU TO LOSE TIME",
+      "angle": "Casino floors are designed as mazes with no clocks, no windows and chips instead of cash so players lose track of time and money.",
+      "beats": [
+        "You walk in at 8 pm and suddenly it's 3 am",
+        "No clocks, no windows on the floor",
+        "Maze layout: exits are hard to find",
+        "Chips instead of cash make money feel like plastic",
+        "Free drinks keep you seated",
+        "The house edge is small, but time does the rest",
+        "Payoff: every design choice buys more of your hours"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casino",
+        "https://en.wikipedia.org/wiki/House_advantage"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-champagne-price",
+      "title": "Why real Champagne costs so much more than sparkling wine",
+      "hook": "YOU'RE PAYING FOR A NAME",
+      "angle": "Only wine from the Champagne region may use the name; strict rules (minimum 15 months aging, hand harvest) plus luxury branding drive the price, while similar sparkling wine costs a fraction.",
+      "beats": [
+        "New Year's Eve: the pop of the cork",
+        "Only one region in France may say 'Champagne'",
+        "Grapes must be hand-picked",
+        "Bottles age at least 15 months on the yeast",
+        "Land in Champagne costs a fortune per hectare",
+        "Big luxury groups own famous houses",
+        "Payoff: much of the price is the protected name"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Champagne",
+        "https://en.wikipedia.org/wiki/Champagne_(wine_region)"
+      ],
+      "score": 7,
+      "timely": true,
+      "expires": "2027-01-01",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-tipflation-screens",
+      "title": "Why every screen now asks you for a tip",
+      "hook": "THE TIP SCREEN IS DESIGNED TO GUILT YOU",
+      "angle": "Card terminals made tipping prompts free to add everywhere; preset buttons start high and the cashier watches, so people tip where they never used to.",
+      "beats": [
+        "You buy a bottle of water and the screen asks for 20%",
+        "Tablets made tip prompts free to add",
+        "Preset buttons start at 18-25% (anchoring)",
+        "'No tip' is small and the cashier is watching",
+        "Tips can replace wage raises",
+        "People report 'tip fatigue'",
+        "Payoff: the screen is a nudge machine"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gratuity",
+        "https://en.wikipedia.org/wiki/Anchoring_effect"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-streamflation",
+      "title": "Why streaming got as expensive as cable",
+      "hook": "STREAMING BECAME CABLE AGAIN",
+      "angle": "Streaming services lost money for years to grow, now they raise prices, add ad tiers and crack down on password sharing; paying for several services costs about as much as cable did.",
+      "beats": [
+        "Streaming was sold as the cheap cable killer",
+        "Years of losses to win subscribers",
+        "Then price hikes: Netflix standard now $19.99",
+        "Ad tiers: you pay and still watch ads",
+        "Password sharing crackdown",
+        "Shows spread across many services",
+        "Payoff: the bundle came back, just in apps"
+      ],
+      "sources": [
+        "https://qz.com/netflix-raises-streaming-plans-2026",
+        "https://nerdist.com/article/every-streaming-price-increase-in-2026/"
+      ],
+      "score": 7,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
     }
   ],
   "formats": [
@@ -272,5 +463,102 @@
       "pipeline_needs": "Only the script writer: add 'Part N' to hook_text and caption."
     }
   ],
-  "grandma_rounds": []
+  "grandma_rounds": [
+    {
+      "id": "2026-12-20-grandma-christmas",
+      "theme": "Christmas dinner at Grandma's",
+      "pairs": [
+        [
+          "Mincemeat pie with suet",
+          "Gingerbread cookies"
+        ],
+        [
+          "Lutefisk",
+          "Roast turkey with gravy"
+        ],
+        [
+          "Oyster stuffing",
+          "Mashed potatoes with butter"
+        ],
+        [
+          "Eggnog with raw egg",
+          "Hot chocolate with marshmallows"
+        ],
+        [
+          "Canned cranberry sauce log",
+          "Honey glazed ham"
+        ],
+        [
+          "Boiled Brussels sprouts",
+          "Crispy roast potatoes"
+        ],
+        [
+          "Carp in jelly",
+          "Potato pierogi"
+        ],
+        [
+          "Head cheese",
+          "Frosted sugar cookies"
+        ],
+        [
+          "Chitterlings",
+          "Baked macaroni and cheese"
+        ],
+        [
+          "Turkey neck soup",
+          "Cinnamon rolls"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-grandma-70s-party",
+      "theme": "Grandma's 1970s party buffet",
+      "pairs": [
+        [
+          "Pineapple hedgehog with cheese and cocktail onions",
+          "Pigs in a blanket"
+        ],
+        [
+          "Tuna mousse mold",
+          "Deviled eggs"
+        ],
+        [
+          "Liver pate ring",
+          "Swedish meatballs"
+        ],
+        [
+          "Olive and cream cheese log",
+          "Cheese fondue"
+        ],
+        [
+          "Banana candle salad",
+          "Black Forest cake"
+        ],
+        [
+          "Vienna sausages in barbecue sauce",
+          "Mini quiche"
+        ],
+        [
+          "Celery sticks stuffed with cheese spread",
+          "Potato salad"
+        ],
+        [
+          "Mayonnaise and peanut butter sandwich",
+          "Club sandwich"
+        ],
+        [
+          "Shrimp mousse",
+          "Chicken a la king"
+        ],
+        [
+          "Watergate salad",
+          "Pineapple upside-down cake"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-20"
+    }
+  ]
 }
