@@ -185,23 +185,40 @@ def fetch_bfl(prompt: str) -> bytes | None:
                 continue
             r.raise_for_status()
             poll = r.json()["polling_url"]
+        except (requests.RequestException, KeyError, ValueError) as e:
+            reason = f"request error: {e}"
+            time.sleep(3)
+            continue
+        # Submitted and paid: from here on never submit again. Polling and
+        # result hosts vary by region (api.*.bfl.ai, delivery-*.bfl.ai), so
+        # the network must allow *.bfl.ai.
+        try:
             deadline = time.time() + 180
             while time.time() < deadline:
                 time.sleep(1.0)
                 res = requests.get(poll, headers=headers, timeout=30).json()
                 status = res.get("status")
                 if status == "Ready":
-                    img = requests.get(res["result"]["sample"], timeout=60)
-                    img.raise_for_status()
-                    return img.content
+                    url = res["result"]["sample"]
+                    try:
+                        img = requests.get(url, timeout=60)
+                        img.raise_for_status()
+                        return img.content
+                    except requests.RequestException as e:
+                        # Paid but not downloadable (e.g. host not allowed):
+                        # stop here instead of paying for retries.
+                        host = urllib.parse.urlparse(url).hostname
+                        print(f"  ! FLUX image not downloadable from {host}: {e}")
+                        _bfl_disabled = True
+                        return None
                 if status in ("Error", "Failed", "Request Moderated",
                               "Content Moderated", "Task not found"):
                     print(f"  ! FLUX {status}: {str(res)[:120]}")
                     return None  # this prompt only; Pollinations tries it
-            reason = "timed out"
+            reason = "timed out waiting for the result"
         except (requests.RequestException, KeyError, ValueError) as e:
-            reason = f"request error: {e}"
-            time.sleep(3)
+            reason = f"result not reachable: {e}"
+        break
     print(f"  ! FLUX unavailable ({reason}); using Pollinations for this run")
     _bfl_disabled = True
     return None
