@@ -10,7 +10,7 @@ automatically. Do it all without asking questions; report the result at the end.
 git fetch origin
 git log --oneline -1 origin/main
 ```
-If `autopilot/render.py` on your branch has no `POLLINATIONS_API_KEY`, the
+If `autopilot/render.py` on your branch has no `fetch_bfl`, the
 latest pipeline is not merged into `main` yet: `git merge --no-edit
 origin/claude/project-thread-sw7fwb`.
 
@@ -41,8 +41,11 @@ Write `scripts/<YYYY-MM-DD>-<slug>.json` for each video (schema:
 ```
 python -m autopilot.render scripts/<file>.json --out output
 ```
-Free Pollinations images are rate limited (one image every ~45 s, retries on
-402), so a video takes 10-30 minutes. Run renders in the background and check
+Images come from FLUX 3.1 Fast (api.bfl.ai, about $0.015 each; the key is a
+network secret, header `x-key`, on the cloud environment). If the log says
+`FLUX unavailable` (no credit, key or host missing), the run falls back to
+free Pollinations; say so in the report. Pollinations is rate limited (one
+image every ~45 s, retries on 402), so a fallback video takes 10-30 minutes. Run renders in the background and check
 the log; do not start them in parallel (it only hits the limit harder). If an
 image keeps failing, wait and retry; never ship placeholder (`--offline`)
 images. Check `output/<id>.json`: `monetizable_length` must be true. Look at
