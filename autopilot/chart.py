@@ -20,6 +20,9 @@ a "visual" object instead of "image_prompt". Visual types:
               "right": {"label": "today", "value": "$2.49", "color": "red"}}
   statement  {"lines": ["The machines", "only took", "NICKELS."], "highlight": 2}
 
+  3d_coin / 3d_text / 3d_bars   3D hook scenes rendered in Blender, see
+             autopilot/blender3d.py (Master's preferred look for scene 1).
+
 Every visual may carry "source": "BLS CPI-U" (shown small under the chart),
 and "color" (accent). Colors: red, gold, green, blue, white, grey or "#hex".
 Each scene's animation is stretched to the length of its narration.
@@ -36,6 +39,7 @@ from manim import (DOWN, LEFT, ORIGIN, RIGHT, UP, Axes, Create, DoubleArrow, Dot
                    Scene, Text, ValueTracker, VGroup, VMobject, Write, always_redraw,
                    linear, smooth, tempconfig)
 
+from . import blender3d
 from .render import (MIN_SECONDS, DEFAULT_VOICE, Word, build_ass, narrate,
                      probe_duration, run)
 
@@ -279,7 +283,10 @@ def render(script_path: Path, out_dir: Path, offline: bool = False) -> Path:
         for i, scene in enumerate(script["scenes"]):
             print(f"[{vid}] scene {i + 1}/{n}")
             wav, words, dur = narrate(scene["text"], voice, rate, work, i, offline)
-            silent = render_scene(scene["visual"], dur, i == n - 1, work, i)
+            if scene["visual"].get("type") in blender3d.TYPES:
+                silent = blender3d.render_clip(scene["visual"], dur, work / f"3d{i:02d}.mp4")
+            else:
+                silent = render_scene(scene["visual"], dur, i == n - 1, work, i)
             clip = work / f"scene{i:02d}.mp4"
             run(["ffmpeg", "-y", "-i", str(silent), "-i", str(wav), "-map", "0:v", "-map", "1:a",
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",

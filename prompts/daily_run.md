@@ -27,6 +27,13 @@ sudo apt-get install -y libpango1.0-dev libcairo2-dev pkg-config
 python3 -m venv .venv && .venv/bin/pip install -U pip setuptools wheel
 .venv/bin/pip install -r requirements.txt
 ```
+Blender (3D hook scenes, Master's preferred look since 2026-12-21): `bpy` from
+PyPI needs Python 3.11, in its own venv next to the Manim one:
+```
+python3.11 -m venv .venv-bpy && .venv-bpy/bin/pip install bpy
+```
+(download.blender.org is blocked; PyPI works. ~370 MB.)
+
 Run every `python -m autopilot...` command below with `.venv/bin/python`, and
 `export SSL_CERT_FILE=~/.ccr/ca-bundle.crt` (edge-tts needs it behind the proxy).
 
@@ -35,7 +42,8 @@ Run every `python -m autopilot...` command below with `.venv/bin/python`, and
 - Idea queue: `/mnt/project-files/tiktok-autopilot/ideas/backlog.json`
   (field `topics`, filled twice a day by the idea scout, see
   `prompts/idea_scout.md`). Read it fresh right before you change it. Take the
-  three `status: "new"` topics with the highest `score`; on a tie prefer
+  three `status: "new"` topics with the highest `score` (count `fit_3d` >= 2
+  as +1 point, Master prefers the 3D look); on a tie prefer
   `timely` ones with the nearest `expires`. Set them to `"in_progress"` now and
   to `"used"` after rendering (add `"video_id"`). Never delete entries.
 - If the queue is missing or empty: choose topics yourself. Never repeat a
@@ -58,14 +66,27 @@ comparisons). Write `scripts/chart/<YYYY-MM-DD>-<slug>.json` for each video
 .venv/bin/python -m autopilot.chart scripts/chart/<file>.json --out output
 ```
 Rules for the chart format:
-- Scene 1 is a `title` visual with the hook. Every scene has a `visual`;
+- **Scene 1 is a 3D hook rendered in Blender** (`3d_coin`, `3d_text` or
+  `3d_bars`, see the docstring of `autopilot/blender3d.py`; use the idea's
+  `scene_3d` if it has one). It is Master's favourite look. Keep the hook
+  narration short (one or two sentences, 5-9 s): each 3D second costs about
+  3 minutes of rendering (9 s max, longer narration holds the last shot).
+  Put a short `title` (2 lines, ~16 characters) in the 3D visual. Pick the
+  type that fits: one object (coin with `label`, `metal`, optional `stamp`
+  and `cross`), one striking number or price (`3d_text`), or 2-5 real values
+  (`3d_bars`, real data with a checked source). If a video has a second
+  strong moment (e.g. the payoff), you may use one more 3D scene, but at
+  most 2 per video. If Blender fails, change scene 1 to a `title` visual and
+  say so in the report. Every scene has a `visual`;
   use at least one `line` or `bars` chart per video, and vary the types.
 - Every number on screen must be real and checked on the web (official
   statistics like BLS, FRED, company reports, Wikipedia with sources). Put the
   source in the visual's `source` field. Never invent data points; if you can't
   find data, use a `statement` instead of a chart.
 - Visual text is short: up to ~18 characters per line, 2-3 lines.
-- A video takes about 4 minutes to render. Check 3 stills (chart drawn, text
+- A video takes about 4 minutes in Manim plus ~20-25 minutes per 3D scene.
+  Render the videos one after the other (in the background, check the log).
+  Check 3 stills, one of them inside the 3D hook (chart drawn, text
   not cut off at the edges, captions readable).
 
 The old image format (`python -m autopilot.render`, AI images from FLUX)
