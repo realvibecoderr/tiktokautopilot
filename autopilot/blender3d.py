@@ -183,6 +183,11 @@ def _build_and_render(spec_path: str, frame_dir: str) -> None:
     bpy.ops.object.light_add(type="AREA", location=(0, -2, 8))
     top = bpy.context.object
     top.data.energy, top.data.size = 500, 8
+    # big soft panel behind the camera: metals facing the camera reflect it
+    bpy.ops.object.light_add(type="AREA", location=(0, -14, 3.5))
+    fill = bpy.context.object
+    fill.data.energy, fill.data.size = 900, 10
+    fill.rotation_euler = (math.radians(90), 0, 0)
     bpy.ops.object.empty_add(location=(0, 0, 1))
     target = bpy.context.object
     bpy.ops.object.camera_add(location=(0, -9, 3.5))
@@ -217,7 +222,7 @@ def _build_and_render(spec_path: str, frame_dir: str) -> None:
                      cm, (0, 0, 0.07), rot=(0, 0, 0), extrude=0.02)
         front.parent = coin
         if v.get("back"):
-            back = text(v["back"], 0.3, cm, (0, 0, -0.07), rot=(math.pi, 0, 0), extrude=0.02)
+            back = text(v["back"], 0.3, cm, (0, 0, -0.07), rot=(0, math.pi, 0), extrude=0.02)
             back.parent = coin
         stamp = v.get("stamp", True)
         t_rise = 0.0
