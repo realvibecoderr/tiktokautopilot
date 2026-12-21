@@ -92,6 +92,14 @@ no new round, skip it and say so in the report.
   files are still delivered. Never post a video twice: write the returned
   post ids into `posted.json` in the day's videos folder and skip ids already
   listed there.
+- Warm-up gate: `autopilot.post` refuses to post (exit code 3, "NOT POSTED")
+  while every published video still has 0 views, because TikTok is then
+  keeping the account out of all feeds and more API posts make it worse. In
+  that case do not retry and do not use `--force`; the files in the videos
+  folder and on the Mac are for Master to post by hand in the TikTok app.
+  Say so at the top of the report, with the current numbers from
+  `python -m autopilot.post --stats`. Once a hand-posted video has views,
+  the gate opens again by itself.
 
 ## 5. Report
 
