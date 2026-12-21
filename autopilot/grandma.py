@@ -2,14 +2,15 @@
 
 Usage:
     python -m autopilot.grandma scripts/grandma/<id>.json [--out output] [--offline]
+    python -m autopilot.grandma --next [--out output]   # next round from the idea queue
 
 Format: plain white screen, two dishes per round (top and bottom), each named
 by a calm voice. Intro line, 8-12 rounds, outro asking for a score in the
 comments, so the video lands above 61 seconds for Creator Rewards.
 
-Images come from Pollinations (free tier: about one image per 45 s per
-network), are cut out onto pure white and cached in `cache/dishes/`, so a dish
-is only generated once across all videos.
+Images come from FLUX 3.1 Fast (api.bfl.ai, same key as autopilot.render),
+falling back to free Pollinations (about one image per 45 s per network). They
+are cached per dish in `cache/dishes/`, so a dish is only generated once.
 """
 from __future__ import annotations
 
@@ -27,7 +28,7 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-from autopilot.render import MIN_SECONDS, probe_duration, run
+from autopilot.render import MIN_SECONDS, fetch_bfl, probe_duration, run
 
 # Cloud sessions route HTTPS through a proxy with its own CA; edge-tts (aiohttp)
 # only trusts it when SSL_CERT_FILE points at the bundle.
@@ -49,7 +50,7 @@ FONTS = [
 ]
 DISH_PROMPT = (
     "{dish}, served on a plain white ceramic plate, seen from a 45 degree angle, "
-    "isolated on a pure white seamless background, minimalist studio food "
+    "isolated on a pure white seamless background, minimalist high-key studio food "
     "photography, soft natural shadow, realistic, appetizing, no text, no hands"
 )
 
@@ -78,8 +79,16 @@ def fetch_dish(dish: str, offline: bool = False) -> Path:
         d.text((PLATE // 2, PLATE // 2), dish, font=font(40), fill=MUTED, anchor="mm")
         img.save(path)
         return path
+    prompt = DISH_PROMPT.format(dish=dish)
+    data = fetch_bfl(prompt, aspect_ratio="1:1")
+    if data:
+        tmp = path.with_suffix(".jpg")
+        tmp.write_bytes(data)
+        ImageOps.fit(Image.open(tmp).convert("RGB"), (PLATE, PLATE)).save(path)
+        tmp.unlink()
+        return path
     url = ("https://image.pollinations.ai/prompt/"
-           + urllib.parse.quote(DISH_PROMPT.format(dish=dish))
+           + urllib.parse.quote(prompt)
            + f"?width=1024&height=1024&seed={sum(map(ord, dish))}&nologo=true&model=flux")
     deadline = time.time() + 60 * 60
     while time.time() < deadline:
@@ -91,7 +100,7 @@ def fetch_dish(dish: str, offline: bool = False) -> Path:
         if r.ok and r.headers.get("content-type", "").startswith("image"):
             tmp = path.with_suffix(".jpg")
             tmp.write_bytes(r.content)
-            whiten(Image.open(tmp)).save(path)
+            ImageOps.fit(Image.open(tmp).convert("RGB"), (PLATE, PLATE)).save(path)
             tmp.unlink()
             return path
         wait = 46
@@ -103,8 +112,17 @@ def fetch_dish(dish: str, offline: bool = False) -> Path:
 
 
 def whiten(img: Image.Image) -> Image.Image:
-    """Crop to a square plate image; blending into white happens in frame()."""
-    return ImageOps.fit(img.convert("RGB"), (PLATE, PLATE))
+    """Square crop, then scale colours so the photo's backdrop (sampled in the
+    corners) becomes pure white. Smooth per-channel gain, so no speckles."""
+    img = ImageOps.fit(img.convert("RGB"), (PLATE, PLATE))
+    k = PLATE // 12
+    corners = [img.crop(box) for box in ((0, 0, k, k), (PLATE - k, 0, PLATE, k),
+                                         (0, PLATE - k, k, PLATE))]  # skip watermark corner
+    bg = [sorted(c.resize((1, 1), Image.BOX).getpixel((0, 0))[ch] for c in corners)[1]
+          for ch in range(3)]
+    gains = [min(1.12, 255 / max(150, min(254, v - 2))) for v in bg]  # cap: no blown-out food
+    bands = [band.point(lambda v, g=g: min(255, int(v * g))) for band, g in zip(img.split(), gains)]
+    return Image.merge("RGB", bands)
 
 
 _MASK: Image.Image | None = None
@@ -171,8 +189,7 @@ def frame(top: tuple[str, Path] | None, bottom: tuple[str, Path] | None,
         if slot is None:
             continue
         name, path = slot
-        dish = Image.open(path).convert("RGB").resize((PLATE, PLATE))
-        dish = dish.point(lambda v: min(255, int(v * 255 / 232)))  # lift grey backdrop to white
+        dish = whiten(Image.open(path))
         img.paste(dish, (x, y), fade_mask())
         d.text((W // 2, y + PLATE + 14), name, font=font(46), fill=INK, anchor="mt")
     return img
@@ -238,14 +255,74 @@ def render(script_path: Path, out_dir: Path, offline: bool = False) -> Path:
     return final
 
 
+QUEUE = Path("/mnt/project-files/tiktok-autopilot/ideas/backlog.json")
+
+
+def script_from_queue(queue: Path = QUEUE, scripts_dir: Path = Path("scripts/grandma")) -> Path:
+    """Take the next `new` round from the idea queue (soonest `expires` first,
+    then oldest), write its script JSON and mark the round `in_progress`."""
+    import datetime as dt
+    data = json.loads(queue.read_text(encoding="utf-8"))
+    today = dt.date.today().isoformat()
+    rounds = [r for r in data.get("grandma_rounds", [])
+              if r.get("status", "new") == "new" and (r.get("expires") or "9999") >= today]
+    if not rounds:
+        raise SystemExit("no new grandma round in the queue")
+    rounds.sort(key=lambda r: (r.get("expires") or "9999", r.get("added_at", r["id"])))
+    r = rounds[0]
+    pairs = r["pairs"][:12]
+    theme = r.get("theme", "")
+    vid = f"{today}-{slug(r['id'].split('-grandma-')[-1])}-grandma"
+    script = {
+        "id": vid,
+        "format": "grandma",
+        "round_id": r["id"],
+        "title": f"Would you eat this? {theme}".strip(),
+        "intro": "Grandma made two dishes. You have to eat one.",
+        "outro": "Count how many you would actually eat. Comment your score.",
+        "caption": f"Would you eat this? {theme} edition 👵🍽️ Comment your score",
+        "hashtags": ["food", "grandma", "wouldyourather", "foodtok", "retrofood"],
+        "pairs": pairs,
+    }
+    scripts_dir.mkdir(parents=True, exist_ok=True)
+    out = scripts_dir / f"{vid}.json"
+    out.write_text(json.dumps(script, indent=2, ensure_ascii=False), encoding="utf-8")
+    r["status"] = "in_progress"
+    r["video_id"] = vid
+    queue.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"round {r['id']} -> {out}")
+    return out
+
+
+def mark_used(script_path: Path, queue: Path = QUEUE) -> None:
+    s = json.loads(script_path.read_text(encoding="utf-8"))
+    if not s.get("round_id") or not queue.exists():
+        return
+    data = json.loads(queue.read_text(encoding="utf-8"))
+    for r in data.get("grandma_rounds", []):
+        if r["id"] == s["round_id"]:
+            r["status"] = "used"
+            r["video_id"] = s["id"]
+    queue.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("scripts", nargs="+", type=Path)
+    ap.add_argument("scripts", nargs="*", type=Path)
+    ap.add_argument("--next", action="store_true",
+                    help="write a script for the next queued round, then render it")
     ap.add_argument("--out", type=Path, default=Path("output"))
     ap.add_argument("--offline", action="store_true")
     a = ap.parse_args()
-    for p in a.scripts:
+    scripts = list(a.scripts)
+    if a.next:
+        scripts.append(script_from_queue())
+    if not scripts:
+        ap.error("give script files or --next")
+    for p in scripts:
         render(p, a.out, a.offline)
+        if not a.offline:
+            mark_used(p)
 
 
 if __name__ == "__main__":

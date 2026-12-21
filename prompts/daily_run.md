@@ -1,4 +1,4 @@
-# Daily autopilot run (at least 2 videos per day)
+# Daily autopilot run (2 explainer videos + 1 Grandma video per day)
 
 Run this once per day. Goal: at least two finished, monetizable videos
 (65-90 s) for the finance/economics explainer account, posted to TikTok
@@ -52,6 +52,23 @@ images. Check `output/<id>.json`: `monetizable_length` must be true. Look at
 2-3 stills (`ffmpeg -ss <t> -i x.mp4 -frames:v 1 x.jpg`) to catch broken
 images or captions.
 
+## 3b. Grandma video (third video of the day)
+
+Master's own format "Would you eat this at Grandma's?" (white background, two
+dishes per round, calm voice) is posted on the same account. Make one per day:
+
+```
+python -m autopilot.grandma --next --out output
+```
+`--next` takes the next `new` round from `grandma_rounds` in the idea queue
+(seasonal rounds with the soonest `expires` first), writes
+`scripts/grandma/<id>.json`, marks the round `in_progress` and, after a
+successful render, `used`. Dish images are cached in `cache/dishes/`; FLUX is
+used first (square images), Pollinations as fallback. Start it after the two
+explainer renders, not in parallel. Check 2 stills (dishes visible, white
+background, labels readable) and `monetizable_length: true`. If the queue has
+no new round, skip it and say so in the report.
+
 ## 4. Deliver
 
 - Copy each `output/<id>.mp4` and `output/<id>.json` to
@@ -64,6 +81,8 @@ images or captions.
 - Posting (automatic, via the Buffer API): once both videos passed the
   checks, run
   `python -m autopilot.post output/<id1>.json output/<id2>.json`
+  and for the Grandma video
+  `python -m autopilot.post output/<grandma-id>.json --times 15:00`
   It uploads each MP4 to Buffer and schedules it on the TikTok channel with
   caption, hashtags and the AI-generated label: video 1 at 18:00, video 2 at
   21:00 (Berlin; a time already past is posted right away). The key is a
@@ -76,5 +95,5 @@ images or captions.
 
 ## 5. Report
 
-One short message in German: the two titles, durations, where the files are,
+One short message in German: the titles (including the Grandma round), durations, where the files are,
 and anything that failed.

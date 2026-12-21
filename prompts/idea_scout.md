@@ -35,8 +35,10 @@ other runs write to it too.
    why it works, example link, what our pipeline would need). Do not change
    the pipeline yourself.
 5. Format "Would you eat this at Grandma's?" (see `formats`): add 1-2 new
-   rounds to `grandma_rounds`, each `{"id", "theme", "pairs": [[dish, dish] x10],
-   "status": "new", "added_at"}`. Each pair = one questionable retro dish vs one
+   rounds to `grandma_rounds` (the daily run posts one per day, so keep at least 5
+   `new` rounds waiting), each `{"id", "theme", "pairs": [[dish, dish] x10],
+   "status": "new", "added_at", "expires"}` (`expires` only for seasonal
+   themes, e.g. Christmas -> Dec 26; the video run takes those first). Each pair = one questionable retro dish vs one
    comfort dish, named so an image model can draw it. Never reuse a dish from
    an earlier round. Rotate themes (holidays, German/Polish/Italian grandma,
    70s party food, school lunch, war-time recipes).
