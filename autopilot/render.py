@@ -4,7 +4,7 @@ Usage:
     python -m autopilot.render scripts/example.json [--out output] [--offline]
 
 Pipeline per scene: narration (edge-tts, with word timings) -> image
-(Pollinations, 1080x1920) -> slow zoom/pan clip. Scenes are joined, word-level
+(FLUX 3.1 Fast via api.bfl.ai, falling back to Pollinations) -> slow zoom/pan clip. Scenes are joined, word-level
 captions are burned in, and a metadata JSON is written next to the MP4.
 
 --offline skips the network: silent audio with estimated word timings and
@@ -155,6 +155,75 @@ def placeholder_image(prompt: str, path: Path, seed: int) -> None:
     img.save(path, quality=92)
 
 
+# FLUX 3.1 Image (fast mode) from Black Forest Labs, about $0.015 per image.
+# The key is sent as header x-key: env BFL_API_KEY, or a network secret that
+# the cloud proxy injects for api.bfl.ai (then the placeholder below is
+# replaced). Without credit or access the run falls back to Pollinations.
+BFL_KEY = os.environ.get("BFL_API_KEY", "injected-by-proxy")
+BFL_URL = os.environ.get("BFL_API_URL", "https://api.bfl.ai/v1/flux-3.1-image")
+BFL_RESOLUTION = os.environ.get("BFL_RESOLUTION", "1MP")
+_bfl_disabled = os.environ.get("IMAGE_PROVIDER", "").lower() == "pollinations"
+
+
+def fetch_bfl(prompt: str, aspect_ratio: str = "9:16") -> bytes | None:
+    """One FLUX 3.1 Fast image as bytes, or None (and stop trying) on failure."""
+    global _bfl_disabled
+    if _bfl_disabled:
+        return None
+    headers = {"x-key": BFL_KEY, "accept": "application/json"}
+    body = {"prompt": prompt, "aspect_ratio": aspect_ratio, "resolution": BFL_RESOLUTION,
+            "mode": "fast", "output_format": "jpeg"}
+    reason = ""
+    for attempt in range(3):
+        try:
+            r = requests.post(BFL_URL, headers=headers, json=body, timeout=60)
+            if r.status_code in (401, 402, 403):
+                reason = f"HTTP {r.status_code} (key missing or no credit): {r.text[:120]}"
+                break
+            if r.status_code == 429:
+                time.sleep(10 * (attempt + 1))
+                continue
+            r.raise_for_status()
+            poll = r.json()["polling_url"]
+        except (requests.RequestException, KeyError, ValueError) as e:
+            reason = f"request error: {e}"
+            time.sleep(3)
+            continue
+        # Submitted and paid: from here on never submit again. Polling and
+        # result hosts vary by region (api.*.bfl.ai, delivery-*.bfl.ai), so
+        # the network must allow *.bfl.ai.
+        try:
+            deadline = time.time() + 180
+            while time.time() < deadline:
+                time.sleep(1.0)
+                res = requests.get(poll, headers=headers, timeout=30).json()
+                status = res.get("status")
+                if status == "Ready":
+                    url = res["result"]["sample"]
+                    try:
+                        img = requests.get(url, timeout=60)
+                        img.raise_for_status()
+                        return img.content
+                    except requests.RequestException as e:
+                        # Paid but not downloadable (e.g. host not allowed):
+                        # stop here instead of paying for retries.
+                        host = urllib.parse.urlparse(url).hostname
+                        print(f"  ! FLUX image not downloadable from {host}: {e}")
+                        _bfl_disabled = True
+                        return None
+                if status in ("Error", "Failed", "Request Moderated",
+                              "Content Moderated", "Task not found"):
+                    print(f"  ! FLUX {status}: {str(res)[:120]}")
+                    return None  # this prompt only; Pollinations tries it
+            reason = "timed out waiting for the result"
+        except (requests.RequestException, KeyError, ValueError) as e:
+            reason = f"result not reachable: {e}"
+        break
+    print(f"  ! FLUX unavailable ({reason}); using Pollinations for this run")
+    _bfl_disabled = True
+    return None
+
+
 # Pollinations free tier: 1 image per ~45 s per network. A key from
 # https://enter.pollinations.ai lifts the limit (env POLLINATIONS_API_KEY).
 POLL_KEY = os.environ.get("POLLINATIONS_API_KEY", "")
@@ -177,6 +246,16 @@ def fetch_image(prompt: str, path: Path, seed: int, offline: bool,
         if cached.exists():
             path.write_bytes(cached.read_bytes())
             return
+    data = fetch_bfl(full)
+    if data:
+        path.write_bytes(data)
+        img = Image.open(path).convert("RGB")
+        if img.size != (W, H):
+            img = _cover(img)
+        img.save(path, quality=92)
+        if cached:
+            cached.write_bytes(path.read_bytes())
+        return
     url = (
         "https://image.pollinations.ai/prompt/" + urllib.parse.quote(full)
         + f"?width={W}&height={H}&seed={seed}&nologo=true&model=flux"
@@ -213,7 +292,8 @@ def fetch_image(prompt: str, path: Path, seed: int, offline: bool,
 
 def _cover(img: Image.Image) -> Image.Image:
     scale = max(W / img.width, H / img.height)
-    img = img.resize((int(img.width * scale) + 1, int(img.height * scale) + 1))
+    img = img.resize((int(img.width * scale) + 1, int(img.height * scale) + 1),
+                     Image.LANCZOS)
     left, top = (img.width - W) // 2, (img.height - H) // 2
     return img.crop((left, top, left + W, top + H))
 

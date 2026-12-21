@@ -1,0 +1,192 @@
+{
+  "id": "2026-12-21-why-coke-cost-5-cents-for-73-years",
+  "format": "chart",
+  "title": "Why a Coke cost 5 cents for 73 years",
+  "caption": "A Coke cost 5 cents from 1886 to 1959. Here is why the price never moved 🥤 #money #economics #history #inflation #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "history",
+    "inflation",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "For seventy three years, a bottle of Coca-Cola cost exactly five cents. Through two world wars, the Great Depression, and prices that almost tripled.",
+      "visual": {
+        "type": "title",
+        "top": "A Coke cost",
+        "big": "5 cents",
+        "bottom": "for 73 years."
+      }
+    },
+    {
+      "text": "Look at this. From 1913 to 1959, the general price level in America nearly tripled. Rent, bread, wages, everything went up. Except one thing.",
+      "visual": {
+        "type": "line",
+        "y_suffix": "¢",
+        "y_max": 16,
+        "x_ticks": [
+          1913,
+          1936,
+          1959
+        ],
+        "y_ticks": [
+          5,
+          10,
+          15
+        ],
+        "gap_label": "~3x",
+        "source": "BLS CPI-U",
+        "series": [
+          {
+            "name": "Coke",
+            "color": "red",
+            "points": [
+              [
+                1913,
+                5
+              ],
+              [
+                1959,
+                5
+              ]
+            ]
+          },
+          {
+            "name": "5¢ of 1913, adjusted for prices",
+            "color": "gold",
+            "points": [
+              [
+                1913,
+                5
+              ],
+              [
+                1918,
+                7.6
+              ],
+              [
+                1920,
+                10.1
+              ],
+              [
+                1921,
+                9.0
+              ],
+              [
+                1929,
+                8.6
+              ],
+              [
+                1933,
+                6.6
+              ],
+              [
+                1940,
+                7.1
+              ],
+              [
+                1945,
+                9.1
+              ],
+              [
+                1947,
+                11.3
+              ],
+              [
+                1950,
+                12.2
+              ],
+              [
+                1955,
+                13.5
+              ],
+              [
+                1959,
+                14.7
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "It started in 1899. Two lawyers wanted to put Coca-Cola into bottles. The company sold them the bottling rights for one dollar. It sounds like a bargain, but it was a deal the company would regret for decades.",
+      "visual": {
+        "type": "number",
+        "from": 1,
+        "to": 1,
+        "prefix": "$",
+        "label": "for the bottling rights, 1899",
+        "color": "green"
+      }
+    },
+    {
+      "text": "And the contract fixed the price of the syrup, with no end date. Coca-Cola could not charge the bottlers more. The only way to grow was to sell more bottles.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Fixed syrup price.",
+          "No end date.",
+          "Sell MORE bottles."
+        ],
+        "highlight": 2
+      }
+    },
+    {
+      "text": "So the company painted one message on walls and signs all over the country. Drink Coca-Cola, five cents. Once everybody knew the price, raising it felt like breaking a promise.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Painted on",
+          "every wall:",
+          "\"5 CENTS\""
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "Then came vending machines. They took exactly one coin, a nickel. Switching them to a dime would have doubled the price overnight. And no customer would put up with that.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "one nickel",
+          "value": "5¢"
+        },
+        "right": {
+          "label": "one dime",
+          "value": "10¢",
+          "color": "red"
+        },
+        "vs": "→"
+      }
+    },
+    {
+      "text": "So Coca-Cola had a wild idea. It asked the US Treasury to create a seven and a half cent coin. The answer was no.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "A 7½¢ coin?",
+          "Treasury says:",
+          "NO."
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "In the end, inflation won. Ingredients kept getting more expensive, and by 1959 the nickel Coke was gone. Follow for more money history hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "1959:",
+          "the nickel Coke",
+          "is gone."
+        ],
+        "highlight": 1,
+        "color": "gold"
+      }
+    }
+  ]
+}
