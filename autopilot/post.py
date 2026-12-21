@@ -1,7 +1,13 @@
 """Post rendered videos to TikTok through the Buffer API.
 
 Usage:
-    python -m autopilot.post output/<id>.json [output/<id2>.json ...] [--times 18:00,21:00] [--now]
+    python -m autopilot.post output/<id>.json [output/<id2>.json ...] [--times 18:00,21:00] [--now] [--force]
+    python -m autopilot.post --stats     # views of every published video
+
+Warm-up gate: if at least three published videos are older than a day and none
+of them has a single view, TikTok is keeping the account out of every feed.
+Then nothing is posted (exit code 3) until the account gets views again from
+videos posted by hand in the TikTok app; --force overrides.
 
 Each JSON is the metadata file that autopilot.render writes next to the MP4.
 The video is uploaded to Buffer's upload service, then a TikTok post is
@@ -118,6 +124,38 @@ def create_post(channel_id: str, asset_id: str, text: str, due: dt.datetime | No
     return res["post"]
 
 
+STATS = """query($o: OrganizationId!){ posts(first:50, input:{organizationId:$o}){
+  edges { node { id channelId status text sentAt externalLink metrics { name value } } } } }"""
+
+
+def sent_posts(org_id: str, channel_id: str) -> list[dict]:
+    """Posts already published on the channel, with their views (Buffer metrics)."""
+    edges = gql(STATS, {"o": org_id})["posts"]["edges"]
+    out = []
+    for e in edges:
+        n = e["node"]
+        if n["channelId"] != channel_id or n["status"] != "sent" or not n.get("sentAt"):
+            continue
+        m = {x["name"]: x["value"] for x in n.get("metrics") or []}
+        out.append({"id": n["id"], "sentAt": n["sentAt"], "text": n["text"][:70],
+                    "views": m.get("Video Views"), "link": n.get("externalLink")})
+    return sorted(out, key=lambda x: x["sentAt"])
+
+
+def account_is_cold(posts: list[dict], min_posts: int = 3, min_age_h: int = 24) -> bool:
+    """True when TikTok shows the account nobody: at least `min_posts` published
+    posts older than `min_age_h` hours and not a single view on any of them.
+    Every public video gets at least a handful of views unless TikTok keeps the
+    account out of the feed (new-account trust check / suspected automation),
+    so posting more over the API only adds to the problem."""
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=min_age_h)
+    old = [p for p in posts
+           if dt.datetime.fromisoformat(p["sentAt"].replace("Z", "+00:00")) < cutoff]
+    if len(old) < min_posts:
+        return False
+    return all((p["views"] or 0) == 0 for p in posts)
+
+
 def slot(times: list[str], i: int) -> dt.datetime | None:
     """The i-th posting time today (Berlin); None means post now."""
     if i >= len(times):
@@ -128,15 +166,35 @@ def slot(times: list[str], i: int) -> dt.datetime | None:
     return t if t > now + dt.timedelta(minutes=5) else None
 
 
+def stats() -> None:
+    org_id, channel_id = tiktok_channel()
+    posts = sent_posts(org_id, channel_id)
+    for p in posts:
+        print(f"{p['sentAt'][:16]}  {str(p['views']):>6} views  {p['text']}")
+    print("account cold (0 views everywhere):", account_is_cold(posts))
+
+
 def main() -> None:
+    if sys.argv[1:] == ["--stats"]:
+        stats()
+        return
     ap = argparse.ArgumentParser()
     ap.add_argument("meta", nargs="+", help="metadata JSON(s) written by autopilot.render")
     ap.add_argument("--times", default=DEFAULT_TIMES, help="Berlin times, comma separated")
     ap.add_argument("--now", action="store_true", help="post everything immediately")
+    ap.add_argument("--force", action="store_true",
+                    help="post even when the account gets no views at all")
     args = ap.parse_args()
 
     times = [] if args.now else [t.strip() for t in args.times.split(",") if t.strip()]
     org_id, channel_id = tiktok_channel()
+    posted = sent_posts(org_id, channel_id)
+    if not args.force and account_is_cold(posted):
+        print(f"NOT POSTED: all {len(posted)} published videos have 0 views. "
+              "TikTok is not showing this account to anyone (new-account / automation "
+              "check). Post by hand in the TikTok app until videos get views; "
+              "see prompts/daily_run.md.", file=sys.stderr)
+        sys.exit(3)
     results = []
     for i, mpath in enumerate(args.meta):
         mpath = Path(mpath)
