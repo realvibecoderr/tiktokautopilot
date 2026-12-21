@@ -22,3 +22,10 @@ Rules that decide whether TikTok pays out:
 - `caption`: one line plus 3-5 hashtags. Mark as AI-generated when posting.
 
 Schema: see `scripts/example.json`.
+
+## Chart format (default since 2026-12-21)
+
+Same rules, but instead of `image_prompt` each scene has a `visual` (title,
+number, line, bars, compare, statement; see `autopilot/chart.py`). Data on
+screen must be real and sourced (`source` field). Save under `scripts/chart/`
+and add `"format": "chart"`.
