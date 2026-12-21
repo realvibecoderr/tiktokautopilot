@@ -1,0 +1,7 @@
+# Scout log
+
+- 2026-12-19: queue started with 10 topics (manual seed run). Top pick: gift card breakage (timely after Christmas).
+- 2026-12-20: added 8 topics + 2 grandma rounds (Christmas, 70s party buffet); 0 marked stale. Top pick: where returned Christmas gifts really go (timely until end of January), runner-up: the billion-dollar lottery jackpot that isn't.
+- 2026-12-20 (2. Lauf): added 8 topics + 1 grandma round (German Oma's Sunday table); 0 marked stale. Top pick: Ticketmaster's $16.4 billion in checkout fees (score 9), runner-up: America ran out of cows (beef at 75-year herd low).
+- 2026-12-21: added 8 topics + 1 grandma round (war-time ration kitchen); 0 marked stale. Top pick: why a Coke cost 5 cents for 73 years (score 9), runner-up: Hollywood accounting, the $1B movie that 'lost' $167M.
+- 2026-12-21 (2. Lauf): added 8 topics + 2 grandma rounds (Italian Nonna's Sunday lunch, 1960s school cafeteria); 0 marked stale. Top pick: the man who tried to buy a fighter jet with Pepsi points (score 9), runner-up: 1 billion Valentine's roses flown through Miami (timely until Feb 14).
