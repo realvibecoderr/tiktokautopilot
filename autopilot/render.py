@@ -4,7 +4,7 @@ Usage:
     python -m autopilot.render scripts/example.json [--out output] [--offline]
 
 Pipeline per scene: narration (edge-tts, with word timings) -> image
-(Pollinations, 1080x1920) -> slow zoom/pan clip. Scenes are joined, word-level
+(FLUX 3.1 Fast via api.bfl.ai, falling back to Pollinations) -> slow zoom/pan clip. Scenes are joined, word-level
 captions are burned in, and a metadata JSON is written next to the MP4.
 
 --offline skips the network: silent audio with estimated word timings and
@@ -14,8 +14,12 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import hashlib
 import json
+import os
 import random
+import re
+import ssl
 import subprocess
 import sys
 import tempfile
@@ -61,9 +65,22 @@ def probe_duration(path: Path) -> float:
 
 
 # ---------------------------------------------------------------- narration
+def _use_env_ca(edge_tts_module) -> None:
+    """edge-tts pins certifi's CA list; honor SSL_CERT_FILE (e.g. behind a
+    TLS-inspecting proxy such as the cloud sandbox) by swapping its context."""
+    cafile = os.environ.get("SSL_CERT_FILE")
+    if not cafile or not os.path.exists(cafile):
+        return
+    ctx = ssl.create_default_context(cafile=cafile)
+    import edge_tts.communicate as comm
+    if hasattr(comm, "SSL_CTX"):
+        comm.SSL_CTX = ctx
+
+
 async def _tts(text: str, voice: str, rate: str, mp3: Path) -> list[Word]:
     import edge_tts
 
+    _use_env_ca(edge_tts)
     words: list[Word] = []
     comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
     with open(mp3, "wb") as f:
@@ -73,6 +90,24 @@ async def _tts(text: str, voice: str, rate: str, mp3: Path) -> list[Word]:
             elif chunk["type"] == "WordBoundary":
                 start = chunk["offset"] / 1e7
                 words.append(Word(chunk["text"], start, start + chunk["duration"] / 1e7))
+    return words
+
+
+def _restore_punctuation(words: list[Word], text: str) -> list[Word]:
+    """edge-tts word boundaries drop punctuation; copy it back from the script
+    so caption groups break at sentence ends instead of running across them."""
+    tokens = text.split()
+    norm = lambda t: re.sub(r"[^a-z0-9]", "", t.lower())
+    ti = 0
+    for w in words:
+        key = norm(w.text)
+        for j in range(ti, min(ti + 3, len(tokens))):
+            if key and norm(tokens[j]).startswith(key):
+                trail = re.search(r"[.,?!:;]+$", tokens[j])
+                if trail and norm(tokens[j]) == key and not w.text.endswith(trail.group()):
+                    w.text += trail.group()
+                ti = j + 1
+                break
     return words
 
 
@@ -88,14 +123,16 @@ def narrate(text: str, voice: str, rate: str, workdir: Path, idx: int,
              "-t", f"{dur:.2f}", str(wav)])
         return wav, words, dur
     mp3 = workdir / f"scene{idx:02d}.mp3"
-    for attempt in range(3):
+    for attempt in range(6):
         try:
             words = asyncio.run(_tts(text, voice, rate, mp3))
             break
-        except Exception:  # network hiccups are common, retry
-            if attempt == 2:
+        except Exception as e:  # the service drops connections now and then
+            if attempt == 5:
                 raise
-            time.sleep(3)
+            print(f"  . voice retry {attempt + 1}: {type(e).__name__}")
+            time.sleep(10 * (attempt + 1))
+    words = _restore_punctuation(words, text)
     # pad a short pause after each scene so cuts don't feel rushed
     run(["ffmpeg", "-y", "-i", str(mp3), "-af", "apad=pad_dur=0.25",
          "-ar", "44100", "-ac", "2", str(wav)])
@@ -118,35 +155,128 @@ def placeholder_image(prompt: str, path: Path, seed: int) -> None:
     img.save(path, quality=92)
 
 
-def fetch_image(prompt: str, path: Path, seed: int, offline: bool) -> None:
+# FLUX 3.1 Image (fast mode) from Black Forest Labs, about $0.015 per image.
+# The key is sent as header x-key: env BFL_API_KEY, or a network secret that
+# the cloud proxy injects for api.bfl.ai (then the placeholder below is
+# replaced). Without credit or access the run falls back to Pollinations.
+BFL_KEY = os.environ.get("BFL_API_KEY", "injected-by-proxy")
+BFL_URL = os.environ.get("BFL_API_URL", "https://api.bfl.ai/v1/flux-3.1-image")
+BFL_RESOLUTION = os.environ.get("BFL_RESOLUTION", "1MP")
+_bfl_disabled = os.environ.get("IMAGE_PROVIDER", "").lower() == "pollinations"
+
+
+def fetch_bfl(prompt: str) -> bytes | None:
+    """One FLUX 3.1 Fast image as bytes, or None (and stop trying) on failure."""
+    global _bfl_disabled
+    if _bfl_disabled:
+        return None
+    headers = {"x-key": BFL_KEY, "accept": "application/json"}
+    body = {"prompt": prompt, "aspect_ratio": "9:16", "resolution": BFL_RESOLUTION,
+            "mode": "fast", "output_format": "jpeg"}
+    reason = ""
+    for attempt in range(3):
+        try:
+            r = requests.post(BFL_URL, headers=headers, json=body, timeout=60)
+            if r.status_code in (401, 402, 403):
+                reason = f"HTTP {r.status_code} (key missing or no credit): {r.text[:120]}"
+                break
+            if r.status_code == 429:
+                time.sleep(10 * (attempt + 1))
+                continue
+            r.raise_for_status()
+            poll = r.json()["polling_url"]
+            deadline = time.time() + 180
+            while time.time() < deadline:
+                time.sleep(1.0)
+                res = requests.get(poll, headers=headers, timeout=30).json()
+                status = res.get("status")
+                if status == "Ready":
+                    img = requests.get(res["result"]["sample"], timeout=60)
+                    img.raise_for_status()
+                    return img.content
+                if status in ("Error", "Failed", "Request Moderated",
+                              "Content Moderated", "Task not found"):
+                    print(f"  ! FLUX {status}: {str(res)[:120]}")
+                    return None  # this prompt only; Pollinations tries it
+            reason = "timed out"
+        except (requests.RequestException, KeyError, ValueError) as e:
+            reason = f"request error: {e}"
+            time.sleep(3)
+    print(f"  ! FLUX unavailable ({reason}); using Pollinations for this run")
+    _bfl_disabled = True
+    return None
+
+
+# Pollinations free tier: 1 image per ~45 s per network. A key from
+# https://enter.pollinations.ai lifts the limit (env POLLINATIONS_API_KEY).
+POLL_KEY = os.environ.get("POLLINATIONS_API_KEY", "")
+MIN_INTERVAL = 0 if POLL_KEY else 46.0
+_last_request = 0.0
+
+
+def fetch_image(prompt: str, path: Path, seed: int, offline: bool,
+                cache_dir: Path | None = None) -> None:
+    global _last_request
     if offline:
         placeholder_image(prompt, path, seed)
         return
     full = f"{prompt}, {IMAGE_STYLE}"
+    cached = None
+    if cache_dir:
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        key = hashlib.md5(f"{full}|{seed}".encode()).hexdigest()
+        cached = cache_dir / f"{key}.jpg"
+        if cached.exists():
+            path.write_bytes(cached.read_bytes())
+            return
+    data = fetch_bfl(full)
+    if data:
+        path.write_bytes(data)
+        img = Image.open(path).convert("RGB")
+        if img.size != (W, H):
+            img = _cover(img)
+        img.save(path, quality=92)
+        if cached:
+            cached.write_bytes(path.read_bytes())
+        return
     url = (
         "https://image.pollinations.ai/prompt/" + urllib.parse.quote(full)
         + f"?width={W}&height={H}&seed={seed}&nologo=true&model=flux"
     )
-    for attempt in range(4):
+    headers = {"Authorization": f"Bearer {POLL_KEY}"} if POLL_KEY else {}
+    for attempt in range(60):  # the free limit is per network and may be shared
+        wait = _last_request + MIN_INTERVAL - time.time()
+        if wait > 0:
+            time.sleep(wait)
         try:
-            r = requests.get(url, timeout=180)
+            r = requests.get(url, headers=headers, timeout=180)
             if r.ok and r.headers.get("content-type", "").startswith("image"):
                 path.write_bytes(r.content)
                 img = Image.open(path).convert("RGB")
                 if img.size != (W, H):
                     img = _cover(img)
                 img.save(path, quality=92)
+                if cached:
+                    cached.write_bytes(path.read_bytes())
+                _last_request = time.time()
                 return
-        except requests.RequestException:
-            pass
-        time.sleep(5 * (attempt + 1))
+            m = re.search(r"Retry after (\d+)s", r.text)
+            if m:  # rate limited: wait exactly as long as asked
+                print(f"  . rate limited ({r.status_code}), retry in {m.group(1)}s")
+                time.sleep(int(m.group(1)) + 1)  # be first in line when it opens
+                continue
+            print(f"  ! image HTTP {r.status_code}: {r.text[:120]}")
+        except requests.RequestException as e:
+            print(f"  ! image request error: {e}")
+        time.sleep(min(5 * (attempt + 1), 30))
     print(f"  ! image failed, using placeholder: {prompt[:50]}")
     placeholder_image(prompt, path, seed)
 
 
 def _cover(img: Image.Image) -> Image.Image:
     scale = max(W / img.width, H / img.height)
-    img = img.resize((int(img.width * scale) + 1, int(img.height * scale) + 1))
+    img = img.resize((int(img.width * scale) + 1, int(img.height * scale) + 1),
+                     Image.LANCZOS)
     left, top = (img.width - W) // 2, (img.height - H) // 2
     return img.crop((left, top, left + W, top + H))
 
@@ -235,7 +365,7 @@ def render(script_path: Path, out_dir: Path, offline: bool = False) -> Path:
     voice = script.get("voice", DEFAULT_VOICE)
     rate = script.get("rate", "+8%")
     out_dir.mkdir(parents=True, exist_ok=True)
-    seed_base = abs(hash(vid)) % 100000
+    seed_base = int(hashlib.md5(vid.encode()).hexdigest(), 16) % 100000  # stable across runs
 
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp)
@@ -244,7 +374,8 @@ def render(script_path: Path, out_dir: Path, offline: bool = False) -> Path:
             print(f"[{vid}] scene {i + 1}/{len(script['scenes'])}")
             wav, words, dur = narrate(scene["text"], voice, rate, work, i, offline)
             img = work / f"scene{i:02d}.jpg"
-            fetch_image(scene["image_prompt"], img, seed_base + i, offline)
+            fetch_image(scene["image_prompt"], img, seed_base + i, offline,
+                        out_dir / ".image-cache")
             clip = work / f"scene{i:02d}.mp4"
             scene_clip(img, wav, dur, clip, i)
             clips.append(clip)

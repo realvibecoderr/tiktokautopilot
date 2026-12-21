@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-19-why-airlines-sell-more-seats",
+  "title": "Why airlines sell more tickets than seats",
+  "hook_text": "YOUR SEAT WAS SOLD TWICE",
+  "caption": "Why airlines sell more tickets than the plane has seats ✈️ #money #economics #travel #didyouknow #business",
+  "hashtags": ["money", "economics", "travel", "didyouknow", "business"],
+  "scenes": [
+    {"text": "The seat you booked on your next flight? There is a real chance the airline sold it to someone else too. And that is completely legal.",
+     "image_prompt": "two identical boarding passes held side by side in front of an airplane window, dramatic light"},
+    {"text": "It is called overbooking. Airlines sell more tickets than the plane has seats, on purpose.",
+     "image_prompt": "busy airport departure gate crowded with travelers, large window with a plane outside at sunset"},
+    {"text": "Here is why. On almost every flight, some passengers never show up. They miss a connection, change plans, or just forget.",
+     "image_prompt": "empty airplane seat in a full cabin, soft window light, cinematic"},
+    {"text": "And an empty seat is money gone forever. Once the door closes, that seat can never be sold again. It is like a hotel room for one night only.",
+     "image_prompt": "airplane door closing seen from inside the jet bridge, cold blue light"},
+    {"text": "So airlines use huge amounts of data to predict exactly how many people will not come, and sell those seats a second time. Most days, the math works perfectly and nobody notices.",
+     "image_prompt": "glowing data dashboards and flight charts in a dark airline operations center"},
+    {"text": "But when the prediction is wrong, someone gets bumped. First the airline asks for volunteers and offers vouchers, cash or hotel nights.",
+     "image_prompt": "gate agent at an airport counter holding a travel voucher envelope, warm terminal lighting"},
+    {"text": "If nobody takes the deal, passengers can be denied boarding. In the US, the rules then often require the airline to pay cash compensation.",
+     "image_prompt": "traveler sitting alone at an empty gate watching a plane take off through the window"},
+    {"text": "So if you are flexible, a full flight can actually pay you to wait. Next time they ask for volunteers, listen closely. Follow for more money secrets.",
+     "image_prompt": "happy traveler holding a cash envelope and a coffee in an airport lounge, golden hour light"}
+  ]
+}
