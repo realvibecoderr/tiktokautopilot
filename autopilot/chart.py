@@ -84,12 +84,12 @@ class ChartScene(Scene):
         self.used = 0.0
         getattr(self, f"v_{kind}")(v)
         if v.get("source"):
-            src = T(f"Source: {v['source']}", 22, GREY, bold=False).move_to(DOWN * 3.45)
+            src = T(f"Source: {v['source']}", 22, GREY, bold=False).move_to(DOWN * 3.6)
             self.add(src)
         fade = 0 if self.last else 0.3
         hold = max(0.0, self.dur - self.used - fade)
         if hold:  # slow push-in so the frame never sits completely still
-            self.play(VGroup(*[m for m in self.mobjects if isinstance(m, VMobject)]).animate(rate_func=linear).scale(1.04), run_time=hold)
+            self.play(VGroup(*[m for m in self.mobjects if isinstance(m, VMobject)]).animate(rate_func=linear).scale(1.03), run_time=hold)
         if fade:
             self.play(*[FadeOut(m) for m in self.mobjects], run_time=fade)
 
@@ -202,9 +202,9 @@ class ChartScene(Scene):
         pre, suf = v.get("y_prefix", ""), v.get("y_suffix", "")
         ax = Axes(x_range=[x_min, x_max, (x_max - x_min) / 4],
                   y_range=[y_min, y_max, (y_max - y_min) / 4],
-                  x_length=6.6, y_length=6.6,
+                  x_length=6.2, y_length=6.4,
                   axis_config={"color": GREY, "stroke_width": 3, "include_tip": False,
-                               "include_ticks": False}).move_to(DOWN * 0.05 + LEFT * 0.35)
+                               "include_ticks": False}).move_to(UP * 0.25 + LEFT * 0.45)
         xt = VGroup(*[T(str(x), 26, GREY, bold=False).next_to(ax.c2p(x, y_min), DOWN, buff=0.18)
                       for x in v.get("x_ticks", [x_min, x_max])])
         yt = VGroup(*[T(f"{pre}{y:g}{suf}", 26, GREY, bold=False).next_to(ax.c2p(x_min, y), LEFT, buff=0.15)
