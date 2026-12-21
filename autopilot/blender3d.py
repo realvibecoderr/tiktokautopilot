@@ -106,7 +106,6 @@ def _build_and_render(spec_path: str, frame_dir: str) -> None:
     sc.cycles.samples = SAMPLES
     sc.cycles.use_denoising = True
     sc.cycles.max_bounces = 6
-    sc.render.use_persistent_data = True
     sc.render.resolution_x, sc.render.resolution_y = RENDER_W, RENDER_H
     sc.render.fps = FPS
     sc.frame_start, sc.frame_end = 1, N
@@ -344,14 +343,14 @@ def _build_and_render(spec_path: str, frame_dir: str) -> None:
     else:
         raise SystemExit(f"unknown 3D visual type: {kind}")
 
+    # Frame by frame: a single animation render with persistent data left
+    # metals black after the first shots (reflections not updated).
     only = os.environ.get("BLENDER_FRAMES")  # e.g. "10,60,120": stills for checks
-    if only:
-        for f in [int(x) for x in only.split(",")]:
-            sc.frame_set(min(N, f))
-            sc.render.filepath = str(Path(frame_dir) / f"f_{f:04d}.jpg")
-            bpy.ops.render.render(write_still=True)
-    else:
-        bpy.ops.render.render(animation=True)
+    frames = [int(x) for x in only.split(",")] if only else range(1, N + 1)
+    for f in frames:
+        sc.frame_set(min(N, f))
+        sc.render.filepath = str(Path(frame_dir) / f"f_{f:04d}.jpg")
+        bpy.ops.render.render(write_still=True)
 
 
 if __name__ == "__main__":
