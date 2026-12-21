@@ -165,13 +165,13 @@ BFL_RESOLUTION = os.environ.get("BFL_RESOLUTION", "1MP")
 _bfl_disabled = os.environ.get("IMAGE_PROVIDER", "").lower() == "pollinations"
 
 
-def fetch_bfl(prompt: str) -> bytes | None:
+def fetch_bfl(prompt: str, aspect_ratio: str = "9:16") -> bytes | None:
     """One FLUX 3.1 Fast image as bytes, or None (and stop trying) on failure."""
     global _bfl_disabled
     if _bfl_disabled:
         return None
     headers = {"x-key": BFL_KEY, "accept": "application/json"}
-    body = {"prompt": prompt, "aspect_ratio": "9:16", "resolution": BFL_RESOLUTION,
+    body = {"prompt": prompt, "aspect_ratio": aspect_ratio, "resolution": BFL_RESOLUTION,
             "mode": "fast", "output_format": "jpeg"}
     reason = ""
     for attempt in range(3):

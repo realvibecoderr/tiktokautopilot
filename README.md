@@ -20,3 +20,14 @@ whether it is long enough for Creator Rewards).
 Daily flow (planned): Claude picks a topic and writes a script following
 `prompts/script_writer.md` -> render -> post via the Buffer API -> read stats
 and adjust topics.
+
+Idea queue: a recurring scout run (`prompts/idea_scout.md`) researches new
+low-cost topics and writes them to `ideas/backlog.json` (live copy in the
+project files at `tiktok-autopilot/ideas/backlog.json`). The video run should
+take the highest-scored `new` topic, set it to `in_progress`, and to `used`
+once the video exists.
+
+Grandma format ("Would you eat this at Grandma's?"): minimalist white-screen
+video, two dishes per round, calm voice. `python -m autopilot.grandma --next`
+takes the next round from the idea queue and renders it; the daily run posts
+one per day at 15:00 Berlin on the same account.
