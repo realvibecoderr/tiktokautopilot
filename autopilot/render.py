@@ -191,9 +191,18 @@ def fetch_bfl(prompt: str) -> bytes | None:
                 res = requests.get(poll, headers=headers, timeout=30).json()
                 status = res.get("status")
                 if status == "Ready":
-                    img = requests.get(res["result"]["sample"], timeout=60)
-                    img.raise_for_status()
-                    return img.content
+                    url = res["result"]["sample"]
+                    try:
+                        img = requests.get(url, timeout=60)
+                        img.raise_for_status()
+                        return img.content
+                    except requests.RequestException as e:
+                        # Paid but not downloadable (e.g. host not allowed):
+                        # stop here instead of paying for retries.
+                        host = urllib.parse.urlparse(url).hostname
+                        print(f"  ! FLUX image not downloadable from {host}: {e}")
+                        _bfl_disabled = True
+                        return None
                 if status in ("Error", "Failed", "Request Moderated",
                               "Content Moderated", "Task not found"):
                     print(f"  ! FLUX {status}: {str(res)[:120]}")
