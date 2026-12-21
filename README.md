@@ -9,7 +9,9 @@ python -m autopilot.render scripts/example.json --offline  # pipeline test, no n
 ```
 
 Needs ffmpeg with libass. Network hosts: `speech.platform.bing.com` (voice),
-`image.pollinations.ai` (images).
+`image.pollinations.ai` (images). Pollinations free tier allows one image per
+~45 s, so a video with 8 scenes takes about 6 minutes; set `POLLINATIONS_API_KEY`
+to lift the limit. Fetched images are cached in `output/.image-cache/`.
 
 Output: `output/<id>.mp4` plus `output/<id>.json` (caption, hashtags, duration,
 whether it is long enough for Creator Rewards).
