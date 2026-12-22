@@ -12,7 +12,7 @@
   ],
   "scenes": [
     {
-      "text": "This gym chain has over seven thousand members per location. The building holds a few hundred. That is not a mistake.",
+      "text": "This gym chain has over seven thousand members per location. The building holds a few hundred.",
       "visual": {
         "type": "3d_bars",
         "items": [
