@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-22-why-your-gym-wants-you-to-stay-home",
+  "format": "chart",
+  "title": "Why your gym wants you to stay home",
+  "caption": "Over 7,000 members per gym, room for a few hundred. Here is how the math works 🏋️ #money #economics #gym #newyear #business",
+  "hashtags": [
+    "money",
+    "economics",
+    "gym",
+    "newyear",
+    "business"
+  ],
+  "scenes": [
+    {
+      "text": "This gym chain has over seven thousand members per location. The building holds a few hundred.",
+      "visual": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "members",
+            "value": 7182,
+            "color": "gold"
+          },
+          {
+            "label": "max. room",
+            "value": 350,
+            "color": "red"
+          }
+        ],
+        "title": "YOUR GYM WANTS\nYOU TO STAY HOME"
+      }
+    },
+    {
+      "text": "The chain is Planet Fitness. At the end of 2025 it had about twenty point eight million members in roughly twenty nine hundred clubs. Do the division, and you get about seven thousand two hundred people per gym.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 20.8,
+        "decimals": 1,
+        "suffix": "M",
+        "label": "members in 2,896 clubs",
+        "color": "gold",
+        "source": "Planet Fitness 10-K, 2025"
+      }
+    },
+    {
+      "text": "One analysis found typical clubs may hold between two hundred and three hundred fifty people. So if just one member in ten showed up at once, there would be a line around the block.",
+      "visual": {
+        "type": "bars",
+        "title": "If 1 in 10 showed up",
+        "items": [
+          {
+            "label": "people at the door",
+            "value": 718,
+            "color": "red"
+          },
+          {
+            "label": "maximum room",
+            "value": 350,
+            "color": "gold"
+          }
+        ],
+        "source": "Sherwood News, company data"
+      }
+    },
+    {
+      "text": "Here is the secret. A cheap monthly fee is easy to forget. It is small enough that you never get around to cancelling.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Small fee.",
+          "Easy to",
+          "FORGET."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "Economists tested this on almost eight thousand gym members. People on plans above seventy dollars a month went only about four times. That made each visit cost more than seventeen dollars.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 4.3,
+        "decimals": 1,
+        "label": "visits per month",
+        "color": "red",
+        "source": "DellaVigna & Malmendier, 2006"
+      }
+    },
+    {
+      "text": "They could have bought a ten visit pass, and paid only ten dollars each time. The paper has a perfect title. Paying Not to Go to the Gym.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "visit with pass",
+          "value": "$10",
+          "color": "green"
+        },
+        "right": {
+          "label": "visit on a plan",
+          "value": "$17",
+          "color": "red"
+        },
+        "source": "DellaVigna & Malmendier, 2006"
+      }
+    },
+    {
+      "text": "And quitting can be harder than joining. In 2024, US regulators passed a rule to make cancelling as easy as signing up. In 2025, a court threw it out.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Click to cancel?",
+          "Thrown out",
+          "IN COURT."
+        ],
+        "highlight": 2,
+        "color": "red",
+        "source": "8th Circuit, July 2025"
+      }
+    },
+    {
+      "text": "So this January, millions will sign up, and the gym already knows many will not come back. Be the member it did not plan for. Follow for more business models hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Use it",
+          "or",
+          "CANCEL IT."
+        ],
+        "highlight": 2,
+        "color": "green"
+      }
+    }
+  ]
+}

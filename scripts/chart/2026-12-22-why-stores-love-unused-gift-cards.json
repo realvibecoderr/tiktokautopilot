@@ -1,0 +1,142 @@
+{
+  "id": "2026-12-22-why-stores-love-unused-gift-cards",
+  "format": "chart",
+  "title": "Why stores love when you forget your gift card",
+  "caption": "Americans are sitting on about $27 billion in unused gift cards. Stores are fine with that 🎁 #money #economics #giftcard #christmas #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "giftcard",
+    "christmas",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "Americans are sitting on about twenty seven billion dollars in unused gift cards. And stores are perfectly fine with that.",
+      "visual": {
+        "type": "3d_text",
+        "text": "$27B",
+        "metal": "gold",
+        "title": "UNUSED\nGIFT CARDS"
+      }
+    },
+    {
+      "text": "In a 2024 survey, forty three percent of adults had at least one unused card or store credit. On average, it added up to two hundred and forty four dollars each. Three years earlier, it was only one hundred and sixteen.",
+      "visual": {
+        "type": "line",
+        "y_prefix": "$",
+        "y_max": 280,
+        "x_ticks": [
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "y_ticks": [
+          100,
+          200
+        ],
+        "source": "Bankrate surveys 2021-2024",
+        "series": [
+          {
+            "name": "Unused value per holder",
+            "color": "gold",
+            "points": [
+              [
+                2021,
+                116
+              ],
+              [
+                2022,
+                175
+              ],
+              [
+                2023,
+                187
+              ],
+              [
+                2024,
+                244
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "Now think about what a gift card really is. You hand the store cash today. It owes you something later. That is a loan, and the interest rate is zero.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 0,
+        "suffix": "%",
+        "label": "interest on your loan",
+        "color": "green"
+      }
+    },
+    {
+      "text": "But it gets better for the store. Some cards get lost. Some sit in a drawer with three dollars left on them. Accountants have a name for that money. They call it breakage.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Never redeemed?",
+          "Accountants call it",
+          "BREAKAGE"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "When a company expects a balance will never be used, it can count that money as revenue. No coffee poured. No product handed over.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "No product.",
+          "Still",
+          "REVENUE."
+        ],
+        "highlight": 2,
+        "color": "green"
+      }
+    },
+    {
+      "text": "How much can that be? In fiscal 2025, Starbucks reported about two hundred and twenty two million dollars of breakage. In a single year.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 222,
+        "prefix": "$",
+        "suffix": "M",
+        "label": "Starbucks breakage, fiscal 2025",
+        "color": "green",
+        "source": "Starbucks 10-K, FY2025"
+      }
+    },
+    {
+      "text": "You do have some protection. Under US federal law, the money on most gift cards cannot expire for at least five years. But the law cannot make you remember the card.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 5,
+        "suffix": " years",
+        "label": "minimum before funds expire",
+        "color": "blue",
+        "source": "US CARD Act"
+      }
+    },
+    {
+      "text": "So if you unwrap a gift card this week, spend it before it reaches the drawer. A forgotten card is a gift to the store. Follow for more money tricks hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Forgotten card",
+          "= a gift to",
+          "THE STORE"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    }
+  ]
+}

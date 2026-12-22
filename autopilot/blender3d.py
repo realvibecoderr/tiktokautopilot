@@ -197,6 +197,11 @@ def _build_and_render(spec_path: str, frame_dir: str) -> None:
     c.target, c.track_axis, c.up_axis = target, "TRACK_NEGATIVE_Z", "UP_Y"
 
     title_m = mat((1, 1, 1), 0, 0.5, emit=2.0)
+
+    def title_size(base, width):  # shrink long titles so they stay in frame
+        longest = max(len(l) for l in v["title"].replace("\\n", "\n").split("\n"))
+        return min(base, width / max(1, longest))
+
     kind = v.get("type")
 
     if kind == "3d_coin":
@@ -295,7 +300,7 @@ def _build_and_render(spec_path: str, frame_dir: str) -> None:
         k(hero, "rotation_euler", 1, math.radians(-25), 2)
         k(hero, "rotation_euler", F(0.18), 0.0, 2)
         if v.get("title"):
-            ttl = text(v["title"], 0.48, title_m, (0, 0, 4.4))
+            ttl = text(v["title"], title_size(0.48, 6.0), title_m, (0, 0, 3.2))
             pop(ttl, 0.4, 0.5)
         k(cam, "location", 1, (-4.0, -6.5, 1.6))
         k(cam, "location", F(0.5), (0, -6.2, 2.2))
@@ -334,7 +339,7 @@ def _build_and_render(spec_path: str, frame_dir: str) -> None:
                         (x, -0.2, h + 0.45), extrude=0.02)
             pop(name, s1 - 0.02, s1 + 0.06)
         if v.get("title"):
-            ttl = text(v["title"], 0.55, title_m, (0, 0.5, 5.6))
+            ttl = text(v["title"], title_size(0.55, 7.2), title_m, (0, 0.5, 5.5))
             pop(ttl, 0.05, 0.14)
         k(cam, "location", 1, (-2.2, -8.0, 2.0))
         k(cam, "location", N, (1.8, -8.6, 3.2))

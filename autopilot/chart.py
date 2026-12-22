@@ -157,7 +157,7 @@ class ChartScene(Scene):
                           fit(T(d["label"], 48, bold=False), 4.0)).arrange(DOWN, buff=0.35)
         l, r = side(L, "white"), side(R, "red")
         vs = T(v.get("vs", "vs"), 44, GREY, bold=False)
-        VGroup(l, vs, r).arrange(RIGHT, buff=0.5).move_to(UP * 2.0)
+        fit(VGroup(l, vs, r).arrange(RIGHT, buff=0.5)).move_to(UP * 2.0)
         step = self.share(0.15, hi=0.7)
         self.p(FadeIn(l, shift=RIGHT * 0.3), t=step)
         self.p(FadeIn(vs), t=0.25)
@@ -206,9 +206,10 @@ class ChartScene(Scene):
         pre, suf = v.get("y_prefix", ""), v.get("y_suffix", "")
         ax = Axes(x_range=[x_min, x_max, (x_max - x_min) / 4],
                   y_range=[y_min, y_max, (y_max - y_min) / 4],
-                  x_length=6.2, y_length=6.4,
+                  x_length=6.2, y_length=6.2,
                   axis_config={"color": GREY, "stroke_width": 3, "include_tip": False,
-                               "include_ticks": False}).move_to(UP * 0.25 + LEFT * 0.45)
+                               "include_ticks": False}).move_to(
+                      UP * 0.45 + (LEFT * 0.45 if v.get("gap_label") else RIGHT * 0.2))
         xt = VGroup(*[T(str(x), 26, GREY, bold=False).next_to(ax.c2p(x, y_min), DOWN, buff=0.18)
                       for x in v.get("x_ticks", [x_min, x_max])])
         yt = VGroup(*[T(f"{pre}{y:g}{suf}", 26, GREY, bold=False).next_to(ax.c2p(x_min, y), LEFT, buff=0.15)

@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-22-where-your-returned-christmas-gifts-go",
+  "format": "chart",
+  "title": "Where your returned Christmas gifts really go",
+  "caption": "Nearly 1 in 5 dollars of holiday sales comes back. A lot of it never sees a shelf again 📦 #money #economics #christmas #shopping #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "christmas",
+    "shopping",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "Almost a fifth of this season's holiday sales will come back. A lot will never see a shelf again.",
+      "visual": {
+        "type": "3d_text",
+        "text": "18.6%",
+        "metal": "gold",
+        "title": "OF HOLIDAY SALES\nCOME BACK"
+      }
+    },
+    {
+      "text": "American retailers expect eighteen point six percent of their holiday sales to be returned this year. Last year, it was sixteen point eight.",
+      "visual": {
+        "type": "bars",
+        "title": "Holiday sales returned",
+        "decimals": 1,
+        "suffix": "%",
+        "items": [
+          {
+            "label": "2025",
+            "value": 16.8,
+            "color": "grey"
+          },
+          {
+            "label": "2026 (expected)",
+            "value": 18.6,
+            "color": "red"
+          }
+        ],
+        "source": "NRF / ReturnPro, Dec 2026"
+      }
+    },
+    {
+      "text": "Online shopping makes it worse. You cannot try on a sweater through a screen. So online orders come back about twice as often as things bought in a store.",
+      "visual": {
+        "type": "bars",
+        "title": "Return rate, 2026",
+        "suffix": "%",
+        "items": [
+          {
+            "label": "bought online",
+            "value": 18,
+            "color": "red"
+          },
+          {
+            "label": "bought in a store",
+            "value": 9,
+            "color": "gold"
+          }
+        ],
+        "source": "Happy Returns, 2026"
+      }
+    },
+    {
+      "text": "Now follow the box. Somebody has to ship it, open it, check it, clean it, and pack it again. For a cheap item, that work can cost more than the item is worth.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Ship. Open. Check.",
+          "Clean. Repack.",
+          "WHO PAYS?"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "And even then, it is rarely as good as new. In one survey of clothing companies, only forty seven percent of returned items were sold again at full price.",
+      "visual": {
+        "type": "number",
+        "from": 100,
+        "to": 47,
+        "suffix": "%",
+        "label": "resold at full price",
+        "color": "gold",
+        "source": "SML RFID survey, 2023"
+      }
+    },
+    {
+      "text": "So what happens to the rest? Some of it gets marked down. Some is sold to liquidators, often for pennies on the dollar. They resell it, box by box.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Sold to liquidators",
+          "for",
+          "PENNIES."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "And some goes straight into the trash. One returns company estimates about five billion pounds of returned goods end up in American landfills every year.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 5,
+        "suffix": "B lbs",
+        "label": "of returns in landfills per year",
+        "color": "red",
+        "source": "Optoro estimate"
+      }
+    },
+    {
+      "text": "That is the truth about free returns. They are not free. Stores have to earn that money back somewhere, and that means prices. You pay, even if you never return a thing. Follow for more hidden costs in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Free returns",
+          "are",
+          "NOT FREE."
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    }
+  ]
+}
