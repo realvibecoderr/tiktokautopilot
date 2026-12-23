@@ -1,0 +1,348 @@
+{
+  "id": "2026-12-23-the-minimum-wage-frozen-since-2009",
+  "format": "chart",
+  "title": "The US minimum wage has not moved since 2009",
+  "caption": "Same job, same hour, a very different paycheck. It depends on the state line 💵 #money #economics #minimumwage #inflation #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "minimumwage",
+    "inflation",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "On January first, the same hour of work can pay seven twenty five, or seventeen seventy three.",
+      "visual": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Federal",
+            "value": 7.25,
+            "color": "red"
+          },
+          {
+            "label": "Washington",
+            "value": 17.73,
+            "color": "green"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "MINIMUM WAGE\n2027"
+      }
+    },
+    {
+      "text": "Washington State raises its minimum wage to seventeen dollars and seventy three cents. Drive across the border into Idaho, and it is still seven twenty five. That is the federal minimum.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "Washington",
+          "value": "$17.73",
+          "color": "green"
+        },
+        "right": {
+          "label": "Idaho",
+          "value": "$7.25"
+        },
+        "source": "State labor departments"
+      }
+    },
+    {
+      "text": "Since 1938, Congress has raised that number more than twenty times. Then, in July 2009, it stopped. More than seventeen years without a raise. That is the longest freeze ever.",
+      "visual": {
+        "type": "line",
+        "y_prefix": "$",
+        "y_max": 8,
+        "x_ticks": [
+          1938,
+          1968,
+          2009
+        ],
+        "y_ticks": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "source": "US Department of Labor",
+        "series": [
+          {
+            "name": "Federal minimum wage",
+            "color": "red",
+            "points": [
+              [
+                1938,
+                0.25
+              ],
+              [
+                1938.99,
+                0.25
+              ],
+              [
+                1939,
+                0.3
+              ],
+              [
+                1944.99,
+                0.3
+              ],
+              [
+                1945,
+                0.4
+              ],
+              [
+                1949.99,
+                0.4
+              ],
+              [
+                1950,
+                0.75
+              ],
+              [
+                1955.99,
+                0.75
+              ],
+              [
+                1956,
+                1
+              ],
+              [
+                1960.99,
+                1
+              ],
+              [
+                1961,
+                1.15
+              ],
+              [
+                1962.99,
+                1.15
+              ],
+              [
+                1963,
+                1.25
+              ],
+              [
+                1966.99,
+                1.25
+              ],
+              [
+                1967,
+                1.4
+              ],
+              [
+                1967.99,
+                1.4
+              ],
+              [
+                1968,
+                1.6
+              ],
+              [
+                1973.99,
+                1.6
+              ],
+              [
+                1974,
+                2
+              ],
+              [
+                1974.99,
+                2
+              ],
+              [
+                1975,
+                2.1
+              ],
+              [
+                1975.99,
+                2.1
+              ],
+              [
+                1976,
+                2.3
+              ],
+              [
+                1977.99,
+                2.3
+              ],
+              [
+                1978,
+                2.65
+              ],
+              [
+                1978.99,
+                2.65
+              ],
+              [
+                1979,
+                2.9
+              ],
+              [
+                1979.99,
+                2.9
+              ],
+              [
+                1980,
+                3.1
+              ],
+              [
+                1980.99,
+                3.1
+              ],
+              [
+                1981,
+                3.35
+              ],
+              [
+                1989.99,
+                3.35
+              ],
+              [
+                1990,
+                3.8
+              ],
+              [
+                1990.99,
+                3.8
+              ],
+              [
+                1991,
+                4.25
+              ],
+              [
+                1995.99,
+                4.25
+              ],
+              [
+                1996,
+                4.75
+              ],
+              [
+                1996.99,
+                4.75
+              ],
+              [
+                1997,
+                5.15
+              ],
+              [
+                2006.99,
+                5.15
+              ],
+              [
+                2007,
+                5.85
+              ],
+              [
+                2007.99,
+                5.85
+              ],
+              [
+                2008,
+                6.55
+              ],
+              [
+                2008.99,
+                6.55
+              ],
+              [
+                2009,
+                7.25
+              ],
+              [
+                2026,
+                7.25
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "But prices never stopped. In 1968, the minimum wage was one dollar sixty. That sounds tiny. In today's money, it is worth roughly fifteen dollars.",
+      "visual": {
+        "type": "compare",
+        "vs": "=",
+        "left": {
+          "label": "in 1968",
+          "value": "$1.60"
+        },
+        "right": {
+          "label": "today's money",
+          "value": "~$15",
+          "color": "green"
+        },
+        "source": "DOL, adjusted with BLS CPI"
+      }
+    },
+    {
+      "text": "So today's minimum wage buys only about half of what it bought back then. Same hour of work, half the groceries.",
+      "visual": {
+        "type": "bars",
+        "prefix": "~$",
+        "title": "Minimum wage in today's money",
+        "source": "DOL, adjusted with BLS CPI",
+        "items": [
+          {
+            "label": "1968",
+            "value": 15,
+            "color": "green"
+          },
+          {
+            "label": "2026",
+            "value": 7,
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Why does it not just go up on its own? Because the federal minimum is not tied to prices. Only Congress can change it. When Congress does nothing, inflation quietly cuts it every year.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "No vote?",
+          "Inflation makes",
+          "THE CUT"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "Some states simply stopped waiting for Washington, DC. At least fifteen of them raise their minimum on January first.",
+      "visual": {
+        "type": "number",
+        "to": 15,
+        "suffix": "+",
+        "label": "states raise it on January 1",
+        "color": "green"
+      }
+    },
+    {
+      "text": "But twenty states still use the federal number.",
+      "visual": {
+        "type": "number",
+        "to": 20,
+        "label": "states still at $7.25",
+        "color": "red",
+        "source": "US Department of Labor"
+      }
+    },
+    {
+      "text": "So your pay does not only depend on what you do. It also depends on which side of a state line you do it. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Same job.",
+          "Same hour.",
+          "OTHER STATE."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    }
+  ]
+}
