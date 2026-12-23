@@ -7,8 +7,9 @@ plus one Grandma video, all posted to TikTok automatically. Master picked the
 chart format on 2026-12-21; it replaces the AI-image explainers and costs
 nothing per video (no image API).
 
-Videos per day: **3 chart + 1 Grandma** (decided 2026-12-21). Do not post more
-than 4 a day: the account is new and still gets almost no views. Do it all without asking questions; report the result at the end.
+Videos per day: **3 chart + 1 Grandma** (decided 2026-12-21). Only
+**one per day** is posted (Master, 2026-12-23), the rest is queued for the
+following days. Do it all without asking questions; report the result at the end.
 
 ## 1. Get the latest code
 
@@ -129,32 +130,26 @@ no new round, skip it and say so in the report.
 - If the Mac is reachable (`device_commit_files`), also copy them to
   `/Users/lenn.art/Movies/TikTok-Videos/<YYYY-MM-DD>/`.
 - Commit the new scripts (not the MP4s) and push your branch.
-- Posting (automatic, via the Buffer API): once the videos passed the
-  checks, run
-  `.venv/bin/python -m autopilot.post output/<id1>.json output/<id2>.json output/<id3>.json --times 12:00,18:00,21:00`
-  and for the Grandma video
-  `.venv/bin/python -m autopilot.post output/<grandma-id>.json --times 15:00`
-  It uploads each MP4 to Buffer and schedules it on the TikTok channel with
-  caption, hashtags and the AI-generated label at the given Berlin times
-  (a time already past is posted right away). Keep at least 2 hours between
-  posts; if the run finishes late, push the remaining times later in the
-  evening (latest 22:30) instead of posting several at once. The key is a
-  network secret on the cloud environment (api.buffer.com and
-  uploads.buffer.com), so nothing has to be exported. If posting fails with
-  401/403, say in the report that the Buffer key is missing or invalid; the
-  files are still delivered. Never post a video twice: write the returned
-  post ids into `posted.json` in the day's videos folder and skip ids already
-  listed there.
-- Warm-up gate: `autopilot.post` refuses to post (exit code 3, "NOT POSTED")
-  while every published video still has 0 views, because TikTok is then
-  keeping the account out of all feeds and more API posts make it worse. In
-  that case do not retry and do not use `--force`; the files in the videos
-  folder and on the Mac are for Master to post by hand in the TikTok app.
-  Say so at the top of the report, with the current numbers from
-  `.venv/bin/python -m autopilot.post --stats`. Once a hand-posted video has
-  views, the gate opens again by itself.
+- Posting (automatic, via the Buffer API). Master wants finished videos always
+  posted, also while the account has 0 views (2026-12-23). Once the videos
+  passed the checks, run one command with all of them, most urgent first
+  (seasonal ones before evergreen ones):
+  `.venv/bin/python -m autopilot.post output/<id1>.json output/<id2>.json output/<id3>.json output/<grandma-id>.json`
+  It uploads each MP4 to Buffer and schedules it with caption, hashtags and
+  the AI-generated label at 18:00 Berlin on the next day that has no post yet:
+  one post per day, at most 7 days ahead. It skips a video whose caption is
+  already in Buffer, so nothing goes out twice and a re-run is safe. Videos
+  without a free day (`"skipped": "no free day"`) stay in the videos folder;
+  name them in the report. If a seasonal video would come too late, say so.
+  Write the returned post ids and dates into `posted.json` in the day's videos
+  folder. The key is a network secret on the cloud environment
+  (api.buffer.com and uploads.buffer.com), so nothing has to be exported. If
+  posting fails with 401/403, say in the report that the Buffer key is missing
+  or invalid; the files are still delivered.
+- Views so far: `.venv/bin/python -m autopilot.post --stats`. Put them in the
+  report in one line.
 
 ## 5. Report
 
 One short message in German: the titles (including the Grandma round), durations, where the files are,
-and anything that failed.
+the day each video is posted, and anything that failed.
