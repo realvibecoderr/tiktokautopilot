@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-23-the-empty-tower-in-times-square",
+  "format": "chart",
+  "title": "The empty tower that made $23 million a year",
+  "caption": "The New Year's Eve ball drops from a tower that stood almost empty for years, on purpose 🎆 #money #economics #newyork #newyearseve #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "newyork",
+    "newyearseve",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "This New York tower stood almost empty for years, and still made twenty three million dollars a year.",
+      "visual": {
+        "type": "3d_text",
+        "text": "$23M",
+        "metal": "gold",
+        "title": "THE EMPTY\nTOWER"
+      }
+    },
+    {
+      "text": "You have probably seen it. It is One Times Square, the building where the New Year's Eve ball drops. Every December, the whole world stares at its roof. But for years, almost nobody worked inside.",
+      "visual": {
+        "type": "title",
+        "top": "The ball drops at",
+        "big": "1 Times Sq",
+        "bottom": "almost empty inside",
+        "color": "gold"
+      }
+    },
+    {
+      "text": "In 1995, the investment bank Lehman Brothers bought it for twenty seven and a half million dollars. The floors were small, and turning them into modern offices looked like a bad deal.",
+      "visual": {
+        "type": "number",
+        "to": 27.5,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "M",
+        "label": "Lehman Brothers paid, 1995",
+        "color": "blue"
+      }
+    },
+    {
+      "text": "So they did something strange. They left most of the floors empty, and covered the outside in billboards.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Empty inside.",
+          "Outside:",
+          "BILLBOARDS"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "Just two years later, Lehman sold the tower for more than one hundred million dollars. That is roughly four times what it had paid.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "bought 1995",
+          "value": "$27.5M"
+        },
+        "right": {
+          "label": "sold 1997",
+          "value": "$100M+",
+          "color": "green"
+        }
+      }
+    },
+    {
+      "text": "And the signs kept earning. In 2009, they brought in about seventeen million dollars a year. By 2012, it was more than twenty three million.",
+      "visual": {
+        "type": "bars",
+        "prefix": "$",
+        "suffix": "M",
+        "title": "Billboard income per year",
+        "source": "Wall Street Journal, 2012",
+        "items": [
+          {
+            "label": "2009",
+            "value": 17,
+            "color": "blue"
+          },
+          {
+            "label": "2012",
+            "value": 23,
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "That was eighty five percent of all the money the building made. A drugstore rented the lower floors. Most of the rest sat vacant.",
+      "visual": {
+        "type": "number",
+        "to": 85,
+        "suffix": "%",
+        "label": "of revenue came from signs",
+        "color": "gold",
+        "source": "2012 filings"
+      }
+    },
+    {
+      "text": "Think about that. A normal landlord sells space. This one sold attention. The building was never the product. The view of it was.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Not selling space.",
+          "Selling",
+          "ATTENTION"
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "In 2022, the owner started a five hundred million dollar renovation. But the lesson stays. So when the ball drops this year, look at the giant screens below it. That is the real business. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Don't watch the ball.",
+          "Watch",
+          "THE SCREENS"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    }
+  ]
+}

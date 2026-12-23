@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-23-what-the-12-days-of-christmas-cost",
+  "format": "chart",
+  "title": "What the 12 Days of Christmas would cost you in 2026",
+  "caption": "One bank has priced every gift in this song since 1984. The 2026 bill is wild 🎄 #money #economics #christmas #inflation #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "christmas",
+    "inflation",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "Buying every gift in The Twelve Days of Christmas would cost you two hundred twenty three thousand dollars.",
+      "visual": {
+        "type": "3d_text",
+        "text": "$223,602",
+        "metal": "gold",
+        "title": "12 DAYS OF\nCHRISTMAS"
+      }
+    },
+    {
+      "text": "And yes, somebody actually checks. Since 1984, the bank PNC has priced the whole song like a shopping list. Back then, one set of all twelve gifts cost about twenty thousand dollars.",
+      "visual": {
+        "type": "title",
+        "top": "One set in 1984",
+        "big": "~$20,000",
+        "bottom": "for all 12 gifts",
+        "color": "green",
+        "source": "PNC Christmas Price Index"
+      }
+    },
+    {
+      "text": "This year, one set costs almost fifty three thousand. That is up two point seven percent, and nearly twelve thousand dollars more than in 2021.",
+      "visual": {
+        "type": "line",
+        "y_prefix": "$",
+        "y_suffix": "k",
+        "y_max": 60,
+        "x_ticks": [
+          2021,
+          2023,
+          2026
+        ],
+        "y_ticks": [
+          20,
+          40,
+          60
+        ],
+        "source": "PNC Christmas Price Index",
+        "series": [
+          {
+            "name": "One set of gifts",
+            "color": "gold",
+            "points": [
+              [
+                2021,
+                41.206
+              ],
+              [
+                2022,
+                45.523
+              ],
+              [
+                2023,
+                46.73
+              ],
+              [
+                2024,
+                49.263
+              ],
+              [
+                2025,
+                51.476
+              ],
+              [
+                2026,
+                52.983
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "The most surprising part is the birds. Seven swans alone cost more than thirteen thousand dollars. The five gold rings? Only about sixteen hundred.",
+      "visual": {
+        "type": "bars",
+        "prefix": "$",
+        "source": "PNC Christmas Price Index 2026",
+        "items": [
+          {
+            "label": "7 swans",
+            "value": 13387.5,
+            "color": "blue"
+          },
+          {
+            "label": "12 drummers",
+            "value": 4450,
+            "color": "red"
+          },
+          {
+            "label": "5 gold rings",
+            "value": 1649.9,
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "But here is where it gets interesting. The rings did not get one cent more expensive this year. The eleven pipers went up more than seven percent. The twelve drummers, more than eight.",
+      "visual": {
+        "type": "bars",
+        "prefix": "+",
+        "suffix": "%",
+        "decimals": 1,
+        "title": "Price change in 2026",
+        "source": "PNC Christmas Price Index 2026",
+        "items": [
+          {
+            "label": "5 gold rings",
+            "value": 0,
+            "color": "gold"
+          },
+          {
+            "label": "7 swans",
+            "value": 2.0,
+            "color": "blue"
+          },
+          {
+            "label": "11 pipers",
+            "value": 7.3,
+            "color": "red"
+          },
+          {
+            "label": "12 drummers",
+            "value": 8.4,
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Why? A factory can learn to work faster. Twelve drummers still need just as long to play a song. Economists call that Baumol's cost disease.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Economists call it",
+          "Baumol's",
+          "COST DISEASE"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "Now the expensive part. If you follow the song literally, you buy the gifts again in every verse. That is not twelve gifts. It is three hundred sixty four.",
+      "visual": {
+        "type": "number",
+        "to": 364,
+        "label": "gifts if you repeat every verse",
+        "color": "green"
+      }
+    },
+    {
+      "text": "And that is how you reach two hundred twenty three thousand dollars. So the silliest price index in America teaches a real lesson. Things can get cheaper to make. People's time usually does not. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Things get cheaper.",
+          "People's time",
+          "DOES NOT."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    }
+  ]
+}
