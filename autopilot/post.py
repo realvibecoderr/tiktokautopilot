@@ -1,21 +1,21 @@
 """Post rendered videos to TikTok through the Buffer API.
 
 Usage:
-    python -m autopilot.post output/<id>.json [output/<id2>.json ...] [--times 18:00,21:00] [--now] [--force]
+    python -m autopilot.post output/<id>.json [output/<id2>.json ...] [--time 18:00] [--now]
     python -m autopilot.post --stats     # views of every published video
 
-Warm-up gate: if at least three published videos are older than a day and none
-of them has a single view, TikTok is keeping the account out of every feed.
-Then nothing is posted (exit code 3) until the account gets views again from
-videos posted by hand in the TikTok app; --force overrides.
+One post per day (Master's decision, 2026-12-23): each video goes to the next
+day (Europe/Berlin) on which nothing was sent or scheduled yet, in the order
+given. A video whose caption is already in Buffer is skipped, and videos that
+find no free day within --max-days are reported and left out. Accounts with 0
+views only get a warning; posting goes on.
 
 Each JSON is the metadata file that autopilot.render writes next to the MP4.
 The video is uploaded to Buffer's upload service, then a TikTok post is
 created with the caption, the hashtags and the "AI-generated" disclosure.
 
-Posts are spread over the day: the n-th video goes out at the n-th time of
---times (Europe/Berlin). A time that has already passed today is posted now,
-or with --now everything is posted at once.
+--now posts today even if the day is taken (still never a video twice). A
+--time that has already passed today is posted right away.
 
 The API key comes from BUFFER_API_KEY. In the cloud environment it is stored
 as a network secret for api.buffer.com and uploads.buffer.com, so the proxy
@@ -38,7 +38,8 @@ import requests
 API = "https://api.buffer.com"
 UPLOADS = "https://uploads.buffer.com/uploads"
 TZ = ZoneInfo("Europe/Berlin")
-DEFAULT_TIMES = "18:00,21:00"
+DEFAULT_TIME = "18:00"
+MAX_DAYS = 7
 
 
 def _key() -> str:
@@ -124,17 +125,28 @@ def create_post(channel_id: str, asset_id: str, text: str, due: dt.datetime | No
     return res["post"]
 
 
-STATS = """query($o: OrganizationId!){ posts(first:50, input:{organizationId:$o}){
-  edges { node { id channelId status text sentAt externalLink metrics { name value } } } } }"""
+POSTS = """query($o: OrganizationId!, $after: String){
+  posts(first:50, after:$after, input:{organizationId:$o}){
+    pageInfo { hasNextPage endCursor }
+    edges { node { id channelId status text dueAt sentAt externalLink metrics { name value } } } } }"""
 
 
-def sent_posts(org_id: str, channel_id: str) -> list[dict]:
-    """Posts already published on the channel, with their views (Buffer metrics)."""
-    edges = gql(STATS, {"o": org_id})["posts"]["edges"]
+def channel_posts(org_id: str, channel_id: str) -> list[dict]:
+    """Every post of the channel in Buffer, whatever its status."""
+    out, after = [], None
+    while True:
+        page = gql(POSTS, {"o": org_id, "after": after})["posts"]
+        out += [e["node"] for e in page["edges"] if e["node"]["channelId"] == channel_id]
+        if not page["pageInfo"]["hasNextPage"]:
+            return out
+        after = page["pageInfo"]["endCursor"]
+
+
+def sent_posts(posts: list[dict]) -> list[dict]:
+    """The published ones among `posts`, with their views (Buffer metrics)."""
     out = []
-    for e in edges:
-        n = e["node"]
-        if n["channelId"] != channel_id or n["status"] != "sent" or not n.get("sentAt"):
+    for n in posts:
+        if n["status"] != "sent" or not n.get("sentAt"):
             continue
         m = {x["name"]: x["value"] for x in n.get("metrics") or []}
         out.append({"id": n["id"], "sentAt": n["sentAt"], "text": n["text"][:70],
@@ -146,8 +158,7 @@ def account_is_cold(posts: list[dict], min_posts: int = 3, min_age_h: int = 24) 
     """True when TikTok shows the account nobody: at least `min_posts` published
     posts older than `min_age_h` hours and not a single view on any of them.
     Every public video gets at least a handful of views unless TikTok keeps the
-    account out of the feed (new-account trust check / suspected automation),
-    so posting more over the API only adds to the problem."""
+    account out of the feed (new-account trust check / suspected automation)."""
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=min_age_h)
     old = [p for p in posts
            if dt.datetime.fromisoformat(p["sentAt"].replace("Z", "+00:00")) < cutoff]
@@ -156,19 +167,29 @@ def account_is_cold(posts: list[dict], min_posts: int = 3, min_age_h: int = 24) 
     return all((p["views"] or 0) == 0 for p in posts)
 
 
-def slot(times: list[str], i: int) -> dt.datetime | None:
-    """The i-th posting time today (Berlin); None means post now."""
-    if i >= len(times):
-        return None
-    h, m = map(int, times[i].split(":"))
-    now = dt.datetime.now(TZ)
-    t = now.replace(hour=h, minute=m, second=0, microsecond=0)
-    return t if t > now + dt.timedelta(minutes=5) else None
+def berlin(iso: str) -> dt.datetime:
+    return dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(TZ)
+
+
+def busy_days(posts: list[dict]) -> set[dt.date]:
+    """Berlin days on which a post was sent or is waiting to be sent."""
+    return {berlin(p.get("sentAt") or p["dueAt"]).date() for p in posts
+            if p["status"] != "error" and (p.get("sentAt") or p.get("dueAt"))}
+
+
+def next_slot(busy: set[dt.date], time_: str, now: dt.datetime,
+              max_days: int = MAX_DAYS) -> dt.datetime | None:
+    """`time_` on the first free day from today on, or None if all are taken."""
+    h, m = map(int, time_.split(":"))
+    for d in range(max_days):
+        day = now.date() + dt.timedelta(days=d)
+        if day not in busy:
+            return dt.datetime(day.year, day.month, day.day, h, m, tzinfo=TZ)
+    return None
 
 
 def stats() -> None:
-    org_id, channel_id = tiktok_channel()
-    posts = sent_posts(org_id, channel_id)
+    posts = sent_posts(channel_posts(*tiktok_channel()))
     for p in posts:
         print(f"{p['sentAt'][:16]}  {str(p['views']):>6} views  {p['text']}")
     print("account cold (0 views everywhere):", account_is_cold(posts))
@@ -180,33 +201,37 @@ def main() -> None:
         return
     ap = argparse.ArgumentParser()
     ap.add_argument("meta", nargs="+", help="metadata JSON(s) written by autopilot.render")
-    ap.add_argument("--times", default=DEFAULT_TIMES, help="Berlin times, comma separated")
+    ap.add_argument("--time", default=DEFAULT_TIME, help="Berlin time of the daily post")
     ap.add_argument("--now", action="store_true", help="post everything immediately")
-    ap.add_argument("--force", action="store_true",
-                    help="post even when the account gets no views at all")
+    ap.add_argument("--max-days", type=int, default=MAX_DAYS,
+                    help="how many days ahead to look for a free day")
     args = ap.parse_args()
 
-    times = [] if args.now else [t.strip() for t in args.times.split(",") if t.strip()]
     org_id, channel_id = tiktok_channel()
-    posted = sent_posts(org_id, channel_id)
-    if not args.force and account_is_cold(posted):
-        print(f"NOT POSTED: all {len(posted)} published videos have 0 views. "
-              "TikTok is not showing this account to anyone (new-account / automation "
-              "check). Post by hand in the TikTok app until videos get views; "
-              "see prompts/daily_run.md.", file=sys.stderr)
-        sys.exit(3)
-    results = []
-    for i, mpath in enumerate(args.meta):
-        mpath = Path(mpath)
-        meta = json.loads(mpath.read_text())
+    posts = channel_posts(org_id, channel_id)
+    if account_is_cold(sent_posts(posts)):
+        print("warning: all published videos have 0 views", file=sys.stderr)
+    known = {p["text"].strip() for p in posts if p["status"] != "error"}
+    busy = busy_days(posts)
+    for mpath in map(Path, args.meta):
+        meta = json.loads(mpath.read_text(encoding="utf-8"))
+        text = caption_text(meta)
+        if text in known:
+            print(json.dumps({"id": meta.get("id"), "skipped": "already in Buffer"}), flush=True)
+            continue
+        now = dt.datetime.now(TZ)
+        due = None if args.now else next_slot(busy, args.time, now, args.max_days)
+        if due is None and not args.now:
+            print(json.dumps({"id": meta.get("id"), "skipped": "no free day"}), flush=True)
+            continue
+        if due and due <= now + dt.timedelta(minutes=5):
+            due = None  # today's time has passed: post right away
         video = mpath.parent / meta.get("file", mpath.with_suffix(".mp4").name)
-        asset = upload_video(video, org_id)
-        post = create_post(channel_id, asset, caption_text(meta), slot(times, i))
-        results.append({"id": meta.get("id"), "post_id": post["id"],
-                        "status": post["status"], "dueAt": post.get("dueAt")})
-        print(json.dumps(results[-1]), flush=True)
-    if not results:
-        sys.exit(1)
+        post = create_post(channel_id, upload_video(video, org_id), text, due)
+        known.add(text)
+        busy.add((due or now).date())
+        print(json.dumps({"id": meta.get("id"), "post_id": post["id"],
+                          "status": post["status"], "dueAt": post.get("dueAt")}), flush=True)
 
 
 if __name__ == "__main__":

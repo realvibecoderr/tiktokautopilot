@@ -30,4 +30,4 @@ once the video exists.
 Grandma format ("Would you eat this at Grandma's?"): minimalist white-screen
 video, two dishes per round, calm voice. `python -m autopilot.grandma --next`
 takes the next round from the idea queue and renders it; the daily run posts
-one per day at 15:00 Berlin on the same account.
+one per day on the same account (one post per day in total, the rest queues up).
