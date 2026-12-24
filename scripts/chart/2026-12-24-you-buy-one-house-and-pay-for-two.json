@@ -1,0 +1,280 @@
+{
+  "id": "2026-12-24-you-buy-one-house-and-pay-for-two",
+  "format": "chart",
+  "title": "You buy one house and pay for more than two",
+  "caption": "The biggest price on a house is not on the sign 🏠 #money #economics #mortgage #housing #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "mortgage",
+    "housing",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "Borrow three hundred thousand dollars for a house, and the interest alone can cost four hundred twenty nine thousand.",
+      "visual": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "LOAN",
+            "value": 300,
+            "color": "green"
+          },
+          {
+            "label": "INTEREST",
+            "value": 429,
+            "color": "red"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "K",
+        "title": "THE REAL PRICE\nOF A HOUSE"
+      }
+    },
+    {
+      "text": "In mid December 2026, the average thirty year mortgage rate in America was seven point one five percent.",
+      "visual": {
+        "type": "number",
+        "to": 7.15,
+        "decimals": 2,
+        "suffix": "%",
+        "label": "average 30-year rate",
+        "color": "red",
+        "source": "Freddie Mac, Dec 17, 2026"
+      }
+    },
+    {
+      "text": "At that rate, the payment is about two thousand and twenty six dollars a month. Before taxes, and before insurance. Now look inside your very first payment.",
+      "visual": {
+        "type": "number",
+        "to": 2026,
+        "prefix": "$",
+        "label": "every month, for 30 years",
+        "source": "Standard loan formula"
+      }
+    },
+    {
+      "text": "About one thousand seven hundred eighty eight dollars is interest. Only about two hundred thirty nine dollars pays for the actual house.",
+      "visual": {
+        "type": "bars",
+        "prefix": "$",
+        "title": "Your first payment",
+        "source": "$300,000 loan at 7.15%",
+        "items": [
+          {
+            "label": "Interest",
+            "value": 1788,
+            "color": "red"
+          },
+          {
+            "label": "The house",
+            "value": 239,
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Is that a trick? No, it is just math. Interest is charged on what you still owe. And on day one, you owe everything.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Interest is",
+          "charged on what",
+          "YOU STILL OWE"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "So the loan shrinks painfully slowly. After ten years of payments, you still owe about two hundred fifty eight thousand dollars. It takes more than twenty years until most of your payment goes to the house.",
+      "visual": {
+        "type": "line",
+        "y_prefix": "$",
+        "y_suffix": "K",
+        "y_max": 320,
+        "x_ticks": [
+          0,
+          10,
+          20,
+          30
+        ],
+        "y_ticks": [
+          100,
+          200,
+          300
+        ],
+        "source": "$300,000 loan at 7.15%, by year",
+        "series": [
+          {
+            "name": "What you still owe",
+            "color": "red",
+            "points": [
+              [
+                0,
+                300.0
+              ],
+              [
+                1,
+                297.0
+              ],
+              [
+                2,
+                293.9
+              ],
+              [
+                3,
+                290.4
+              ],
+              [
+                4,
+                286.8
+              ],
+              [
+                5,
+                282.8
+              ],
+              [
+                6,
+                278.6
+              ],
+              [
+                7,
+                274.1
+              ],
+              [
+                8,
+                269.2
+              ],
+              [
+                9,
+                264.0
+              ],
+              [
+                10,
+                258.3
+              ],
+              [
+                11,
+                252.3
+              ],
+              [
+                12,
+                245.8
+              ],
+              [
+                13,
+                238.9
+              ],
+              [
+                14,
+                231.4
+              ],
+              [
+                15,
+                223.3
+              ],
+              [
+                16,
+                214.7
+              ],
+              [
+                17,
+                205.5
+              ],
+              [
+                18,
+                195.5
+              ],
+              [
+                19,
+                184.8
+              ],
+              [
+                20,
+                173.4
+              ],
+              [
+                21,
+                161.0
+              ],
+              [
+                22,
+                147.8
+              ],
+              [
+                23,
+                133.6
+              ],
+              [
+                24,
+                118.3
+              ],
+              [
+                25,
+                102.0
+              ],
+              [
+                26,
+                84.4
+              ],
+              [
+                27,
+                65.5
+              ],
+              [
+                28,
+                45.2
+              ],
+              [
+                29,
+                23.4
+              ],
+              [
+                30,
+                0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "text": "Now change one single number. In 2021, rates were around three percent. The same loan would cost about four hundred fifty five thousand in total. At today's rate, it is seven hundred twenty nine thousand.",
+      "visual": {
+        "type": "bars",
+        "prefix": "$",
+        "suffix": "K",
+        "title": "Total paid back",
+        "source": "$300,000 loan over 30 years",
+        "items": [
+          {
+            "label": "at 3%",
+            "value": 455,
+            "color": "green"
+          },
+          {
+            "label": "at 7.15%",
+            "value": 729,
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Same house. Same street. Same loan. Only the rate is different, and it costs you hundreds of thousands. So the biggest price on a house is often not on the sign. It is the rate. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Same house.",
+          "Same loan.",
+          "OTHER RATE."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    }
+  ]
+}
