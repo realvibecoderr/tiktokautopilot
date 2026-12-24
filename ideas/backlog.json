@@ -2870,9 +2870,9 @@
       "fit_3d": 3,
       "scene_3d": {
         "type": "3d_text",
-        "text": "1 → 14",
-        "metal": "silver",
-        "title": "PAPERCLIP\nTO HOUSE"
+        "text": "$50,000",
+        "metal": "gold",
+        "title": "HOUSE FOR ONE\nPAPERCLIP"
       },
       "timely": false,
       "expires": null,
