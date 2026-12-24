@@ -163,14 +163,14 @@ def say(text: str, work: Path, name: str, pad: float, offline: bool) -> tuple[Pa
              "-t", f"{dur:.2f}", str(wav)])
         return wav, dur
     mp3 = work / f"{name}.mp3"
-    for attempt in range(3):
+    for attempt in range(6):
         try:
             asyncio.run(_tts(text, mp3))
             break
-        except Exception:
-            if attempt == 2:
+        except Exception:  # the service drops connections now and then
+            if attempt == 5:
                 raise
-            time.sleep(3)
+            time.sleep(10 * (attempt + 1))
     run(["ffmpeg", "-y", "-i", str(mp3), "-af", f"apad=pad_dur={pad}",
          "-ar", "44100", "-ac", "2", str(wav)])
     return wav, probe_duration(wav)

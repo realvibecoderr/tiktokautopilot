@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-24-states-hold-70-billion-in-forgotten-money",
+  "format": "chart",
+  "title": "States are holding about $70 billion that belongs to ordinary people",
+  "caption": "About 1 in 7 people in the US has money waiting. Searching is free 💰 #money #unclaimedmoney #economics #personalfinance #didyouknow",
+  "hashtags": [
+    "money",
+    "unclaimedmoney",
+    "economics",
+    "personalfinance",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "American states are sitting on about seventy billion dollars. And it does not belong to them.",
+      "visual": {
+        "type": "3d_text",
+        "text": "$70B",
+        "metal": "gold",
+        "title": "NOBODY HAS\nCLAIMED THIS"
+      }
+    },
+    {
+      "text": "It belongs to ordinary people who forgot about it. The estimate is that about one in seven people in the US has something waiting.",
+      "visual": {
+        "type": "title",
+        "top": "About",
+        "big": "1 in 7",
+        "bottom": "people is owed money",
+        "color": "gold"
+      }
+    },
+    {
+      "text": "Where does it come from? A last paycheck you never picked up. The deposit from your old apartment's power company. A bank account you forgot. A refund check that got lost in the mail.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Last paychecks",
+          "Old deposits",
+          "Lost checks",
+          "FORGOTTEN CASH"
+        ],
+        "highlight": 3,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "The company cannot just keep that money. If it hears nothing from you for long enough, usually a few years, the law makes it hand the cash to the state.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "No contact",
+          "for years?",
+          "THE STATE GETS IT"
+        ],
+        "highlight": 2,
+        "color": "blue"
+      }
+    },
+    {
+      "text": "And the state keeps it safe until you ask. In fiscal 2024, states gave back about four and a half billion dollars. That sounds huge, until you put it next to the pile.",
+      "visual": {
+        "type": "bars",
+        "prefix": "$",
+        "suffix": "B",
+        "decimals": 1,
+        "title": "Returned vs. waiting",
+        "source": "NAUPA estimates, FY 2024 returns",
+        "items": [
+          {
+            "label": "Returned in one year",
+            "value": 4.5,
+            "color": "green"
+          },
+          {
+            "label": "Still waiting (estimate)",
+            "value": 70,
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "But here is the trap. Some companies offer to find your money for a cut. In Rhode Island, the treasurer reported fees of more than fifty percent.",
+      "visual": {
+        "type": "number",
+        "to": 50,
+        "prefix": ">",
+        "suffix": "%",
+        "label": "fee charged by some finders",
+        "color": "red",
+        "source": "RI General Treasurer, 2024"
+      }
+    },
+    {
+      "text": "For a search that costs nothing. Every state has an official website where you type in your name. Start at unclaimed dot org, which is run by the state administrators.",
+      "visual": {
+        "type": "title",
+        "top": "The official search",
+        "big": "$0",
+        "bottom": "unclaimed.org",
+        "color": "green"
+      }
+    },
+    {
+      "text": "And if a text message says you have money waiting, do not click the link. Type the address yourself.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Got a text?",
+          "Don't click.",
+          "TYPE IT YOURSELF"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "So check every state you ever lived in, and check your parents' names too. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Every state",
+          "you lived in.",
+          "CHECK YOUR NAME"
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    }
+  ]
+}

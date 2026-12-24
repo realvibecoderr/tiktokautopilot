@@ -1,0 +1,169 @@
+{
+  "id": "2026-12-24-same-eggs-five-different-prices",
+  "format": "chart",
+  "title": "Same eggs, same store, five different prices",
+  "caption": "Same store, same eggs, five prices. Which one did you get? 🥚 #money #groceries #economics #instacart #didyouknow",
+  "hashtags": [
+    "money",
+    "groceries",
+    "economics",
+    "instacart",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "The same dozen eggs, from the same store. One shopper saw three ninety nine. Another saw four seventy nine.",
+      "visual": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "You",
+            "value": 3.99,
+            "color": "green"
+          },
+          {
+            "label": "Them",
+            "value": 4.79,
+            "color": "red"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "SAME STORE\nSAME EGGS"
+      }
+    },
+    {
+      "text": "This was a Safeway in Washington, DC, on the delivery app Instacart. And there were not just two prices for those eggs. There were five.",
+      "visual": {
+        "type": "bars",
+        "prefix": "$",
+        "decimals": 2,
+        "title": "One dozen eggs",
+        "source": "Consumer Reports, Dec 2025",
+        "items": [
+          {
+            "label": "Price 1",
+            "value": 3.99,
+            "color": "green"
+          },
+          {
+            "label": "Price 2",
+            "value": 4.28
+          },
+          {
+            "label": "Price 3",
+            "value": 4.59
+          },
+          {
+            "label": "Price 4",
+            "value": 4.69
+          },
+          {
+            "label": "Price 5",
+            "value": 4.79,
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "text": "How do we know? In September 2025, more than four hundred volunteers in four cities put the same groceries into their carts, and compared the prices.",
+      "visual": {
+        "type": "number",
+        "to": 400,
+        "suffix": "+",
+        "label": "volunteers, same groceries",
+        "color": "blue",
+        "source": "Consumer Reports, Dec 2025"
+      }
+    },
+    {
+      "text": "Almost three out of four items showed up at more than one price.",
+      "visual": {
+        "type": "number",
+        "to": 75,
+        "prefix": "~",
+        "suffix": "%",
+        "label": "of items had several prices",
+        "color": "red",
+        "source": "Consumer Reports, Dec 2025"
+      }
+    },
+    {
+      "text": "The gap between the lowest and the highest price was thirteen percent on average. The biggest gap on a single item was twenty three percent.",
+      "visual": {
+        "type": "bars",
+        "suffix": "%",
+        "title": "Lowest vs. highest price",
+        "source": "Consumer Reports, Dec 2025",
+        "items": [
+          {
+            "label": "Average gap",
+            "value": 13
+          },
+          {
+            "label": "Biggest gap",
+            "value": 23,
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Why would anyone do that? It is a price test. Show different people different prices, and see how much they will pay before they walk away.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "How much",
+          "will you pay?",
+          "LET US TEST IT"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "After the report, the backlash was loud. Two weeks later, Instacart ended the tests. It now says that two families shopping at the same time, in the same store, see the same prices.",
+      "visual": {
+        "type": "compare",
+        "vs": "then",
+        "left": {
+          "label": "report out",
+          "value": "Dec 9"
+        },
+        "right": {
+          "label": "tests ended",
+          "value": "Dec 22",
+          "color": "green"
+        },
+        "source": "Consumer Reports, Instacart, 2025"
+      }
+    },
+    {
+      "text": "But the idea is not gone. New York now makes stores tell you when an algorithm used your personal data to set your price.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "New York law:",
+          "stores must",
+          "TELL YOU"
+        ],
+        "highlight": 2,
+        "color": "blue"
+      }
+    },
+    {
+      "text": "So before you pay, ask a friend to open the same cart. If the numbers do not match, you just became the test. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Same cart.",
+          "Two phones.",
+          "COMPARE."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    }
+  ]
+}
