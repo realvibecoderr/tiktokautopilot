@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-25-on-january-1-frankenstein-becomes-free",
+  "format": "chart",
+  "title": "On January 1, Frankenstein becomes free",
+  "caption": "A 12 million dollar movie monster, and soon nobody has to pay for it 🧟 #money #economics #frankenstein #publicdomain #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "frankenstein",
+    "publicdomain",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "On January first, 2027, one of the most famous movies ever made will cost exactly zero dollars.",
+      "visual": {
+        "type": "3d_text",
+        "text": "$0",
+        "metal": "gold",
+        "title": "FRANKENSTEIN\nBECOMES FREE"
+      }
+    },
+    {
+      "text": "Frankenstein came out in 1931. It cost about two hundred sixty two thousand dollars to make, and went on to earn around twelve million.",
+      "visual": {
+        "type": "bars",
+        "title": "Frankenstein (1931)",
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 2,
+        "source": "Wikipedia, The Numbers",
+        "items": [
+          {
+            "label": "Cost to make",
+            "value": 0.26,
+            "color": "grey"
+          },
+          {
+            "label": "US box office",
+            "value": 12,
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "text": "For all that time, one studio could decide who was allowed to copy it. But in America, copyright on a film that old lasts ninety five years. Then it simply runs out.",
+      "visual": {
+        "type": "number",
+        "to": 95,
+        "suffix": " years",
+        "label": "then the copyright ends",
+        "color": "gold",
+        "source": "US copyright law, works from 1931"
+      }
+    },
+    {
+      "text": "So from New Year's Day, anyone in the US can show the original film, sell it, or remix it. No permission. No payment.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Show it.",
+          "Sell it.",
+          "NO PAYMENT."
+        ],
+        "highlight": 2,
+        "color": "green"
+      }
+    },
+    {
+      "text": "And it is not alone. Dracula with Bela Lugosi and City Lights by Charlie Chaplin become free on the very same day.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Also free:",
+          "Dracula",
+          "City Lights"
+        ],
+        "highlight": 0,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "Is there real money in free stories? In 2023, a horror movie used the public domain Winnie the Pooh. It reportedly cost under one hundred thousand dollars, and made around five million.",
+      "visual": {
+        "type": "bars",
+        "title": "Winnie-the-Pooh horror",
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 1,
+        "source": "Press reports, 2023",
+        "items": [
+          {
+            "label": "Budget (at most)",
+            "value": 0.1,
+            "color": "grey"
+          },
+          {
+            "label": "Worldwide box office",
+            "value": 5.2,
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "text": "But here is the trap. Only the 1931 version is free. The Bride of Frankenstein came later, so she stays locked. And the studio can still protect its brand name on merchandise.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "1931 film",
+          "value": "FREE",
+          "color": "green"
+        },
+        "right": {
+          "label": "1935 Bride",
+          "value": "LOCKED",
+          "color": "red"
+        },
+        "source": "US copyright law"
+      }
+    },
+    {
+      "text": "The strangest part? Mary Shelley's book, from 1818, was free all along. Only the movie was locked. So after ninety five years, the monster finally belongs to everyone. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "After 95 years",
+          "the monster is",
+          "YOURS."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    }
+  ]
+}

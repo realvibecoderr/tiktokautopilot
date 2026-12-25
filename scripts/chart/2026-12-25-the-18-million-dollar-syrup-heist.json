@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-25-the-18-million-dollar-syrup-heist",
+  "format": "chart",
+  "title": "The $18 million syrup heist, and why the vault is running empty now",
+  "caption": "Thieves could not empty this vault. Pancake lovers might 🥞 #money #economics #maplesyrup #heist #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "maplesyrup",
+    "heist",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "Thieves once stole eighteen million Canadian dollars from a warehouse. It was not gold. It was maple syrup.",
+      "visual": {
+        "type": "3d_text",
+        "text": "C$18M",
+        "metal": "gold",
+        "title": "THE GREAT\nSYRUP HEIST"
+      }
+    },
+    {
+      "text": "Quebec makes more than seventy percent of the world's maple syrup. And it keeps a giant emergency reserve, the way countries store oil.",
+      "visual": {
+        "type": "number",
+        "to": 70,
+        "suffix": "%+",
+        "label": "of the world's maple syrup",
+        "color": "gold",
+        "source": "Quebec Maple Syrup Producers"
+      }
+    },
+    {
+      "text": "Why? Because syrup depends on the weather. One bad spring can ruin a harvest. So in good years they fill barrels, and in bad years they open them. That keeps the price steady.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Good year: fill.",
+          "Bad year: open.",
+          "STEADY PRICE"
+        ],
+        "highlight": 2,
+        "color": "green"
+      }
+    },
+    {
+      "text": "In 2011 and 2012, a crew quietly trucked barrels away, drained them, and filled many with water.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Syrup out.",
+          "Water in.",
+          "NOBODY NOTICED"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "Nearly three thousand tonnes were gone before an inspection caught it.",
+      "visual": {
+        "type": "number",
+        "to": 3000,
+        "prefix": "~",
+        "suffix": " t",
+        "label": "of maple syrup, gone",
+        "color": "red",
+        "source": "Canadian press reports"
+      }
+    },
+    {
+      "text": "The ringleader got eight years in prison. And Canada's Supreme Court made him owe about nine million Canadian dollars. His own profit was only about one million, he said. The court did not care. The fine follows what he sold the syrup for.",
+      "visual": {
+        "type": "bars",
+        "title": "What he had to pay",
+        "prefix": "C$",
+        "suffix": "M",
+        "decimals": 1,
+        "source": "Supreme Court of Canada, 2022",
+        "items": [
+          {
+            "label": "His profit (about)",
+            "value": 1.0,
+            "color": "grey"
+          },
+          {
+            "label": "The fine",
+            "value": 9.1,
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "text": "But here is the twist. The reserve has room for one hundred thirty three million pounds. In early 2024, under seven million were left. And now, producers expect it to hit zero by the end of February 2027.",
+      "visual": {
+        "type": "bars",
+        "title": "The syrup reserve",
+        "suffix": "M lb",
+        "decimals": 0,
+        "source": "Quebec Maple Syrup Producers",
+        "items": [
+          {
+            "label": "Room for",
+            "value": 133,
+            "color": "gold"
+          },
+          {
+            "label": "Early 2024",
+            "value": 6.9,
+            "color": "red"
+          },
+          {
+            "label": "End of Feb 2027 (forecast)",
+            "value": 0,
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "text": "This time, no thieves. Demand jumped, and American buyers stocked up because they feared tariffs. So a gang with trucks could not empty the vault. People with pancakes just might. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Thieves failed.",
+          "PANCAKES",
+          "might not."
+        ],
+        "highlight": 1,
+        "color": "gold"
+      }
+    }
+  ]
+}

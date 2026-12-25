@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-25-why-a-new-car-costs-51000-dollars",
+  "format": "chart",
+  "title": "The average new car now costs $51,000",
+  "caption": "The one question a car dealer loves to ask you 🚗 #money #economics #cars #carloan #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "cars",
+    "carloan",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "The average new car in America now costs more than fifty one thousand dollars.",
+      "visual": {
+        "type": "3d_text",
+        "text": "$51,091",
+        "metal": "gold",
+        "title": "THE AVERAGE\nNEW CAR"
+      }
+    },
+    {
+      "text": "That was the average price people paid in November 2026, just seventeen dollars below the all time record from October.",
+      "visual": {
+        "type": "bars",
+        "title": "Average price paid",
+        "prefix": "$",
+        "source": "Kelley Blue Book",
+        "items": [
+          {
+            "label": "November 2025",
+            "value": 49814,
+            "color": "grey"
+          },
+          {
+            "label": "October 2026 (record)",
+            "value": 51108,
+            "color": "red"
+          },
+          {
+            "label": "November 2026",
+            "value": 51091,
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Most people cannot pay that in cash. Buyers who finance now pay an average of seven hundred eighty seven dollars a month. That is a record too.",
+      "visual": {
+        "type": "number",
+        "to": 787,
+        "prefix": "$",
+        "label": "average monthly payment",
+        "color": "red",
+        "source": "Edmunds, Q3 2026"
+      }
+    },
+    {
+      "text": "And more than one in five of them pays a thousand dollars or more. Every single month.",
+      "visual": {
+        "type": "number",
+        "to": 21.2,
+        "decimals": 1,
+        "suffix": "%",
+        "label": "pay $1,000+ a month",
+        "color": "red",
+        "source": "Edmunds, Q3 2026, financed cars"
+      }
+    },
+    {
+      "text": "So how can people afford that? Here is the trick. They do not get a cheaper car. They get a longer loan. A record one in four new car loans now runs seven years or more.",
+      "visual": {
+        "type": "number",
+        "to": 25.5,
+        "decimals": 1,
+        "suffix": "%",
+        "label": "of loans run 84+ months",
+        "color": "gold",
+        "source": "Edmunds, Q3 2026"
+      }
+    },
+    {
+      "text": "Watch what that does. Borrow forty five thousand dollars at seven percent. Over four years, you pay about one thousand seventy eight a month. Over seven years, only six hundred seventy nine. Sounds great, right?",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "4 years",
+          "value": "$1,078"
+        },
+        "right": {
+          "label": "7 years",
+          "value": "$679",
+          "color": "green"
+        },
+        "source": "$45,000 at 7%, monthly payment"
+      }
+    },
+    {
+      "text": "Now look at the interest. Four years cost you about six thousand seven hundred dollars. Seven years cost you twelve thousand. That is the same car, with almost double the interest.",
+      "visual": {
+        "type": "bars",
+        "title": "Total interest",
+        "prefix": "$",
+        "source": "$45,000 loan at 7%",
+        "items": [
+          {
+            "label": "4 years",
+            "value": 6724,
+            "color": "green"
+          },
+          {
+            "label": "5 years",
+            "value": 8463,
+            "color": "gold"
+          },
+          {
+            "label": "6 years",
+            "value": 10239,
+            "color": "gold"
+          },
+          {
+            "label": "7 years",
+            "value": 12050,
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "text": "That is why a dealer may ask what you can pay per month. It sounds friendly. But that question hides the price. So ask for the total instead. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Don't ask per month.",
+          "Ask for",
+          "THE TOTAL."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    }
+  ]
+}
