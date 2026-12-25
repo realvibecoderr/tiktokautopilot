@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-25",
   "used_topics_before_queue": [
     "why movie popcorn costs so much",
     "why america killed the penny",
@@ -28,8 +28,11 @@
       "score": 9,
       "timely": true,
       "expires": "2027-01-20",
-      "status": "new",
-      "added_at": "2026-12-19"
+      "status": "used",
+      "added_at": "2026-12-19",
+      "script": "scripts/2026-12-20-gift-card-breakage.json",
+      "note": "2026-12-20: script written (branch claude/project-thread-3e1a9j), render failed: free image limit blocked. Render this script next run.",
+      "video_id": "2026-12-22-why-stores-love-unused-gift-cards"
     },
     {
       "id": "2026-12-19-gym-january-business-model",
@@ -50,8 +53,11 @@
       "score": 9,
       "timely": true,
       "expires": "2027-01-31",
-      "status": "new",
-      "added_at": "2026-12-19"
+      "status": "used",
+      "added_at": "2026-12-19",
+      "script": "scripts/2026-12-20-gym-january-business-model.json",
+      "note": "2026-12-20: script written (branch claude/project-thread-3e1a9j), render failed: free image limit blocked. Render this script next run.",
+      "video_id": "2026-12-22-why-your-gym-wants-you-to-stay-home"
     },
     {
       "id": "2026-12-19-ikea-maze-layout",
@@ -247,6 +253,3658 @@
       "video_id": "2026-12-19-why-airlines-sell-more-seats",
       "added_at": "2026-12-19",
       "source": "daily video run"
+    },
+    {
+      "id": "2026-12-20-holiday-returns-pallets",
+      "title": "Where your returned Christmas gifts really go",
+      "hook": "YOUR RETURN PROBABLY GETS DUMPED",
+      "angle": "Americans send back well over $150 billion of holiday purchases; a return costs the store so much that many items are sold by the pallet to liquidators or thrown away instead of going back on the shelf.",
+      "beats": [
+        "Right after Christmas, return lines explode",
+        "About 17% of holiday buys come back",
+        "A return can cost the store around a quarter of the item's price",
+        "Inspecting and repacking often costs more than the item",
+        "So returns get sold by the pallet to liquidators",
+        "Some get trashed; that is why more stores now charge return fees",
+        "Payoff: 'free returns' are priced into everything you buy"
+      ],
+      "sources": [
+        "https://chainstoreage.com/nrf-consumers-expected-return-nearly-850b-merchandise-2025",
+        "https://bstock.com/blog/what-goes-up-the-returns-reality-behind-record-holiday-spending/"
+      ],
+      "score": 9,
+      "timely": true,
+      "expires": "2027-01-31",
+      "status": "used",
+      "added_at": "2026-12-20",
+      "video_id": "2026-12-22-where-your-returned-christmas-gifts-go"
+    },
+    {
+      "id": "2026-12-20-lottery-jackpot-not-real",
+      "title": "Why the billion-dollar lottery jackpot is not a billion",
+      "hook": "THE BILLION JACKPOT DOESN'T EXIST",
+      "angle": "The advertised jackpot is the annuity paid over 30 years; the cash option is roughly half, and taxes take a big bite on top. Big jackpots are engineered by making the odds worse.",
+      "beats": [
+        "Headline: $1.7 billion jackpot",
+        "That number is a 30-year annuity, not cash",
+        "Take the lump sum and it roughly halves",
+        "Then federal and state taxes",
+        "2015: Powerball made the odds worse on purpose (1 in 292 million)",
+        "Worse odds = more rollovers = bigger headlines = more tickets",
+        "Payoff: the jackpot size is marketing"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Powerball",
+        "https://www.washingtontimes.com/news/2025/dec/21/jackpot-powerball-climbs-16-billion-among-largest-lottery-prizes-ever/"
+      ],
+      "score": 9,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-super-bowl-ad-10-million",
+      "title": "Why companies pay $10 million for 30 seconds of TV",
+      "hook": "$333,000 PER SECOND OF TV",
+      "angle": "A Super Bowl LX ad hit a record of up to $10 million for 30 seconds, and slots sold out months early. Why that is still cheap for advertisers: the last place 100+ million people watch ads live together.",
+      "beats": [
+        "$10 million for 30 seconds = over $300k per second",
+        "Price roughly doubled in a decade",
+        "Sold out by September",
+        "Live sports is the last mass audience that doesn't skip ads",
+        "The ad becomes news: replays, rankings, social clips for free",
+        "Plus the cost of making the ad, often millions more",
+        "Payoff: they are buying the week of talk, not 30 seconds"
+      ],
+      "sources": [
+        "https://www.aol.com/articles/super-bowl-ads-hit-record-201618553.html",
+        "https://en.wikipedia.org/wiki/Super_Bowl_advertising"
+      ],
+      "score": 8,
+      "timely": true,
+      "expires": "2027-02-15",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-shrinkflation",
+      "title": "Why your snacks are shrinking but the price is not",
+      "hook": "YOUR CHIPS BAG IS LYING TO YOU",
+      "angle": "Shrinkflation: companies cut package contents instead of raising prices because shoppers notice price changes far more than weight changes.",
+      "beats": [
+        "Same bag, same price, fewer chips",
+        "The word: shrinkflation",
+        "Shoppers remember prices, not grams",
+        "Tricks: deeper bottoms, more air, thinner bars",
+        "Toilet paper with fewer sheets, same roll size",
+        "France made stores put warning labels on shrunk products",
+        "Payoff: check the price per unit, not the price"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shrinkflation"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-casino-no-clocks",
+      "title": "Why casinos have no clocks and no windows",
+      "hook": "CASINOS WANT YOU TO LOSE TIME",
+      "angle": "Casino floors are designed as mazes with no clocks, no windows and chips instead of cash so players lose track of time and money.",
+      "beats": [
+        "You walk in at 8 pm and suddenly it's 3 am",
+        "No clocks, no windows on the floor",
+        "Maze layout: exits are hard to find",
+        "Chips instead of cash make money feel like plastic",
+        "Free drinks keep you seated",
+        "The house edge is small, but time does the rest",
+        "Payoff: every design choice buys more of your hours"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casino",
+        "https://en.wikipedia.org/wiki/House_advantage"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-champagne-price",
+      "title": "Why real Champagne costs so much more than sparkling wine",
+      "hook": "YOU'RE PAYING FOR A NAME",
+      "angle": "Only wine from the Champagne region may use the name; strict rules (minimum 15 months aging, hand harvest) plus luxury branding drive the price, while similar sparkling wine costs a fraction.",
+      "beats": [
+        "New Year's Eve: the pop of the cork",
+        "Only one region in France may say 'Champagne'",
+        "Grapes must be hand-picked",
+        "Bottles age at least 15 months on the yeast",
+        "Land in Champagne costs a fortune per hectare",
+        "Big luxury groups own famous houses",
+        "Payoff: much of the price is the protected name"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Champagne",
+        "https://en.wikipedia.org/wiki/Champagne_(wine_region)"
+      ],
+      "score": 7,
+      "timely": true,
+      "expires": "2027-01-01",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-tipflation-screens",
+      "title": "Why every screen now asks you for a tip",
+      "hook": "THE TIP SCREEN IS DESIGNED TO GUILT YOU",
+      "angle": "Card terminals made tipping prompts free to add everywhere; preset buttons start high and the cashier watches, so people tip where they never used to.",
+      "beats": [
+        "You buy a bottle of water and the screen asks for 20%",
+        "Tablets made tip prompts free to add",
+        "Preset buttons start at 18-25% (anchoring)",
+        "'No tip' is small and the cashier is watching",
+        "Tips can replace wage raises",
+        "People report 'tip fatigue'",
+        "Payoff: the screen is a nudge machine"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gratuity",
+        "https://en.wikipedia.org/wiki/Anchoring_effect"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-streamflation",
+      "title": "Why streaming got as expensive as cable",
+      "hook": "STREAMING BECAME CABLE AGAIN",
+      "angle": "Streaming services lost money for years to grow, now they raise prices, add ad tiers and crack down on password sharing; paying for several services costs about as much as cable did.",
+      "beats": [
+        "Streaming was sold as the cheap cable killer",
+        "Years of losses to win subscribers",
+        "Then price hikes: Netflix standard now $19.99",
+        "Ad tiers: you pay and still watch ads",
+        "Password sharing crackdown",
+        "Shows spread across many services",
+        "Payoff: the bundle came back, just in apps"
+      ],
+      "sources": [
+        "https://qz.com/netflix-raises-streaming-plans-2026",
+        "https://nerdist.com/article/every-streaming-price-increase-in-2026/"
+      ],
+      "score": 7,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-ticketmaster-fees",
+      "title": "Why a $50 concert ticket costs $80 at checkout",
+      "hook": "THE $16 BILLION TICKET FEE",
+      "angle": "The FTC says Ticketmaster added $16.4 billion in fees from 2019 to 2024, with prices rising 30% or more at checkout. One company runs ticketing for most big venues, so fans cannot shop around.",
+      "beats": [
+        "You see $50, you pay $80",
+        "FTC lawsuit: $16.4 billion in added fees 2019-2024",
+        "Fees up to 44% on top of the ticket",
+        "Ticketmaster handles 80%+ of major venue ticketing",
+        "Brokers with fake accounts buy and resell at a markup",
+        "Venues and the platform share the fees",
+        "Payoff: the fee is the business, not the ticket"
+      ],
+      "sources": [
+        "https://www.pbs.org/newshour/nation/ftc-sues-ticketmaster-saying-it-uses-illegal-tactics-to-make-fans-pay-more-for-live-events",
+        "https://www.nhpr.org/2025-09-18/ftc-sues-live-nation-and-ticketmaster-alleging-illegal-resale-tactics"
+      ],
+      "score": 9,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-beef-cattle-75-year-low",
+      "title": "Why beef is more expensive than ever",
+      "hook": "AMERICA RAN OUT OF COWS",
+      "angle": "The US cattle herd is the smallest since 1951 (about 86 million head), and ground beef hit record prices above $7 a pound. Drought, old ranchers and a parasite mean relief may not come before 2028.",
+      "beats": [
+        "Ground beef hit a record $7 per pound",
+        "The US has fewer cattle than in 1951",
+        "Drought forced ranchers to sell their breeding cows",
+        "A cow takes about two years to become beef",
+        "The border closed to Mexican cattle over the screwworm parasite",
+        "Average rancher is getting older, few young ones",
+        "Payoff: you cannot print cows, prices stay high until about 2028"
+      ],
+      "sources": [
+        "https://www.farmprogress.com/farm-business/u-s-cattle-herd-stays-at-75-year-low-keeping-beef-prices-high",
+        "https://theweek.com/business/economy/75-year-cattle-low-high-beef-prices"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-bnpl-christmas",
+      "title": "Why you can now pay for Christmas in four installments",
+      "hook": "$21 BILLION CHRISTMAS ON CREDIT",
+      "angle": "Adobe expects shoppers to spend about $21 billion with buy now pay later this holiday season, mostly on phones. The model earns from merchant fees and late fees, and it makes people buy more.",
+      "beats": [
+        "Christmas gifts paid in 4 slices",
+        "Adobe: about $21.3 billion BNPL this holiday season",
+        "82% of it on phones",
+        "Who pays: stores pay fees of a few percent because baskets get bigger",
+        "Late fees and stacking several plans",
+        "The January bill arrives",
+        "Payoff: no interest does not mean free"
+      ],
+      "sources": [
+        "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+        "https://fortune.com/2025/12/05/us-consumers-financially-strained-bnpl-black-friday-cyber-monday/"
+      ],
+      "score": 8,
+      "timely": true,
+      "expires": "2027-01-31",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-slotting-fees",
+      "title": "Why brands pay supermarkets for shelf space",
+      "hook": "YOUR SUPERMARKET SELLS SHELVES, NOT FOOD",
+      "angle": "Manufacturers pay grocery stores slotting fees just to get a product on the shelf, often off the books. Placement fees were estimated at over $200 billion a year, which is why small brands struggle.",
+      "beats": [
+        "The shelf is rented, not the product sold",
+        "Slotting fee = pay to get on the shelf",
+        "Eye-level spots cost the most",
+        "Goldman Sachs: over $200 billion in placement fees (2015)",
+        "Only about 4 of 10 new products survive",
+        "Small brands cannot afford it",
+        "Payoff: the store earns before you buy anything"
+      ],
+      "sources": [
+        "https://www.npr.org/transcripts/721829024",
+        "https://www.justice.gov/atr/economics-slotting-contracts"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-rolex-waitlist",
+      "title": "Why you cannot just walk in and buy a Rolex",
+      "hook": "ROLEX DOES NOT WANT YOUR MONEY",
+      "angle": "Popular Rolex models are almost never in stock, and some resell far above retail right after purchase. Rolex says demand simply exceeds production, critics call it controlled scarcity; either way the shortage is the marketing.",
+      "beats": [
+        "You have the money, they still say no",
+        "Empty display cases at the dealer",
+        "Resale premium for some models far above retail",
+        "Rolex: we cannot make more without losing quality",
+        "Dealers pick buyers by purchase history",
+        "Scarcity makes the watch a status symbol",
+        "Payoff: the hardest watch to buy is the best ad"
+      ],
+      "sources": [
+        "https://timeandtidewatches.com/what-if-there-were-no-more-rolex-waitlists/",
+        "https://www.thedrum.com/opinion/2024/05/29/why-can-t-you-buy-rolex-the-power-building-exclusivity-through-scarcity"
+      ],
+      "score": 7,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-car-dealer-laws",
+      "title": "Why you cannot buy a new car straight from the factory",
+      "hook": "BUYING A CAR DIRECT IS ILLEGAL",
+      "angle": "In the US, state franchise laws from the 1930s onward stop most carmakers from selling new cars directly to you, so a dealer sits in the middle. Tesla built a store on tribal land to get around it.",
+      "beats": [
+        "You can order a phone from Apple, but not a Ford from Ford",
+        "State franchise laws protect dealers",
+        "Started in the 1930s when makers outsourced sales",
+        "All 50 states limit makers competing with their dealers",
+        "Dealer lobby is one of the strongest in state politics",
+        "Tesla workaround: tribal land in New Mexico",
+        "Payoff: the middleman is written into law"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Direct-to-consumer_automobile_selling_in_the_United_States",
+        "https://www.npr.org/sections/money/2013/02/19/172402376/why-buying-a-car-never-changes"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-nye-uber-surge",
+      "title": "Why your Uber costs 6x on New Year's Eve",
+      "hook": "THE MOST EXPENSIVE RIDE OF THE YEAR",
+      "angle": "Right after midnight on New Year's Eve, ride demand jumps by about 180% in 30 minutes; Uber once charged around 6x in New York at 2 a.m. Surge pricing is an algorithm that raises the price until enough drivers show up.",
+      "beats": [
+        "A $15 ride became $100+",
+        "Demand jumps about 180% right after midnight",
+        "Fixed number of drivers, everyone leaves at once",
+        "Algorithm raises prices to pull drivers out",
+        "6x surge in NYC at 2 a.m. (2015)",
+        "Hotels and restaurants do the same with set menus",
+        "Payoff: you pay the price of everyone leaving at once"
+      ],
+      "sources": [
+        "https://money.cnn.com/2015/01/02/technology/uber-surge-pricing/",
+        "https://www.cbsnews.com/news/uber-lyft-surge-pricing-new-years-eve"
+      ],
+      "score": 7,
+      "timely": true,
+      "expires": "2027-01-02",
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-coffee-price-cup",
+      "title": "Why your coffee keeps getting more expensive",
+      "hook": "YOUR COFFEE IS A CLIMATE STORY",
+      "angle": "Brazil grows about 40% of the world's coffee; drought and frost pushed arabica to around $4 a pound in early 2026. But beans are a small part of a cafe latte, so even when beans fall the cup does not.",
+      "beats": [
+        "Coffee doubled in a few years",
+        "Brazil grows about 40% of the world's coffee",
+        "Drought and frost wiped out harvests",
+        "Several years of global supply deficits",
+        "Shipping and energy costs added on top",
+        "Beans are only a small part of your latte price",
+        "Payoff: prices go up like a rocket, down like a feather"
+      ],
+      "sources": [
+        "https://www.dripos.com/counter-talk/the-coffee-bean-rollercoaster",
+        "https://gulfnews.com/your-money/saving-investment/coffee-bean-costs-are-fallingso-why-isnt-your-cup-getting-any-cheaper-1.500213653"
+      ],
+      "score": 7,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-21-coke-nickel-70-years",
+      "title": "Why a Coke cost 5 cents for 73 years",
+      "hook": "A COKE COST 5¢ FOR 73 YEARS",
+      "angle": "From 1886 to 1959 a bottle of Coca-Cola cost a nickel through two world wars and the Great Depression. The reason was a bad contract, vending machines that only took one coin, and the lack of a 7.5 cent coin.",
+      "beats": [
+        "Hook: one price, 73 years, two world wars",
+        "1899: two lawyers bought bottling rights for $1 at a fixed syrup price, forever",
+        "Coke could not raise syrup prices, so bottlers kept the nickel",
+        "Vending machines only took one coin; a dime would double the price",
+        "Coke's boss asked President Eisenhower for a 7.5 cent coin",
+        "Shrinking bottles would not work: the iconic bottle was the brand",
+        "Payoff: the nickel Coke died only in 1959"
+      ],
+      "sources": [
+        "https://ideas.repec.org/p/biu/wpaper/2004-2.html",
+        "https://www.npr.org/transcripts/165143816"
+      ],
+      "score": 9,
+      "timely": false,
+      "expires": null,
+      "status": "used",
+      "added_at": "2026-12-21",
+      "video_id": "2026-12-21-why-coke-cost-5-cents-for-73-years"
+    },
+    {
+      "id": "2026-12-21-hollywood-accounting",
+      "title": "How a $1 billion movie 'lost' $167 million",
+      "hook": "THIS $1B MOVIE 'LOST' MONEY",
+      "angle": "A Harry Potter film grossed almost $1 billion and still showed a $167 million loss on paper, and Lucasfilm says Return of the Jedi never made a profit. Studios charge their own films fees so profit-sharing actors get nothing.",
+      "beats": [
+        "Hook: almost $1B at the box office, $167M loss on paper",
+        "Leaked 2010 statement for Order of the Phoenix",
+        "The trick: the studio charges the movie fees paid to itself",
+        "Distribution fees, ad fees, $60M interest on the budget",
+        "Return of the Jedi: $475M gross, 'never in profit'",
+        "Darth Vader's actor got letters saying no profits to share",
+        "Why it matters: actors paid by 'net profit' get zero",
+        "Payoff: in Hollywood, profit is a choice"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hollywood_accounting",
+        "https://www.marketplace.org/2023/10/10/how-can-a-film-make-almost-1-billion-at-the-box-office-but-still-lose-money/"
+      ],
+      "score": 9,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-taxi-medallion-crash",
+      "title": "The $1 million license plate that became worthless",
+      "hook": "THIS PERMIT COST $1 MILLION",
+      "angle": "A New York taxi medallion, a small metal plate on the hood, sold for over $1 million in 2014. Then ride-hailing apps arrived and the price crashed by more than 75 percent, wiping out drivers who had borrowed to buy one.",
+      "beats": [
+        "Hook: a tin plate worth more than a house",
+        "NYC caps taxis at about 13,500 medallions since 1937",
+        "Scarcity made them the 'safest investment' in the city",
+        "Drivers took huge loans to buy one",
+        "2014 peak above $1M",
+        "Uber and Lyft flood the streets, no medallion needed",
+        "2017: one sells for $241,000",
+        "Payoff: value built on scarcity vanishes when scarcity does"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Taxi_medallion",
+        "https://www.cbsnews.com/news/how-much-is-a-nyc-taxi-medallion-worth-these-days"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-blue-monday-travel-ad",
+      "title": "The saddest day of the year was invented to sell vacations",
+      "hook": "A TRAVEL AGENCY INVENTED BLUE MONDAY",
+      "angle": "'Blue Monday', the third Monday in January, is not science. It came from a 2005 press release for a UK travel company that wanted people to book holidays when they feel worst.",
+      "beats": [
+        "Hook: the 'most depressing day' is an ad",
+        "2005: Sky Travel press release with a fake 'equation'",
+        "Weather + debt + failed resolutions = sad = book a trip",
+        "PR agency offered academics money to sign it",
+        "Media copied it every year since",
+        "Now every brand uses it to sell you something",
+        "Payoff: next Blue Monday is January 18, 2027, watch the ads"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blue_Monday_(date)",
+        "https://theweek.com/feature/briefing/1020046/what-is-blue-monday"
+      ],
+      "score": 8,
+      "timely": true,
+      "expires": "2027-01-19",
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-tic-tac-zero-sugar",
+      "title": "Why Tic Tacs say 0 sugar but are almost pure sugar",
+      "hook": "TIC TACS ARE ~95% SUGAR. LABEL: 0",
+      "angle": "US labels may round anything under 0.5 grams per serving down to zero. One Tic Tac weighs about 0.49 grams, so a mint that is mostly sugar legally shows 0 g sugar.",
+      "beats": [
+        "Hook: the label says 0 sugar, the first ingredient is sugar",
+        "The rule: under 0.5 g per serving rounds to zero",
+        "One mint weighs about 0.49 g",
+        "So the serving size is one mint",
+        "Same trick: cooking sprays and 'zero calorie' under 5 kcal",
+        "Who sets serving sizes and why brands love small ones",
+        "Payoff: read the grams per 100, not per serving"
+      ],
+      "sources": [
+        "https://www.tastingtable.com/1988676/tic-tacs-sugar-free-nutrition-label",
+        "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-more-100-bills-than-1s",
+      "title": "There are more $100 bills than $1 bills",
+      "hook": "THERE ARE MORE $100s THAN $1s",
+      "angle": "Since 2017 the $100 bill is the most common US banknote, about 18.5 billion of them, yet almost nobody pays with one. Most of them are held abroad as a safe store of value.",
+      "beats": [
+        "Hook: more Benjamins than one-dollar bills",
+        "Fed data: 18.5B hundreds vs 14.3B ones (2022)",
+        "But you almost never see one at the till",
+        "Up to 80% of $100 bills are overseas",
+        "Why: a currency people trust when theirs collapses",
+        "Also: cash under the mattress, and crime",
+        "Payoff: the $100 bill is America's quiet export"
+      ],
+      "sources": [
+        "https://www.imf.org/en/blogs/articles/2019/07/25/blog-us-100-bill-on-the-rise",
+        "https://en.wikipedia.org/wiki/United_States_one-hundred-dollar_bill"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-zimbabwe-100-trillion",
+      "title": "Why Zimbabwe printed a 100 trillion dollar bill",
+      "hook": "THIS BILL SAYS 100 TRILLION",
+      "angle": "In 2008 Zimbabwe printed a 100 trillion dollar note that could not buy a bus ticket. Prices doubled roughly every day at the peak, and today the note sells to collectors for more than it was ever worth in shops.",
+      "beats": [
+        "Hook: a trillionaire who can't afford bread",
+        "Land seizures crash farm output, government prints money",
+        "Prices double about every day at the peak",
+        "Shops reprice goods several times a day",
+        "100 trillion note issued 2009, removed zeros 3 times",
+        "Country gives up and uses US dollars",
+        "Payoff: the note is now worth more as a souvenir"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe",
+        "https://en.wikipedia.org/wiki/Zimbabwean_dollar"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-rai-stones-yap",
+      "title": "The island where money is a giant stone nobody moves",
+      "hook": "THIS MONEY WEIGHS 4 TONS",
+      "angle": "On the island of Yap, huge stone discs were used as money. They were too heavy to move, so ownership changed just by everyone agreeing who owned it, even for a stone lying at the bottom of the sea.",
+      "beats": [
+        "Hook: money you can't lift",
+        "Stones quarried 400 km away in Palau and canoed back",
+        "Value from difficulty and the story of the trip",
+        "Nobody moves them: the island remembers the owner",
+        "A stone sank on the way and still counts as money",
+        "An Irish trader flooded the island with stones, value dropped",
+        "Payoff: money is just a shared memory, like your bank account"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rai_stones",
+        "https://www.npr.org/sections/money/2011/02/15/131934618/the-island-of-stone-money"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-pepsi-harrier-jet",
+      "title": "The man who tried to buy a fighter jet with Pepsi points",
+      "hook": "HE BOUGHT A FIGHTER JET WITH PEPSI",
+      "angle": "A 1996 Pepsi ad joked that 7 million Pepsi Points got you a Harrier jet. A 21-year-old found out points could be bought for 10 cents each, raised $700,000 and sent Pepsi a check.",
+      "beats": [
+        "1996 ad: teen lands a Harrier jet at school, price tag 7,000,000 Pepsi Points",
+        "The fine print: points could be bought for 10 cents each",
+        "John Leonard does the math: $700,000 for a jet worth tens of millions",
+        "He raises the money from investors and mails a check for $700,008.50",
+        "Pepsi says it was a joke, he sues",
+        "Judge: no reasonable person thinks a soda ad offers a fighter jet",
+        "Pepsi re-runs the ad, jet now costs 700 million points",
+        "Payoff: the lesson every marketing team learned about putting prices on jokes"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leonard_v._Pepsico,_Inc.",
+        "https://www.cbsnews.com/amp/news/1996-man-sues-pepsi-for-not-giving-him-a-harrier-jet"
+      ],
+      "score": 9,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-valentine-roses-miami",
+      "title": "Why roses cost triple on Valentine's Day",
+      "hook": "1 BILLION ROSES FLY IN FOR ONE DAY",
+      "angle": "Almost all US Valentine's flowers are flown in from Colombia and Ecuador through Miami, around 990 million stems in a few weeks, on cargo flights that run at double the normal schedule.",
+      "beats": [
+        "About 90% of US Valentine's flowers enter through one airport: Miami",
+        "Roughly 990 million stems inspected in the weeks before Feb 14 (2026)",
+        "Why Colombia and Ecuador: equator sun, altitude, cheap labor",
+        "Avianca Cargo runs 320 full flower flights, double the normal number",
+        "Roses are cut weeks early and kept cold the whole trip",
+        "Demand spikes for one day, so farms, planes and trucks charge peak prices",
+        "Tariffs and Colombia's new minimum wage pushed prices up again",
+        "Payoff: you pay for a jet ride, not a flower"
+      ],
+      "sources": [
+        "https://www.nbcnews.com/news/us-news/roses-are-red-violets-are-blue-940-million-flowers-are-traveling-miami-rcna191626",
+        "https://triblive.com/news/wire-stories/valentine-flower-imports-increase-at-miami-airport-despite-tariffs-and-higher-costs-officials-say"
+      ],
+      "score": 8,
+      "timely": true,
+      "expires": "2027-02-14",
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-spotify-per-stream",
+      "title": "Why a million Spotify streams barely pays rent",
+      "hook": "1 MILLION STREAMS = ABOUT $4,000",
+      "angle": "Spotify pays roughly $0.003-0.005 per stream on average, from a pooled system, and since 2024 tracks under 1,000 streams a year earn nothing at all.",
+      "beats": [
+        "Hook: a million plays sounds famous, it pays like a part-time job",
+        "Spotify does not pay per stream: it pools revenue and splits by share of plays",
+        "Average works out to about $0.003-0.005 per stream",
+        "Where the money goes before the artist: label, distributor, songwriters",
+        "A premium stream in the US pays many times a free stream elsewhere",
+        "Since 2024: under 1,000 streams in 12 months = $0, money goes to bigger tracks",
+        "Why artists earn more from concerts and merch",
+        "Payoff: the math to earn minimum wage from streams"
+      ],
+      "sources": [
+        "https://www.tunecore.com/guides/how-much-does-spotify-pay",
+        "https://www.dittomusic.com/blog/how-much-does-spotify-pay-per-stream"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-free-tax-filing-killed",
+      "title": "Why Americans still pay to file their taxes",
+      "hook": "THE IRS HAD A FREE APP. IT'S GONE.",
+      "angle": "The IRS built Direct File, a free way to file online, and then ended it for 2026. Most countries pre-fill tax returns; the US tax prep industry spent years lobbying against that.",
+      "beats": [
+        "In many countries the government fills in your return, you just click OK",
+        "The IRS already knows most of your income from W-2s",
+        "2024-2025: the IRS tested Direct File, a free filing tool",
+        "For 2026 it was shut down",
+        "Tax prep companies lobbied for years, e.g. Intuit spent $240k in one quarter of 2025",
+        "Intuit's side: fewer than 1% of eligible filers used it",
+        "Free File still exists, but few people find it",
+        "Payoff: why filing is still hard, and that free options exist"
+      ],
+      "sources": [
+        "https://www.techdirt.com/company/intuit/",
+        "https://thedispatch.com/?p=90150"
+      ],
+      "score": 8,
+      "timely": true,
+      "expires": "2027-04-15",
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-lego-biggest-tire-maker",
+      "title": "The world's biggest tire company is a toy company",
+      "hook": "THE #1 TIRE MAKER IS NOT MICHELIN",
+      "angle": "By number of tires, LEGO out-produces Michelin and Bridgestone, over 300 million tiny tires a year, and Guinness made it official.",
+      "beats": [
+        "Hook: name the biggest tire maker. It's not Michelin or Goodyear.",
+        "LEGO makes over 300 million rubber tires a year",
+        "Guinness World Records confirmed it in 2012",
+        "Peak year 2010: around 381 million tires",
+        "Michelin ranks behind by about 100 million units",
+        "Catch: about 200 LEGO tires weigh as much as one car tire",
+        "How LEGO turns plastic pennies into high-margin sets",
+        "Payoff: why counting units can make any company number one"
+      ],
+      "sources": [
+        "https://jalopnik.com/lego-is-actually-the-world-s-biggest-tire-manufacturer-1849396247",
+        "https://www.autoguide.com/auto-news/2012/04/lego-celebrates-50-years-as-worlds-largest-tire-manufacturer.html"
+      ],
+      "score": 7,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-hospital-chargemaster",
+      "title": "Why a hospital charges you $15 for one Tylenol",
+      "hook": "ONE PILL. $15. HERE'S WHY.",
+      "angle": "Every US hospital keeps a secret-feeling price list called the chargemaster with list prices that have little to do with cost; insurers negotiate them down, uninsured patients often get the full price.",
+      "beats": [
+        "A pill that costs cents at the store shows up on a bill for $15 or more",
+        "Meet the chargemaster: every hospital's own internal price list",
+        "Hospitals say each pill carries pharmacy, nurse and compliance costs",
+        "Critics: the list prices are invented to start negotiations high",
+        "Insurers pay a fraction, the uninsured often get the full list price",
+        "2013 Time investigation made it famous",
+        "Hospitals now must publish prices, but it's still hard to read",
+        "Payoff: always ask for an itemized bill"
+      ],
+      "sources": [
+        "https://www.npr.org/transcripts/172996963",
+        "https://petrieflom.law.harvard.edu/2013/06/25/the-tylenol-debate-can-hospitals-be-sued-for-excessive-markups-on-medications-and-devices/"
+      ],
+      "score": 7,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-bitcoin-pizza",
+      "title": "The two pizzas that cost $1 billion",
+      "hook": "HE PAID 10,000 BITCOIN FOR PIZZA",
+      "angle": "In May 2010 a programmer paid 10,000 bitcoin, then worth about $41, for two pizzas, the first known real-world bitcoin purchase. In 2025 that bitcoin was worth over $1.1 billion. Money history, no crypto advice.",
+      "beats": [
+        "May 22, 2010: Laszlo Hanyecz posts on a forum, will pay 10,000 BTC for two pizzas",
+        "Someone accepts, the pizzas cost about $25",
+        "At the time the coins were worth roughly $41",
+        "Guinness lists it as the first commercial bitcoin transaction",
+        "Every year the pizza price gets recalculated, $1.1 billion in 2025",
+        "He says he doesn't regret it: someone had to use money as money",
+        "Lesson about money: it only works when people spend it",
+        "Payoff: what 'Bitcoin Pizza Day' is (no investment advice)"
+      ],
+      "sources": [
+        "https://www.guinnessworldrecords.com/world-records/696240-first-commercial-bitcoin-transaction",
+        "https://www.nasdaq.com/articles/bitcoin-pizza-day-15-years-10000-btc-bought-two-pizzas-and-changed-everything"
+      ],
+      "score": 8,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-two-dollar-bill",
+      "title": "Why nobody uses the $2 bill",
+      "hook": "THIS BILL IS REAL. NOBODY USES IT.",
+      "angle": "The $2 bill is still printed, but it was tied to bribes, gambling and bad luck, then the 1976 relaunch flopped because people hoarded it instead of spending it.",
+      "beats": [
+        "Hook: the $2 bill is legal, printed today, and almost invisible",
+        "1800s: $2 bills used to bribe voters and at racetracks",
+        "Superstition: people tore corners off to 'break the curse'",
+        "1966: printing stopped for lack of demand",
+        "1976 Bicentennial relaunch to save money on $1 bills",
+        "Everyone hoarded them as souvenirs, so it failed again",
+        "Circular problem: stores don't stock them, so nobody gets them",
+        "Payoff: a 1976 $2 is usually worth... $2"
+      ],
+      "sources": [
+        "https://www.mentalfloss.com/article/56469/curious-case-2-bill",
+        "https://edition.cnn.com/2022/09/17/business/2-dollar-bill-history/index.html"
+      ],
+      "score": 7,
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-22-twelve-days-christmas-cost",
+      "title": "What the 12 Days of Christmas would cost you in 2026",
+      "hook": "THIS CHRISTMAS SONG COSTS $223,602",
+      "angle": "A bank has priced every gift in the song for 43 years. One set costs $52,983.24 in 2026, but singing it literally means buying 364 gifts for $223,602.76.",
+      "beats": [
+        "Hook: buying every gift in the song costs $223,602.76",
+        "PNC bank has priced the song every year; 2026 is the 43rd index",
+        "One of each verse: $52,983.24, up 2.7%",
+        "Five gold rings: $1,649.90, unchanged this year",
+        "Seven swans: $13,387.50, one of the priciest items",
+        "The people got pricier: performers up 3.3%, goods only 1.6%",
+        "Repeat every verse like the song says: 364 gifts",
+        "Payoff: a joke index that shows how inflation works, services rise faster than stuff"
+      ],
+      "sources": [
+        "https://businessjournaldaily.com/pnc-christmas-price-index-increases-2-7-2/",
+        "https://abc6onyourside.com/news/offbeat/what-do-12-days-of-christmas-gifts-cost-price-2026-increase-gifts",
+        "https://www.consumeraffairs.com/news/the-12-days-of-christmas-gifts-cost-nearly-53000-in-2026-120226.html"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$223,602",
+        "metal": "gold",
+        "title": "12 DAYS OF\nCHRISTMAS"
+      },
+      "timely": true,
+      "expires": "2026-12-26",
+      "status": "used",
+      "added_at": "2026-12-22",
+      "video_id": "2026-12-23-what-the-12-days-of-christmas-cost"
+    },
+    {
+      "id": "2026-12-22-nyc-gold-vault",
+      "title": "The biggest pile of gold on Earth is under a New York street",
+      "hook": "6,331 TONS OF GOLD UNDER NEW YORK",
+      "angle": "About 507,000 gold bars sit 80 feet below Manhattan, and almost none of it belongs to the bank guarding it. Countries can pay each other by moving bars from one locker to another.",
+      "beats": [
+        "Hook: 507,000 gold bars lie 80 feet below a Manhattan street",
+        "The New York Fed guards them but owns none of them",
+        "Most belongs to foreign governments and central banks",
+        "No normal door: a 90-ton steel cylinder seals it airtight",
+        "Workers wear magnesium shoe covers: one bar weighs about 27 pounds",
+        "Reported deal: storage is free, moving a bar costs about $2 (say \"reportedly\")",
+        "A country can pay another by moving bars to a different compartment",
+        "Payoff: the gold changes owner without ever leaving the basement"
+      ],
+      "sources": [
+        "https://www.newyorkfed.org/aboutthefed/goldvault",
+        "https://untappedcities.com/2018/02/27/the-top-10-secrets-of-the-federal-reserve-bank-of-new-york/"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "507,000",
+        "metal": "gold",
+        "title": "GOLD BARS\nUNDER NEW YORK"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-times-square-empty-tower",
+      "title": "The empty tower that made $23 million a year",
+      "hook": "THIS EMPTY TOWER MADE $23M A YEAR",
+      "angle": "The New Year's Eve ball drops from a building that stood almost empty for years, because its walls earned more than its offices. Use the $23M figure only as a 2012 number and in the past tense.",
+      "beats": [
+        "Hook: the New Year's ball tower was almost empty, on purpose",
+        "1995: Lehman Brothers buys it and turns the outside into billboards",
+        "A drugstore rents the bottom floors, most of the rest stays vacant",
+        "2012 filings: signs earn over $23 million a year",
+        "That was 85% of all the building's revenue",
+        "The ball drop itself brought in $2.5 to 3 million, partly sponsors",
+        "2026: even used ball crystals are for sale, $140 to $195 each",
+        "Payoff: the building was never the product, the view of it was"
+      ],
+      "sources": [
+        "https://skift.com/2012/12/31/times-squares-nye-ball-drop-building-makes-23-million-a-year-from-ads",
+        "https://www.wdtv.com/2026/11/23/you-can-buy-engraved-crystals-times-squares-america-250-themed-new-years-eve-ball/"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$23M",
+        "metal": "gold",
+        "title": "THE EMPTY\nTOWER"
+      },
+      "timely": true,
+      "expires": "2027-01-02",
+      "status": "used",
+      "added_at": "2026-12-22",
+      "video_id": "2026-12-23-the-empty-tower-in-times-square"
+    },
+    {
+      "id": "2026-12-22-shipping-container",
+      "title": "The metal box that made everything cheap",
+      "hook": "THIS BOX MADE EVERYTHING CHEAP",
+      "angle": "In 1956 a trucker put 58 metal boxes on an old tanker and cut the cost of loading a ship from $5.86 a ton to about 16 cents.",
+      "beats": [
+        "Hook: a plain metal box cut a cost by about 97%",
+        "Before 1956: dock workers load every sack and barrel by hand",
+        "Loading cost: $5.86 per ton",
+        "Trucker Malcom McLean asks: why not lift the whole box?",
+        "April 1956: the Ideal X leaves Newark with 58 containers",
+        "New loading cost: about 16 cents per ton",
+        "Precise wording: this is the LOADING cost, not the full shipping price",
+        "Payoff: cheap loading is a big reason your stuff can come from the other side of the world"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Malcom_McLean",
+        "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/"
+      ],
+      "score": 8,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "By hand",
+            "value": 5.86,
+            "color": "red"
+          },
+          {
+            "label": "Container",
+            "value": 0.16,
+            "color": "green"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "LOADING A SHIP\nCOST PER TON"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-banana-6-million",
+      "title": "The 35-cent banana that sold for $6.2 million",
+      "hook": "THIS BANANA SOLD FOR $6.2 MILLION",
+      "angle": "A street vendor sold a banana for about 35 cents. Taped to a wall it brought $6.2 million, because the buyer was not really paying for the fruit.",
+      "beats": [
+        "Hook: a 35-cent banana sold for $6.2 million",
+        "November 2024: Sotheby's auctions a banana taped to a wall",
+        "Estimate was $1 to 1.5 million, the final price with fees $6.2 million",
+        "What the buyer gets: a banana, tape, instructions and a certificate",
+        "The certificate is the real product, the fruit can be replaced",
+        "The buyer, a crypto founder, ate the banana",
+        "The 74-year-old vendor learned the price from a reporter: \"I am a poor man\"",
+        "Payoff: value is not in the object, it is in the paper that says it is art"
+      ],
+      "sources": [
+        "https://npr.org/2024/11/29/nx-s1-5210800/6-million-banana-art-piece-eaten",
+        "https://www.aol.com/news/nyc-fruit-vendor-74-sold-044534407.html"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$6.2M",
+        "metal": "gold",
+        "title": "THE 35-CENT\nBANANA"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-insulin-one-dollar",
+      "title": "The $1 patent behind a $274 medicine",
+      "hook": "THIS PATENT WAS SOLD FOR $1",
+      "angle": "The discoverers of insulin sold their patent for $1 in 1923. A century later one US vial listed at $274.70, until the maker cut it by about 75%.",
+      "beats": [
+        "Hook: one of the most important patents ever was sold for $1",
+        "1923: the University of Toronto gets the insulin patent",
+        "2023: one vial of Humalog has a US list price of $274.70",
+        "Fair point: modern insulin is a newer version, not the 1923 one",
+        "Three companies control close to 90% of the world market",
+        "March 2023: Lilly announces a cut to $66.40 and a $35 monthly cap",
+        "Do NOT use the \"belongs to the world\" quote, fact-checkers found no proof",
+        "Payoff: the price could fall that far overnight, so the cost was never the whole story"
+      ],
+      "sources": [
+        "https://ca.news.yahoo.com/fact-check-claim-scientist-sold-130000852.html",
+        "https://investor.lilly.com/node/48521",
+        "https://www.pressreader.com/usa/the-columbus-dispatch/20230302/281797108199089"
+      ],
+      "score": 8,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Early 2023",
+            "value": 274.7,
+            "color": "red"
+          },
+          {
+            "label": "After cut",
+            "value": 66.4,
+            "color": "green"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "ONE VIAL\nOF INSULIN"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-eyeglasses-one-company",
+      "title": "Why glasses cost $231 when the frame costs a few dollars",
+      "hook": "ONE COMPANY IS BEHIND YOUR GLASSES",
+      "angle": "One group makes the frames and lenses, owns the stores and even a vision insurance plan. A LensCrafters founder said good frames can be made for $4 to $8.",
+      "beats": [
+        "Hook: good frames can be made for $4 to $8, says a LensCrafters founder",
+        "Average frame price in the US: $231 (figure reported in 2019)",
+        "You compare Ray-Ban, Oakley and licensed designer names",
+        "Same group behind them: EssilorLuxottica",
+        "It also runs LensCrafters, Sunglass Hut and Target Optical",
+        "And it owns the vision plan EyeMed",
+        "Fair point: price also covers design, rent, staff and marketing",
+        "Payoff: you were comparing brands, not competitors"
+      ],
+      "sources": [
+        "https://www.consumerwatchdog.org/news-story/consumer-confidential-why-are-glasses-so-expensive-eyewear-industry-would-prefer-keeping",
+        "https://www.aol.com/news/column-glasses-still-too-damn-140010750.html"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "To make",
+            "value": 8,
+            "color": "green"
+          },
+          {
+            "label": "You pay",
+            "value": 231,
+            "color": "red"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "ONE PAIR\nOF FRAMES"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-salvator-mundi",
+      "title": "The £45 painting that sold for $450 million",
+      "hook": "SOLD FOR £45. THEN $450 MILLION.",
+      "angle": "The same painting went for £45 in 1958, about $10,000 in 2005 and $450.3 million in 2017. Only the name attached to it changed.",
+      "beats": [
+        "Hook: a £45 painting became the most expensive ever sold at auction",
+        "1958: sold in London as a copy for £45",
+        "2005: dealers buy it at a US estate sale for about $10,000",
+        "Years of cleaning and study under the paint",
+        "Experts attribute it to Leonardo da Vinci, though some still disagree",
+        "November 2017: Christie's sells it for $450.3 million",
+        "$50 million of that is fees on top of the $400 million bid",
+        "Payoff: same wood, same paint, one new name"
+      ],
+      "sources": [
+        "https://news.artnet.com/market/timeline-salvator-mundi-went-45-to-450-million-59-years-1150661",
+        "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$450M",
+        "metal": "gold",
+        "title": "IT ONCE SOLD\nFOR £45"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-girl-scout-cookie-economics",
+      "title": "Where your $6 for Girl Scout cookies really goes",
+      "hook": "YOUR $6 COOKIES: TROOP GETS $1",
+      "angle": "A cookie sale run by kids is a business worth hundreds of millions of dollars a year. Of a $6 box the troop itself keeps roughly 80 cents to $1.05.",
+      "beats": [
+        "Hook: you pay $6, the troop selling it keeps about $1",
+        "The 2027 season is starting now, many councils charge $6 a box",
+        "More than 200 million boxes a season, about $800 million (2018 figure)",
+        "Only two licensed bakers make all of them",
+        "That is why the same cookie can have two names",
+        "Troop share in council guides: about $0.80 to $1.05 per box",
+        "The rest pays the baker and the local council's programs",
+        "Payoff: one of America's biggest cookie brands has a sales team of kids"
+      ],
+      "sources": [
+        "https://www.jerseyshoregirlscouts.org/en/cookies/cookie-program/cookie-sale-faq.html",
+        "https://www.gssne.org/en/activities/for-girl-scouts/product_programs/for-cookie-sellers.html",
+        "https://en.wikipedia.org/wiki/Girl_Scout_Cookies"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "You pay",
+            "value": 6,
+            "color": "red"
+          },
+          {
+            "label": "Troop gets",
+            "value": 1,
+            "color": "green"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "ONE BOX OF\nCOOKIES"
+      },
+      "timely": true,
+      "expires": "2027-03-31",
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-nickel-costs-13-cents",
+      "title": "Why every nickel costs 13 cents to make",
+      "hook": "A NICKEL COSTS 13 CENTS",
+      "angle": "The penny is dead, but the nickel loses even more per coin: 13.31 cents to make 5 cents. A law signed in November 2026 now allows a cheaper recipe.",
+      "beats": [
+        "Hook: the US Mint pays 13.31 cents to make a 5-cent coin (fiscal 2025)",
+        "That is more than 2.5 times what it is worth",
+        "It has cost more than face value for 20 years in a row",
+        "Reported loss: $50.9 million in one year",
+        "The odd part: a nickel is 75% copper and only 25% nickel",
+        "The Common Cents Act, signed November 20, 2026, ends regular penny production",
+        "It also allows a new nickel with a zinc core and a nickel shell, if it saves money",
+        "Payoff: no date is set, so for now each nickel still loses about 8 cents"
+      ],
+      "sources": [
+        "https://www.coinnews.net/2026/11/23/law-allows-cheaper-us-nickel-composition/",
+        "https://www.whitehouse.gov/briefings-statements/2026/11/h-r-10167-common-cents-act/",
+        "https://howmuchcost.com/currency-costs/cost-to-make-a-nickel/"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "5¢",
+        "back": "FIVE CENTS",
+        "metal": "silver",
+        "stamp": true,
+        "cross": false,
+        "title": "COSTS 13 CENTS\nTO MAKE"
+      },
+      "timely": true,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-double-eagle-illegal-coin",
+      "title": "The $20 coin that sold for $18.9 million",
+      "hook": "THIS $20 COIN IS ILLEGAL TO OWN",
+      "angle": "The US struck almost half a million 1933 gold coins, then melted them. Exactly one may legally be owned by a private person, and it sold for $18.9 million.",
+      "beats": [
+        "Hook: own this $20 coin and the government can take it, except for one",
+        "1933: the Mint strikes almost half a million Double Eagles",
+        "Roosevelt recalls gold coins, so they are never issued and get melted",
+        "A few slip out, and one ends up with King Farouk of Egypt",
+        "1996: it resurfaces and is seized in a sting",
+        "A settlement makes that single coin legal, and it sells for about $7.6 million in 2002",
+        "Ten more turn up in a family's safe deposit box, and courts give them to the government",
+        "Payoff: in June 2021 the one legal coin sells for $18.9 million, a record for a coin at auction then"
+      ],
+      "sources": [
+        "https://www.ngccoin.com/news/article/9195/1933-double-eagle-sale/",
+        "https://www.usmint.gov/?p=7565",
+        "https://pbnlaw.com/media-and-events/article/2015/06/the-case-of-the-missing-double-eagle-coins"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "$20",
+        "back": "1933",
+        "metal": "gold",
+        "stamp": false,
+        "cross": false,
+        "title": "ILLEGAL\nTO OWN"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-minimum-wage-725",
+      "title": "The US minimum wage has not moved since 2009",
+      "hook": "$7.25. SINCE 2009.",
+      "angle": "On January 1, 2027, 16 states raise their minimum wage. The federal one stays at $7.25, the longest freeze ever, and buys about half of what it did in 1968.",
+      "beats": [
+        "Hook: the federal minimum wage last changed in July 2009",
+        "That is the longest it has ever gone without a raise",
+        "January 1, 2027: 16 states raise theirs, Washington goes to $17.73",
+        "20 states still use $7.25",
+        "1968: the minimum was $1.60, about $15 in today's money by CPI",
+        "So $7.25 buys roughly half of what the 1968 wage did",
+        "Only Congress can change the federal number, it does not follow prices",
+        "Payoff: same job, same hour, and the state line decides if you earn $7.25 or $17.73"
+      ],
+      "sources": [
+        "https://mlq.ai/news/minimum-wage-rises-in-16-states-on-jan-1-2027-up-to-1773/",
+        "https://www.dollartimes.com/inflation/items/1968-united-states-minimum-wage",
+        "https://www.davemanuel.com/2026/12/13/minimum-wage-history/"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Federal",
+            "value": 7.25,
+            "color": "red"
+          },
+          {
+            "label": "Washington",
+            "value": 17.73,
+            "color": "green"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "MINIMUM WAGE\n2027"
+      },
+      "timely": true,
+      "expires": "2027-01-31",
+      "status": "used",
+      "added_at": "2026-12-22",
+      "video_id": "2026-12-23-the-minimum-wage-frozen-since-2009"
+    },
+    {
+      "id": "2026-12-22-mcdonalds-landlord",
+      "title": "McDonald's makes more from rent than from royalties",
+      "hook": "MCDONALD'S IS A LANDLORD",
+      "angle": "About 95% of McDonald's restaurants are run by franchisees. In 2025 they paid about $10.4 billion in rent, far more than the $6 billion in royalties for the brand.",
+      "beats": [
+        "Hook: McDonald's collected about $10.4 billion in rent in 2025",
+        "About 95% of its restaurants are run by someone else",
+        "Franchisees pay a royalty for the brand: about $6 billion in total",
+        "But they also sign a lease with McDonald's for the location",
+        "Rent is a percentage of sales, with a minimum payment",
+        "So when a store sells more burgers, the landlord earns more too",
+        "Restaurants McDonald's runs itself: $9.7 billion in sales, but it also pays for the food and staff",
+        "Payoff: the biggest item on the menu is the building"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+        "https://fourweekmba.com/mcdonalds-business-model/"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Rent",
+            "value": 10.4,
+            "color": "gold"
+          },
+          {
+            "label": "Royalties",
+            "value": 6.0,
+            "color": "grey"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "B",
+        "title": "WHO PAYS\nMCDONALD'S?"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-surveillance-pricing",
+      "title": "Same store, same crackers, two different prices",
+      "hook": "SAME CRACKERS: $3.99 OR $4.89",
+      "angle": "437 volunteers filled identical Instacart carts from the same stores. About three quarters of the items showed different prices to different people.",
+      "beats": [
+        "Hook: one box of crackers, one Seattle store: $3.99 for you, $4.89 for someone else",
+        "437 volunteers built identical carts on Instacart",
+        "About three quarters of items came up at more than one price",
+        "Average gap between lowest and highest: 13%, the biggest: 23%",
+        "The report's estimate: up to about $1,200 a year for a family of four",
+        "Instacart called the tests small and random, then ended them in December 2025",
+        "A 2026 survey: 43% of consumers suspect they were shown a personal price",
+        "Payoff: compare your cart with a friend's before you pay"
+      ],
+      "sources": [
+        "https://www.cbsnews.com/news/instacart-price-discrepancies-investigation",
+        "https://www.fox5ny.com/news/instacart-price-testing-strategy-ends-retailers-settlement",
+        "https://fortune.com/2026/12/17/surveillance-pricing-harris-poll-holiday-shoppers-loyalty/",
+        "https://finance.yahoo.com/technology/ai/articles/same-holiday-gift-different-price-134400411.html"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "You",
+            "value": 3.99,
+            "color": "green"
+          },
+          {
+            "label": "Them",
+            "value": 4.89,
+            "color": "red"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "SAME STORE\nSAME BOX"
+      },
+      "timely": true,
+      "expires": "2027-03-31",
+      "status": "used",
+      "added_at": "2026-12-22",
+      "video_id": "2026-12-24-same-eggs-five-different-prices"
+    },
+    {
+      "id": "2026-12-22-ram-prices-ai",
+      "title": "Why AI is making your next laptop more expensive",
+      "hook": "AI ATE YOUR LAPTOP'S MEMORY",
+      "angle": "Three companies make most of the world's memory chips, and they are moving production to AI data centers. A memory kit that cost around $70 now costs more than $400.",
+      "beats": [
+        "Hook: a 32 GB memory kit went from the low $70s to over $400 in little more than a year",
+        "Every phone, laptop and console needs memory chips",
+        "Three companies make most of them: Samsung, SK Hynix and Micron",
+        "AI servers need a special, more profitable kind of memory",
+        "So factories switch over, and less is left for normal devices",
+        "Micron even shut down its consumer brand Crucial",
+        "Gartner estimate: average PC prices up about 17% in 2026",
+        "Payoff: you may never use AI, but you pay for it in your next laptop"
+      ],
+      "sources": [
+        "https://www.pcgamer.com/hardware/memory/ram-and-storage-is-ridiculously-expensive-right-now-because-of-drumroll-ai-of-course-and-theres-little-reason-to-think-prices-will-drop-any-time-soon/",
+        "https://shattered.io/memory-chip-shortage-pc-prices-up-17-percent-2026/",
+        "https://www.idc.com/resource-center/blog/global-memory-shortage-crisis-market-analysis-and-the-potential-impact-on-the-smartphone-and-pc-markets-in-2026/"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "2025",
+            "value": 70,
+            "color": "green"
+          },
+          {
+            "label": "2026",
+            "value": 440,
+            "color": "red"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "32 GB OF\nMEMORY"
+      },
+      "timely": true,
+      "expires": "2027-03-31",
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-light-bulb-cartel",
+      "title": "The secret deal that made light bulbs die sooner",
+      "hook": "THEY MADE BULBS DIE FASTER",
+      "angle": "In December 1924 the biggest bulb makers met in Geneva and capped bulb life at 1,000 hours. Companies whose bulbs lasted too long paid fines.",
+      "beats": [
+        "Hook: a light bulb in California has been glowing since 1901",
+        "So why did yours burn out after a year?",
+        "December 1924: Osram, Philips, General Electric and others make a deal in Switzerland",
+        "New limit: 1,000 hours, about half of what bulbs could do",
+        "Bulbs were tested in a Swiss lab, and lasting too long meant a fine",
+        "Average life fell from about 1,800 to about 1,200 hours by 1933",
+        "The makers said shorter life meant brighter bulbs, a US court later saw profit",
+        "Payoff: World War II ended the cartel, but the idea of planned obsolescence stayed"
+      ],
+      "sources": [
+        "https://spectrum.ieee.org/the-great-lightbulb-conspiracy",
+        "https://en.wikipedia.org/wiki/Phoebus_cartel",
+        "https://www.guinnessworldrecords.com/news/2025/2/on-the-bright-side-famous-light-bulb-still-shining-after-over-100-years-in-fire-station"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Before",
+            "value": 1800,
+            "color": "green"
+          },
+          {
+            "label": "1933",
+            "value": 1200,
+            "color": "red"
+          }
+        ],
+        "prefix": "",
+        "suffix": "",
+        "title": "HOURS UNTIL\nIT DIES"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-gold-medal-is-silver",
+      "title": "An Olympic gold medal is 99% silver",
+      "hook": "GOLD MEDAL. 6 GRAMS OF GOLD.",
+      "angle": "The 2026 Winter Olympics gold medal weighs 506 grams, and only 6 of them are gold. The silver inside was worth more than the gold.",
+      "beats": [
+        "Hook: an Olympic gold medal is almost 99% silver",
+        "2026 medal: 500 grams of silver, 6 grams of gold on top",
+        "Olympic rules ask for at least 92.5% silver",
+        "February 2026 metal prices: about $1,000 of gold, about $1,400 of silver",
+        "So the silver was worth more than the gold",
+        "Melted down: roughly $2,500 in total",
+        "Collectors pay far more, because of the story",
+        "Payoff: the most valuable part of the medal is the name on it"
+      ],
+      "sources": [
+        "https://heavy.com/sports/olympics/milano-cortina-olympic-medals-value-2026/",
+        "https://www.nbcchicago.com/olympics/2026-milan-cortina/milan-cortina-olympic-medals-what-to-know/",
+        "https://www.nasdaq.com/articles/true-value-olympic-gold-beyond-metal-and-market-prices"
+      ],
+      "score": 8,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "1st",
+        "back": "6g GOLD",
+        "metal": "gold",
+        "stamp": false,
+        "cross": false,
+        "title": "99% OF IT\nIS SILVER"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-aluminum-was-precious",
+      "title": "The metal in your soda can was once a treasure",
+      "hook": "SODA CANS WERE ONCE TREASURE",
+      "angle": "In 1884 aluminum cost about $1 an ounce, similar to silver, so it was chosen for the tip of the Washington Monument. Two years later a new process made it cheap.",
+      "beats": [
+        "Hook: Napoleon III kept aluminum tableware for his most important guests",
+        "Aluminum is everywhere in the ground, but it was very hard to extract",
+        "1884: about $1 an ounce, close to the price of silver",
+        "That year the Washington Monument gets a tip of solid aluminum",
+        "1886: Hall in the US and Heroult in France find a cheap way using electricity",
+        "1888: $4.86 a pound. 1893: 78 cents",
+        "Today it wraps your leftovers",
+        "Payoff: it was never rare, it was just hard to make"
+      ],
+      "sources": [
+        "https://www.nps.gov/articles/000/wamocap.htm",
+        "https://www.archives.gov/publications/prologue/2014/summer/aluminum-tip-monument",
+        "https://www.chemistryexplained.com/Ge-Hy/Hall-Charles.html"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "1884",
+            "value": 16,
+            "color": "red"
+          },
+          {
+            "label": "1893",
+            "value": 0.78,
+            "color": "green"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "ONE POUND OF\nALUMINUM"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-aairpass-unlimited-ticket",
+      "title": "The $250,000 ticket that cost an airline $21 million",
+      "hook": "UNLIMITED FLIGHTS. FOR LIFE.",
+      "angle": "American Airlines sold lifetime first-class passes when it needed cash. One buyer reportedly flew about 30 million miles, until the airline took the pass back.",
+      "beats": [
+        "Hook: pay once, fly first class for the rest of your life",
+        "Early 1980s: American Airlines needs cash and sells the AAirpass",
+        "Only 66 people reportedly buy the unlimited version",
+        "Steven Rothstein pays about $250,000 in 1987, plus $150,000 for a companion seat",
+        "He logs a reported 30 million miles",
+        "Reported cost to the airline: about $21 million over two decades",
+        "2008: the airline cancels the pass and claims he misused bookings, he sues",
+        "Payoff: they settled out of court, and unlimited is almost never unlimited"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AAirpass",
+        "https://www.dailyherald.com/?p=1000318",
+        "https://www.ladbible.com/lifestyle/travel/american-airline-first-class-lifetime-ticket-steven-rothstein-cost-142127-20250324"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$250K",
+        "metal": "gold",
+        "title": "FLY FREE\nFOR LIFE"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-23-why-coins-have-ridges",
+      "title": "Why quarters have ridges but pennies do not",
+      "hook": "THE RIDGES ARE AN ANTI-THEFT DEVICE",
+      "angle": "The ridges on a quarter are a 300-year-old security system. When coins were real silver and gold, people shaved the edges and sold the metal.",
+      "beats": [
+        "Hook: a quarter has 119 ridges, and they were put there to stop thieves",
+        "Coins used to be worth the silver or gold inside them",
+        "Clippers shaved a sliver off every coin, spent the coin and sold the shavings",
+        "Fix: cut ridges into the edge, so a shaved coin is obvious at once",
+        "1696: Isaac Newton joins the Royal Mint and uses ridged edges against clippers and counterfeiters",
+        "The US copied the idea for its silver coins, but pennies and nickels were too cheap to be worth shaving",
+        "Today there is no silver left in a normal quarter",
+        "Payoff: the ridges stayed anyway, and they help blind people tell coins apart by touch"
+      ],
+      "sources": [
+        "https://www.mentalfloss.com/article/28044/how-many-ridges-are-quarter-and-why-are-they-there-first-place",
+        "https://en.wikipedia.org/wiki/Reeding"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "25¢",
+        "back": "119 RIDGES",
+        "metal": "silver",
+        "stamp": true,
+        "title": "WHY COINS\nHAVE RIDGES"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-trillion-dollar-coin",
+      "title": "The $1 trillion coin that could legally exist",
+      "hook": "ONE COIN. ONE TRILLION DOLLARS.",
+      "angle": "A law meant for coin collectors sets no limit on the face value of platinum coins. Some legal scholars say the US could mint one worth $1 trillion.",
+      "beats": [
+        "Hook: the US might be able to mint one coin and call it a trillion dollars",
+        "Every other US coin has a value fixed by law",
+        "Platinum coins are the exception: the Treasury Secretary picks the number",
+        "The idea: mint one coin, deposit it at the Federal Reserve, keep paying the bills during a debt ceiling fight",
+        "It would not need a trillion dollars of platinum, only the number stamped on it",
+        "A former Mint director who helped write the law says it would hold up, other experts disagree",
+        "2013: the Treasury looks at the idea and rejects it",
+        "Payoff: no court has ever tested it, and it shows what money is: a number people agree on"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Trillion-dollar_coin",
+        "https://www.numismaticnews.net/coin-market/1-trillion-coin-can-the-u-s-mint-do-it"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "$1T",
+        "back": "ONE TRILLION",
+        "metal": "silver",
+        "stamp": true,
+        "title": "THE TRILLION\nDOLLAR COIN"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23",
+      "note": "Present legality as disputed, never as settled. Stay politically neutral."
+    },
+    {
+      "id": "2026-12-23-us-debt-interest-per-second",
+      "title": "America pays $36,000 in interest every second",
+      "hook": "$36,000. EVERY. SECOND.",
+      "angle": "Net interest on the US debt reached about $1.143 trillion in fiscal 2026, more than Medicare. That is about $3.1 billion a day, and it pays off none of the debt.",
+      "beats": [
+        "Hook: while you read this sentence, the US paid over $100,000 in interest",
+        "Fiscal 2026 net interest: about $1.143 trillion, according to the Congressional Budget Office",
+        "Per day: about $3.1 billion. Per second: about $36,000",
+        "That is more than Medicare, at about $1.069 trillion",
+        "Why it grows: more debt, and old cheap loans being replaced at higher rates",
+        "Who gets the money: anyone holding US bonds, from pension funds to foreign governments",
+        "The catch: not one dollar of this shrinks the debt itself",
+        "Payoff: count how many seconds this video lasted and multiply by $36,000"
+      ],
+      "sources": [
+        "https://themoneyoverview.com/net-interest-on-the-federal-debt-reached-1-143-billion-fiscal-2026/",
+        "https://fortune.com/2026/07/10/us-treasury-borrowed-155-billion-every-month-fiscal-year-24-billion-a-week-interest-debt/"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$36,000",
+        "metal": "gold",
+        "title": "EVERY SINGLE\nSECOND"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23",
+      "note": "Per day and per second are own math: $1,143B / 365 / 86,400. Stay politically neutral."
+    },
+    {
+      "id": "2026-12-23-unclaimed-70-billion",
+      "title": "States are holding $70 billion that belongs to ordinary people",
+      "hook": "1 IN 7 AMERICANS IS OWED MONEY",
+      "angle": "Forgotten paychecks, deposits and old accounts end up with the state. About 1 in 7 people in the US has something waiting, and searching is free.",
+      "beats": [
+        "Hook: about 1 in 7 people in the US has money waiting and does not know it",
+        "Where it comes from: last paychecks, utility deposits, old bank accounts, uncashed checks",
+        "After years without contact, companies must hand the money to the state",
+        "The pile: reported at more than $70 billion",
+        "States returned about $4.49 billion in one fiscal year, so most of it stays put",
+        "The trap: some firms charge a cut to find money you can look up for free",
+        "Where to look: your state treasurer or unclaimed.org, never a link from a text message",
+        "Payoff: February 1 is National Unclaimed Property Day, so check your name"
+      ],
+      "sources": [
+        "https://unclaimed.org/who-we-are/",
+        "https://www.clickorlando.com/news/local/2026/05/07/dollars-sense-billions-of-dollars-go-unclaimed-millions-of-people-are-missing-out/"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$70B",
+        "metal": "gold",
+        "title": "NOBODY HAS\nCLAIMED THIS"
+      },
+      "timely": true,
+      "expires": "2027-02-07",
+      "status": "used",
+      "added_at": "2026-12-23",
+      "note": "Good slot: end of January until Feb 1. Works later too if the date line is dropped.",
+      "video_id": "2026-12-24-states-hold-70-billion-in-forgotten-money"
+    },
+    {
+      "id": "2026-12-23-mizuho-one-yen-typo",
+      "title": "The typo that cost $225 million",
+      "hook": "ONE TYPO. $225 MILLION GONE.",
+      "angle": "In 2005 a Japanese broker wanted to sell 1 share for 610,000 yen. The order said 610,000 shares for 1 yen each.",
+      "beats": [
+        "Hook: someone swapped two numbers and lost about $225 million",
+        "December 2005: a company called J-Com starts trading in Tokyo",
+        "The order should be: sell 1 share at 610,000 yen",
+        "What gets typed: sell 610,000 shares at 1 yen",
+        "That is more than 40 times as many shares as the company even had",
+        "They tried to cancel three times, and the exchange processed the order anyway",
+        "Mizuho had to buy the shares back, at a loss of at least 27 billion yen",
+        "Payoff: the most expensive mistakes are not bad ideas, they are two boxes filled in the wrong way round"
+      ],
+      "sources": [
+        "https://www.nbcnews.com/news/amp/wbna10394551",
+        "https://www.irishtimes.com/business/trader-s-error-costs-japanese-brokers-190m-1.1173279"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "¥1",
+        "back": "ONE YEN",
+        "metal": "silver",
+        "stamp": true,
+        "title": "THE $225M\nTYPO"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23",
+      "note": "Loss estimates range from about $225M to over $300M; say \"about\" or \"at least\"."
+    },
+    {
+      "id": "2026-12-23-mortgage-pay-house-twice",
+      "title": "You buy one house and pay for more than two",
+      "hook": "A $300,000 LOAN COSTS $729,000",
+      "angle": "At the 7.15% average rate from December 17, 2026, a $300,000 loan over 30 years costs about $429,000 in interest alone.",
+      "beats": [
+        "Hook: borrow $300,000 and you pay back about $729,000",
+        "The average 30-year rate was 7.15% on December 17, 2026",
+        "Monthly payment before taxes and insurance: about $2,026",
+        "Look inside the very first payment: about $1,788 is interest",
+        "Only about $239 pays down the actual house",
+        "Why: interest is charged on what you still owe, and at the start you owe everything",
+        "Over the years the split slowly flips",
+        "Payoff: the biggest price on a house is often not on the sign, it is the rate"
+      ],
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+        "https://myhome.freddiemac.com/buying/mortgage-rates"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "LOAN",
+            "value": 300,
+            "color": "green"
+          },
+          {
+            "label": "INTEREST",
+            "value": 429,
+            "color": "red"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "K",
+        "title": "THE REAL PRICE\nOF A HOUSE"
+      },
+      "timely": true,
+      "expires": "2027-02-28",
+      "status": "used",
+      "added_at": "2026-12-23",
+      "note": "Own math with the standard loan formula. If the rate has moved, recalculate. Explain only, no advice.",
+      "video_id": "2026-12-24-you-buy-one-house-and-pay-for-two"
+    },
+    {
+      "id": "2026-12-23-citibank-900-million-mistake",
+      "title": "The bank that sent $900 million by accident",
+      "hook": "OOPS. WE SENT $900 MILLION.",
+      "angle": "Citibank meant to pay $7.8 million in interest for Revlon and paid off almost the whole loan instead. Some lenders refused to give the money back.",
+      "beats": [
+        "Hook: imagine sending $900 million to the wrong payment button",
+        "August 2020: Citibank handles a loan for the makeup company Revlon",
+        "It means to send $7.8 million in interest",
+        "Instead it pays off a loan of about $894 million, not due until 2023",
+        "Some lenders send it back, others keep about $500 million",
+        "February 2021: a judge says they can keep it",
+        "September 2022: an appeals court reverses that, because the lenders should have noticed the mistake",
+        "Payoff: even when a bank sends you money by mistake, it is usually not yours"
+      ],
+      "sources": [
+        "https://www.irishtimes.com/business/2022/09/09/citigroup-wins-us-appeal-over-500m-it-sent-by-mistake/",
+        "https://www.americanbanker.com/articles/citigroup-wins-appeal-in-500-million-revlon-transfer-case"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "PLANNED",
+            "value": 7.8,
+            "color": "green"
+          },
+          {
+            "label": "SENT",
+            "value": 894,
+            "color": "red"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "M",
+        "title": "THE $900M\nMISTAKE"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23",
+      "note": "Do not post in the same week as the Mizuho typo story."
+    },
+    {
+      "id": "2026-12-23-tooth-fairy-inflation",
+      "title": "The Tooth Fairy has beaten inflation",
+      "hook": "THE TOOTH FAIRY PAYS $5.84 NOW",
+      "angle": "A yearly poll has tracked the price of a lost tooth since 1998. It went from $1.30 to $5.84, a rise of 349%.",
+      "beats": [
+        "Hook: one baby tooth now pays $5.84",
+        "1998: the first poll finds an average of $1.30",
+        "2023: a peak of $6.23, then two years of falling prices",
+        "2026: up 17% in one year to $5.84",
+        "The first tooth gets a bonus: $7.17 on average",
+        "Where you live matters: $6.45 in the Northeast, $5.27 in the Midwest",
+        "Since 1998 that is a rise of 349%, far more than normal prices",
+        "Payoff: no store, no cost, no competition, and the price still climbs, because parents compare with other parents"
+      ],
+      "sources": [
+        "https://www.axios.com/2026/02/25/tooth-fairy-going-rate-2026",
+        "https://www.prnewswire.com/news-releases/the-tooth-fairy-gives-kids-a-raise-302696420.html"
+      ],
+      "score": 8,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "$5.84",
+        "back": "ONE TOOTH",
+        "metal": "gold",
+        "stamp": true,
+        "title": "TOOTH FAIRY\nINFLATION"
+      },
+      "timely": true,
+      "expires": "2027-02-20",
+      "status": "new",
+      "added_at": "2026-12-23",
+      "note": "The 2027 poll is likely out in late February; update the numbers then. Check general CPI since 1998 before comparing."
+    },
+    {
+      "id": "2026-12-23-arizona-tea-99-cents",
+      "title": "The can that has cost 99 cents since 1992",
+      "hook": "99 CENTS. FOR OVER 30 YEARS.",
+      "angle": "AriZona prints 99 cents on its big can and has held that price for three decades, even as aluminum got more expensive.",
+      "beats": [
+        "Hook: almost everything got more expensive since 1992, except this can",
+        "The price is printed right on it, which makes it hard for a store to charge more",
+        "Some stores still do, because 99 cents is only a suggestion",
+        "Adjusted for rising costs it would be about $1.99",
+        "2025: a 50% US tariff on aluminum hits the can itself",
+        "The founder warns he may have no choice one day, then says he plans no increase",
+        "His reasoning: the company is successful and has no debt",
+        "Payoff: the price is the advertising"
+      ],
+      "sources": [
+        "https://www.today.com/food/news/arizona-iced-tea-founder-don-vultaggio-commits-99-cent-price-interview-rcna226200",
+        "https://www.fortune.com/2025/08/11/arizona-iced-tea-price-increase-trump-tariffs-aluminum"
+      ],
+      "score": 8,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "99¢",
+        "metal": "gold",
+        "title": "SAME PRICE\nSINCE 1992"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23",
+      "note": "Before scripting: confirm the 99-cent price still holds. The founder quotes are from 2025."
+    },
+    {
+      "id": "2026-12-23-beanie-babies-bubble",
+      "title": "The toy that made up 10% of eBay",
+      "hook": "10% OF EBAY WAS THIS TOY",
+      "angle": "In the late 1990s adults treated $5 plush toys like an investment. A divorcing couple even split theirs on a courtroom floor.",
+      "beats": [
+        "Hook: a judge made a divorcing couple divide their stuffed animals one by one",
+        "The toys: Beanie Babies, small, cheap and everywhere",
+        "The trick: limit what each store can order and regularly retire designs",
+        "Rumors of rare ones send collectors hunting",
+        "At one point they were 10% of all sales on eBay",
+        "August 1999: the company says it will stop making them, but prices had already stalled",
+        "One toy bought as an investment for $250 was later valued at about $10",
+        "Payoff: something made by the million is not rare just because the label says retired"
+      ],
+      "sources": [
+        "https://www.fortune.com/2015/03/11/beanie-babies-failure-lessons",
+        "https://theweek.com/articles/461977/great-beanie-baby-bubble"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "PAID",
+            "value": 250,
+            "color": "green"
+          },
+          {
+            "label": "LATER",
+            "value": 10,
+            "color": "red"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "THE BEANIE\nBUBBLE"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-claw-machine-rigged",
+      "title": "The claw machine decides when you win",
+      "hook": "THE CLAW LETS YOU LOSE",
+      "angle": "Operator manuals show that many claw machines only grip at full strength when the profit target allows it. Skill is mostly theater.",
+      "beats": [
+        "Hook: you did not miss the toy, the claw let it go",
+        "Reporters read the operator manuals of popular machines",
+        "The owner types in the coin value, the value of the prize and the profit he wants",
+        "The machine then calculates when the claw gets full strength",
+        "The strong grabs are spread randomly so players cannot predict them",
+        "It gets worse: some machines have a dropping setting that lets go at the last second, so it feels like a near miss",
+        "Settings differ by machine and by local rules, so not every claw works like this",
+        "Payoff: you are not playing against the claw, you are playing against a spreadsheet"
+      ],
+      "sources": [
+        "https://www.smithsonianmag.com/smart-news/claw-machines-have-long-been-designed-steal-your-money-180955565/",
+        "https://boingboing.net/2015/06/05/as-you-suspected-claw-machine.html"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "RIGGED?",
+        "metal": "silver",
+        "title": "THE CLAW\nMACHINE"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-mcdonalds-monopoly-rigged",
+      "title": "The man who stole the McDonald's Monopoly game",
+      "hook": "$24 MILLION. ONE INSIDE MAN.",
+      "angle": "The security chief who guarded the winning game pieces was the one stealing them, from 1989 to 2001.",
+      "beats": [
+        "Hook: for 12 years, McDonald's biggest prizes were being stolen by the man hired to protect them",
+        "The job: Jerome Jacobson, an ex-cop, was head of security at the marketing firm that ran the game",
+        "The mistake: a supplier sends the tamper-proof seals straight to him",
+        "The trick: he swaps winning pieces for losers in airport bathroom stalls and reseals the packet",
+        "He passes winners to a network that pays him a cut",
+        "In 2000 an anonymous tip reaches the FBI, which taps the phones",
+        "McDonald's runs one more game in 2001 so the FBI can catch them",
+        "Payoff: more than $24 million in prizes were fraudulently claimed, and he got about three years in prison"
+      ],
+      "sources": [
+        "https://www.cnbc.com/2020/02/07/how-mcmillions-scam-rigged-the-mcdonalds-monopoly-game.html",
+        "https://allthatsinteresting.com/mcdonalds-monopoly-scam"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$24M",
+        "metal": "gold",
+        "title": "THE RIGGED\nBURGER GAME"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-hundred-dollar-bill-11-cents",
+      "title": "It costs 11 cents to make a $100 bill",
+      "hook": "THIS $100 COSTS 11 CENTS",
+      "angle": "A $100 note costs 11.3 cents in paper, ink and labor (Fed, 2025). A nickel costs more to make. So where does the other $99.89 come from?",
+      "beats": [
+        "Hook: the most valuable US bill in print costs about 11 cents to make",
+        "The list: a $1 bill costs 4.1 cents, a $20 costs 7.3, a $100 costs 11.3 (Fed, 2025, variable printing cost)",
+        "Compare: a nickel costs more to make than a $100 bill",
+        "So why not just print more? More bills do not mean more bread, houses or cars",
+        "The bill is a promise, and its value comes from what people will trade for it",
+        "That is why the extra cost goes into security, not into looking rich",
+        "Honest note: with fixed costs like buildings and machines, the real cost per bill is higher",
+        "Payoff: you are not holding 11 cents of paper, you are holding $99.89 of trust"
+      ],
+      "sources": [
+        "https://federalreserve.gov/faqs/currency_12771.htm",
+        "https://moneydigest.com/1790009/how-much-cost-government-make-dollar-bill"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "$1 BILL",
+            "value": 4.1,
+            "color": "grey"
+          },
+          {
+            "label": "$20 BILL",
+            "value": 7.3,
+            "color": "blue"
+          },
+          {
+            "label": "$100 BILL",
+            "value": 11.3,
+            "color": "green"
+          }
+        ],
+        "prefix": "",
+        "suffix": "¢",
+        "title": "COST TO PRINT\nONE BILL"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-apple-founder-800-dollars",
+      "title": "The man who sold 10% of Apple for $800",
+      "hook": "HE SOLD 10% FOR $800",
+      "angle": "Apple's third founder left after 12 days and took $800 for his 10%. Later he sold his copy of the founding contract too, and it became worth millions.",
+      "beats": [
+        "Hook: Apple had three founders, and one sold his 10% for $800",
+        "1976: Ronald Wayne joins Steve Jobs and Steve Wozniak and gets 10% under the founding contract",
+        "12 days later he is out, and receives $800, later another $1,500",
+        "On paper 10% of a $4 trillion company is about $400 billion",
+        "Honest twist: new shares would have shrunk his slice a lot, so nobody knows the real number; Fortune gives $75 to $360 billion",
+        "It gets worse: in the 1990s he sold his copy of the contract, reportedly for $500",
+        "That paper sold for about $1.6 million in 2011 and about $2 million in January 2026",
+        "Payoff: he lost out on the same company twice. No investment advice, just history"
+      ],
+      "sources": [
+        "https://fortune.com/2025/12/12/apple-cofounder-ronald-wayne-sold-10-percent-stake-early-today-worth-400-billion-steve-jobs-steve-wozniak/",
+        "https://www.macrumors.com/2025/11/26/apples-founding-papers-auction-4-million/"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$800",
+        "metal": "gold",
+        "title": "HE SOLD 10%\nOF APPLE"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-pudding-guy-million-miles",
+      "title": "The man who bought 12,000 puddings to fly for free",
+      "hook": "12,000 PUDDINGS = 1.25 MILLION MILES",
+      "angle": "In 1999 an engineer noticed that the airline miles on a pudding cup were worth more than the pudding.",
+      "beats": [
+        "Hook: this man bought about 12,000 cups of pudding and he did not want to eat them",
+        "1999: a food brand gives airline miles for mailed-in bar codes",
+        "David Phillips, a civil engineer at UC Davis, does the math on every product",
+        "The cheapest one is a single pudding cup, and its miles are worth more than its price",
+        "He empties Grocery Outlet stores around Sacramento",
+        "Problem: thousands of bar codes to peel. Solution: Salvation Army volunteers peel them and keep the pudding",
+        "He ends up with about 1.25 million miles",
+        "Payoff: the deal was not hidden, he was just the one who read the small print and did the math"
+      ],
+      "sources": [
+        "https://www.ucdavis.edu/news/pudding-guy-asks-who-wants-be-mileage-millionaire",
+        "https://www.snopes.com/fact-check/pudding-on-the-ritz/"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "1.25M",
+        "metal": "gold",
+        "title": "MILES FROM\nPUDDING CUPS"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-blockbuster-netflix-50-million",
+      "title": "The $50 million deal Blockbuster turned down",
+      "hook": "THEY SAID NO TO NETFLIX",
+      "angle": "In 2000 Netflix offered itself to Blockbuster for $50 million. In December 2026 it is worth about $260 billion, and one Blockbuster store is left.",
+      "beats": [
+        "Hook: Blockbuster could have bought Netflix for $50 million",
+        "2000: Netflix mails DVDs, loses money and needs a rescue",
+        "The founders fly to Dallas and offer the company for $50 million",
+        "Blockbuster sees a small niche business and says no",
+        "It did not look stupid at the time: Blockbuster still grew to about 9,000 stores in 2004",
+        "Then the habit changes: first mail, then streaming. Blockbuster files for bankruptcy in 2010",
+        "Today one store is left, in Bend, Oregon, while Netflix is worth about $260 billion (December 2026, refresh before use)",
+        "Payoff: the most expensive word in business history may be no"
+      ],
+      "sources": [
+        "https://newsweek.com/fact-check-did-blockbuster-turn-downchance-buy-netflix-50-million-1575557",
+        "https://stockanalysis.com/stocks/nflx/market-cap/",
+        "https://en.wikipedia.org/wiki/Blockbuster_(Bend,_Oregon)"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$50M",
+        "metal": "gold",
+        "title": "THE DEAL THEY\nTURNED DOWN"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-hormuz-gas-price",
+      "title": "The narrow strip of water that sets your gas price",
+      "hook": "21 MILES SET YOUR GAS PRICE",
+      "angle": "About a quarter of the oil shipped by sea normally passes one strait. In 2026 it was choked off, and drivers far away paid for it.",
+      "beats": [
+        "Hook: your gas price depends on a strip of water about 21 miles wide",
+        "The Strait of Hormuz normally carries about 20 million barrels a day, around 25% of oil traded by sea",
+        "2026: war with Iran chokes the traffic",
+        "In mid-December flows were still only about half of normal",
+        "But America pumps its own oil, so why does it matter? Because oil has a world price",
+        "The result: gas averaged $3.32 on December 21, about 50 cents more than a year before",
+        "It has fallen for 13 weeks in a row, but the strait is still not back to normal",
+        "Payoff: the price on your corner is decided by ships you will never see. Refresh all numbers on the day, stay neutral on the war"
+      ],
+      "sources": [
+        "https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz",
+        "https://www.advisorperspectives.com/dshort/updates/2026/12/22/gasoline-prices-fall-for-13th-straight-week",
+        "https://strategicenergymap.org/chokepoints/strait-of-hormuz/"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$3.32",
+        "metal": "gold",
+        "title": "WHY GAS COSTS\nTHIS MUCH"
+      },
+      "timely": true,
+      "expires": "2027-01-20",
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-cocoa-crash-chocolate-price",
+      "title": "Cocoa crashed. Why is your chocolate still expensive?",
+      "hook": "COCOA HALVED. CHOCOLATE DIDN'T.",
+      "angle": "Cocoa fell from over $12,000 a ton to about $5,200, yet Valentine's chocolate is still pricey. The reason is when companies buy.",
+      "beats": [
+        "Hook: the main ingredient got more than 50% cheaper, but your chocolate did not",
+        "Late 2024: cocoa peaks above $12,000 a ton",
+        "December 2026: it is around $5,200",
+        "Reason one: chocolate makers lock in their cocoa months, sometimes up to two years ahead",
+        "So today's bar can contain yesterday's expensive cocoa",
+        "Reason two: cocoa is only one cost next to packaging, labor and transport",
+        "Reason three: brands raised prices by up to 20% and are in no hurry to give that back",
+        "Payoff: prices go up like a rocket and come down like a feather"
+      ],
+      "sources": [
+        "https://www.cnbc.com/2026/07/26/cocoa-prices-chocolate-lindt-barry-callebaut-nestle.html",
+        "https://www.axios.com/2026/04/03/easter-candy-2026-price-cocoa",
+        "https://www.investing.com/commodities/us-cocoa-historical-data"
+      ],
+      "score": 8,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "2024 PEAK",
+            "value": 12000,
+            "color": "red"
+          },
+          {
+            "label": "DEC 2026",
+            "value": 5200,
+            "color": "green"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "COCOA PRICE\nPER TON"
+      },
+      "timely": true,
+      "expires": "2027-02-14",
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-eiffel-tower-sold-scrap",
+      "title": "The man who sold the Eiffel Tower",
+      "hook": "HE SOLD THE EIFFEL TOWER",
+      "angle": "In 1925 a con man sold the Eiffel Tower as scrap metal, and the buyer was too embarrassed to call the police.",
+      "beats": [
+        "Hook: in 1925 a man sold the Eiffel Tower, and he did not own it",
+        "A newspaper reports that the tower is in bad shape and expensive to repair",
+        "Victor Lustig poses as a government official and invites scrap dealers to a luxury hotel",
+        "He says it must stay secret because the public would be furious",
+        "He picks the most insecure dealer, and even asks for a bribe, which makes him look like a real official",
+        "He takes the money, reportedly around 70,000 francs, and flees to Austria",
+        "The victim is too ashamed to go to the police, so Lustig returns and tries it again",
+        "Payoff: he did not sell a tower, he sold the feeling of being in on a secret. Accounts differ on details, so say reportedly"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Victor_Lustig",
+        "https://www.mentalfloss.com/crime/smooth-operator-how-victor-lustig-sold-eiffel-tower"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "SOLD",
+        "metal": "gold",
+        "title": "THE EIFFEL TOWER\nSCAM"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-portugal-real-fake-money",
+      "title": "The fake money that was printed by the real printer",
+      "hook": "REAL PRINTER. FAKE MONEY.",
+      "angle": "In 1925 a Portuguese con man forged a contract instead of banknotes, and the official printer made about 1% of the country's GDP for him.",
+      "beats": [
+        "Hook: the best fake money in history was not fake, it came from the official printer",
+        "Alves dos Reis does not forge bills, he forges the paperwork",
+        "A partner poses as an agent of the Bank of Portugal at Waterlow and Sons in London",
+        "The printer delivers 200,000 real 500-escudo notes, 100 million escudos in total",
+        "That is about 1% of Portugal's GDP",
+        "With the money he even opens his own bank",
+        "The fraud blows up in 1925, the central bank has to redeem the notes and sues the printer",
+        "Payoff: Reis gets 20 years, and the scandal helped bring down trust in the republic. If nobody can tell the difference, what makes money real?"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alves_dos_Reis",
+        "https://amusingplanet.com/2023/08/the-portuguese-bank-note-scandal-of-1925.html"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "1% OF GDP",
+        "metal": "gold",
+        "title": "PRINTED BY\nA CON MAN"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-24-maple-syrup-heist",
+      "title": "The $18 million syrup heist, and why the vault is empty now",
+      "hook": "THIEVES STOLE $18 MILLION OF SYRUP",
+      "angle": "Quebec keeps the only strategic maple syrup reserve on Earth. Thieves swapped the syrup for water in 2011-12. Now the reserve is running to zero again, and this time buyers emptied it legally.",
+      "beats": [
+        "Hook: thieves stole about C$18 million, and it was not gold, it was maple syrup",
+        "Quebec makes more than 70% of the world's maple syrup and stores a reserve in barrels, like a country stores oil",
+        "In 2011 and 2012 a crew trucks barrels away, drains them and refills them with water",
+        "Nearly 3,000 tonnes vanish before an inventory check finds the water",
+        "The ringleader gets 8 years, and Canada's Supreme Court makes him owe about C$9 million, the value of the syrup and not just his profit",
+        "Why a reserve exists: one bad spring can ruin a harvest, so stock keeps the price steady",
+        "The twist: in October 2026 the producers said the reserve is heading to zero, after US buyers stocked up over tariff fears",
+        "Payoff: thieves could not empty the vault, shoppers with pancakes did"
+      ],
+      "sources": [
+        "https://ca.news.yahoo.com/ringleader-maple-syrup-heist-gets-202916029.html",
+        "https://www.bnnbloomberg.ca/business/economics/2026/10/19/quebecs-strategic-maple-syrup-reserve-running-dry-amid-high-demand/"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$18M",
+        "metal": "gold",
+        "title": "THE GREAT\nSYRUP HEIST"
+      },
+      "timely": true,
+      "expires": "2027-03-15",
+      "status": "used",
+      "added_at": "2026-12-24",
+      "video_id": "2026-12-25-the-18-million-dollar-syrup-heist"
+    },
+    {
+      "id": "2026-12-24-last-pennies-800000",
+      "title": "The last three pennies sold for $800,000",
+      "hook": "3 PENNIES. $800,000.",
+      "angle": "The US Mint lost money on every penny for years. Then it auctioned the final ones and made $16.76 million from 696 coins.",
+      "beats": [
+        "Hook: someone paid $800,000 for three pennies",
+        "Each normal penny cost 3.69 cents to make, so the Mint lost $85.3 million on them in fiscal 2024",
+        "On November 12, 2025 the last circulating pennies are struck in Philadelphia, after 232 years",
+        "The Mint makes 232 special sets, one for each year, each coin with a tiny Omega mark",
+        "Each set: one Philadelphia penny, one Denver penny, one in 24-karat gold",
+        "The auction brings $16.76 million, over $72,000 per set",
+        "The final set, with the dies that struck the coins, goes for $800,000",
+        "Payoff: the penny only became valuable once nobody could get a new one"
+      ],
+      "sources": [
+        "https://coinweek.com/last-omega-pennies-sell-for-over-16-76-million-in-stacks-bowers-galleries-auction/",
+        "https://www.ksl.com/article/51404209"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "1¢",
+        "back": "THE LAST ONE",
+        "metal": "copper",
+        "stamp": true,
+        "cross": false,
+        "title": "3 PENNIES\n$800,000"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-frankenstein-becomes-free",
+      "title": "On January 1, Frankenstein becomes free",
+      "hook": "FRANKENSTEIN IS FREE ON JANUARY 1",
+      "angle": "Copyright on US works from 1931 ends on January 1, 2027. Anyone may show, copy or remix the original Frankenstein film, but one wrong detail from a later version can still cause trouble.",
+      "beats": [
+        "Hook: on January 1 a $12 million movie monster belongs to everyone",
+        "Frankenstein cost about $262,000 to make in 1931",
+        "US copyright on films from that year lasts 95 years, then it simply ends",
+        "The same day City Lights by Charlie Chaplin and The Public Enemy become free too",
+        "Free means anyone can show it, sell it or remake it without paying",
+        "The catch: only the 1931 version is free, later sequels, restorations and trademarks can still be protected",
+        "Mary Shelley's book was free all along, it was the film version that was locked",
+        "Payoff: after 95 years the most valuable price is zero"
+      ],
+      "sources": [
+        "https://www.cbsnews.com/news/new-public-domain-works-2026",
+        "https://cordcuttersnews.com/universal-horror-classics-frankenstein-and-dracula-are-set-to-enter-public-domain-soon/"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$0",
+        "metal": "gold",
+        "title": "FRANKENSTEIN\nIS NOW FREE"
+      },
+      "timely": true,
+      "expires": "2027-01-10",
+      "status": "used",
+      "added_at": "2026-12-24",
+      "video_id": "2026-12-25-on-january-1-frankenstein-becomes-free"
+    },
+    {
+      "id": "2026-12-24-new-car-51000",
+      "title": "The average new car now costs $51,109",
+      "hook": "THE AVERAGE NEW CAR: $51,109",
+      "angle": "New cars hit a record price in October 2026, and one in five financed buyers now pays $1,000 or more every month. The trick that hides it is the longer loan.",
+      "beats": [
+        "Hook: the average new car in America now costs $51,109, a record",
+        "The average financed payment hit $787 a month in the third quarter of 2026",
+        "21.2% of financed buyers pay $1,000 or more every month",
+        "How do people afford it? They stretch the loan",
+        "A record 25.5% of new-car loans now run 84 months or longer, seven years",
+        "A longer loan makes the month look cheaper and the car more expensive",
+        "Part of the reason: buyers pick big SUVs, and the average full-size pickup is $67,912",
+        "Payoff: the dealer asks what you can pay per month, because that question hides the price"
+      ],
+      "sources": [
+        "https://www.coxautoinc.com/insights/oct-2026-atp-report/",
+        "https://www.repairerdrivennews.com/2026/10/13/reports-show-record-high-vehicle-financing-trends-and-steady-sales-in-resilient-market/"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$51,109",
+        "metal": "gold",
+        "title": "THE AVERAGE\nNEW CAR"
+      },
+      "timely": true,
+      "expires": "2027-01-31",
+      "status": "used",
+      "added_at": "2026-12-24",
+      "video_id": "2026-12-25-why-a-new-car-costs-51000-dollars"
+    },
+    {
+      "id": "2026-12-24-one-cent-stamp-8-million",
+      "title": "The 1-cent stamp worth $8.3 million",
+      "hook": "A 1-CENT STAMP. $8.3 MILLION.",
+      "angle": "An emergency stamp printed by a local newspaper in 1856 was sold by a schoolboy for six shillings. By weight it may be the most valuable object on Earth.",
+      "beats": [
+        "Hook: this scrap of paper cost one cent and sold for $8.3 million",
+        "British Guiana, 1856: the colony orders 50,000 stamps from London and only 5,000 arrive",
+        "The postmaster asks the local newspaper to print emergency stamps",
+        "Most end up in the trash with the newspapers they were stuck to",
+        "In 1873 a 12-year-old boy finds one among his uncle's papers",
+        "He does not recognise it and sells it for six shillings",
+        "In 2014 it sells for $9.48 million, in 2021 for $8.3 million, so even a treasure can lose money",
+        "Payoff: only one known copy is left, and scarcity did the rest"
+      ],
+      "sources": [
+        "https://postalmuseum.si.edu/exhibition/british-guiana-one-cent-magenta",
+        "https://en.wikipedia.org/wiki/British_Guiana_1c_magenta"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "1¢",
+        "metal": "gold",
+        "title": "SOLD FOR\n$8.3 MILLION"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-pikachu-16-million",
+      "title": "The $16.5 million Pikachu",
+      "hook": "ONE PIKACHU CARD: $16.5 MILLION",
+      "angle": "A card once given away as a drawing contest prize became the most expensive trading card ever auctioned. The price came from one number on a plastic case.",
+      "beats": [
+        "Hook: this piece of cardboard sold for $16,492,000",
+        "In the late 1990s a Japanese magazine gives it to winners of a drawing contest",
+        "About 39 were awarded, you could not buy it in any pack",
+        "Logan Paul buys one in 2021 for $5.275 million",
+        "In February 2026 it sells for more than three times that, a Guinness record",
+        "The secret: it is the only copy graded a perfect 10 by the grading company PSA",
+        "Same picture, tiny differences in corners and edges, millions of dollars apart",
+        "Payoff: the buyer did not pay for the card, but for being the only one"
+      ],
+      "sources": [
+        "https://guinnessworldrecords.com/world-records/452634-most-expensive-pokemon-trading-card-sold-at-auction",
+        "https://bulbapedia.bulbagarden.net/wiki/Pikachu_Illustrator"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "2021",
+            "value": 5.3
+          },
+          {
+            "label": "2026",
+            "value": 16.5,
+            "color": "gold"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "M",
+        "title": "ONE CARD\nTWO PRICES"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-kodak-invented-digital",
+      "title": "Kodak invented the camera that killed Kodak",
+      "hook": "KODAK BUILT ITS OWN KILLER",
+      "angle": "A Kodak engineer built a digital camera in 1975. Bosses feared it would hurt film sales, and in 2012 the company went bankrupt.",
+      "beats": [
+        "Hook: the company destroyed by digital cameras invented the digital camera",
+        "1975: engineer Steve Sasson builds an 8-pound prototype at Kodak",
+        "It takes 23 seconds to save one 0.01-megapixel black-and-white photo to a cassette",
+        "His bosses do not believe anyone wants to look at photos on a TV",
+        "The real problem: Kodak earns its money with film, and this camera needs none",
+        "In 1989 a newer digital model is held back for fear of hurting film sales",
+        "At its height in the 1980s Kodak had 145,000 workers, in January 2012 it files for bankruptcy",
+        "Payoff: it then sells its digital imaging patents for about $525 million. The idea was worth a fortune, just not to the company that hid it"
+      ],
+      "sources": [
+        "https://petapixel.com/2017/09/21/kodak-said-digital-photography-1975/",
+        "https://www.industryweek.com/global-economy/kodak-sell-key-patents-525-million"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "1975",
+        "metal": "silver",
+        "title": "KODAK'S\nBIG SECRET"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-birkin-10-million",
+      "title": "The scratched handbag that sold for $10 million",
+      "hook": "A USED HANDBAG: $10.1 MILLION",
+      "angle": "The first Birkin bag began with a chance meeting on a plane. In 2025 the worn original beat the old handbag auction record almost twenty times over.",
+      "beats": [
+        "Hook: a worn, used handbag sold for $10.1 million",
+        "In the early 1980s Jane Birkin sits next to the boss of Hermes on a flight from Paris to London",
+        "She says she cannot find a good bag, and he sketches one, reportedly on an airsickness bag",
+        "Hermes names it after her, she later gets a yearly fee for the name and gives it to charity",
+        "In 1994 she donates her own bag to a charity auction",
+        "July 2025, Paris: nine bidders fight for ten minutes",
+        "The old handbag auction record was $513,040, this one costs $10.1 million with fees",
+        "Payoff: the scratches did not lower the price, they proved the story"
+      ],
+      "sources": [
+        "https://www.cbsnews.com/news/jane-birkin-original-bag-sold-auction-sothebys-hermes-paris",
+        "https://www.sothebys.com/en/videos/jane-birkins-original-hermes-birkin-bag-shatters-auction-records-at-10-1-million"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$10.1M",
+        "metal": "gold",
+        "title": "ONE USED\nHANDBAG"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-tulip-mania-myth",
+      "title": "The most famous crash in history barely happened",
+      "hook": "THE TULIP CRASH IS MOSTLY A MYTH",
+      "angle": "Everyone tells the story of the Dutch ruined by tulips. A historian searched the archives and found 37 big spenders and nobody ruined by it.",
+      "beats": [
+        "Hook: you have heard that tulips once bankrupted a country. The records say otherwise",
+        "The legend: in 1637 one flower bulb costs as much as a house, then everyone is ruined",
+        "The true part: prices did soar and collapsed in February 1637",
+        "Historian Anne Goldgar goes through the Dutch archives",
+        "She finds just 37 people who paid more than 300 guilders for a bulb, about a craftsman's yearly pay",
+        "And not one person she could identify as bankrupted by tulips",
+        "Many wild details spread through a book from 1841, two centuries later",
+        "Payoff: the bubble was small, the story about it is the thing that never popped"
+      ],
+      "sources": [
+        "https://www.history.com/news/tulip-mania-financial-crash-holland",
+        "https://en.wikipedia.org/wiki/Tulip_mania"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "37",
+        "metal": "gold",
+        "title": "THE TULIP\nCRASH MYTH"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-parmesan-bank",
+      "title": "The bank that keeps cheese in its vault",
+      "hook": "THIS BANK VAULT IS FULL OF CHEESE",
+      "angle": "An Italian bank has accepted wheels of Parmesan as loan security since 1953. It sounds like a joke, but it solves a real cash problem: cheese that cannot be sold for up to three years.",
+      "beats": [
+        "Hook: there is a bank in Italy where the vault holds cheese, not gold",
+        "The problem: Parmesan has to age 18 to 36 months, but farmers must be paid now",
+        "So since 1953 the bank Credem takes the wheels as security for a loan",
+        "It lends a share of the cheese's value (AP reported 60 to 70 percent)",
+        "The bank stores the wheels in climate-controlled warehouses while experts check them",
+        "In 2017 it reported more than 300,000 wheels worth over 160 million euros",
+        "Thieves noticed: one break-in took 570 wheels",
+        "Payoff: if the loan is not repaid, the bank sells the cheese. Unlike a car, it gains value while it waits"
+      ],
+      "sources": [
+        "https://blogs.loc.gov/law/2024/10/when-loans-become-cheesy/",
+        "https://www.manufacturing.net/home/news/13168396/cheesy-collateral-secures-loans-to-parmesan-makers"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "300,000",
+        "metal": "gold",
+        "title": "WHEELS OF CHEESE\nIN A BANK VAULT"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-red-paperclip-house",
+      "title": "He traded a paperclip for a house",
+      "hook": "ONE PAPERCLIP. 14 TRADES. A HOUSE.",
+      "angle": "Kyle MacDonald turned one red paperclip into a house in about a year without selling anything. The trick: every trade partner wanted the new thing more than the old one.",
+      "beats": [
+        "Hook: in 2005 a man puts a red paperclip online. A year later he owns a house",
+        "Trade one: the paperclip for a pen shaped like a fish",
+        "The pen becomes a doorknob, then a camp stove, then a generator",
+        "Later he holds an afternoon with rock star Alice Cooper",
+        "Then he swaps it for a KISS snow globe. Everyone thinks he has ruined it",
+        "But actor Corbin Bernsen collects snow globes, thousands of them, and offers a movie role",
+        "The town of Kipling, Canada, gives a house for that role",
+        "Payoff: value is not in the object, it is in who wants it"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/One_red_paperclip",
+        "https://abcnews.go.com/Technology/story?id=2192233"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$50,000",
+        "metal": "gold",
+        "title": "HOUSE FOR ONE\nPAPERCLIP"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-bitcoin-landfill",
+      "title": "The fortune buried under a city dump",
+      "hook": "8,000 BITCOIN. IN THE TRASH.",
+      "angle": "In 2013 a Welsh man's hard drive with the key to about 8,000 bitcoin went to the dump. He spent 12 years trying to dig for it, and a judge said no.",
+      "beats": [
+        "Hook: somewhere under this dump lies a hard drive worth a fortune",
+        "2013: James Howells clears out his desk and the wrong drive goes in the trash",
+        "It holds the only key to about 8,000 bitcoin (some reports say 7,500)",
+        "He offers the city of Newport a share if he may dig. The city refuses",
+        "Why: environmental rules, and the city says what is in the dump belongs to it",
+        "January 2025: a High Court judge throws out his case",
+        "He even wants to buy the whole landfill, then gives up on digging",
+        "Payoff: the coins still exist and everyone can see them. Nobody can move them"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Howells",
+        "https://www.theregister.com/2025/02/11/bitcoin_drive_landfill"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "8,000",
+        "back": "LOST",
+        "metal": "gold",
+        "stamp": false,
+        "cross": true,
+        "title": "BITCOIN LOST\nIN A LANDFILL"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-dollar-coin-free-miles",
+      "title": "The free flights hidden in $1 coins",
+      "hook": "THE US MINT PAID FOR THEIR FLIGHTS",
+      "angle": "The Mint sold $1 coins at face value, by credit card, with free shipping. Travelers bought them by the box, took them straight to the bank and kept the airline miles.",
+      "beats": [
+        "Hook: for three years the US Mint accidentally handed out free flights",
+        "Congress ordered dollar coins for every president, but people did not want them",
+        "To push them, the Mint sells coins at face value with free shipping, credit cards welcome",
+        "Travelers do the math: buy 1,000 coins, earn 1,000 miles, pay nothing extra",
+        "They drive the boxes to the bank and pay the card bill with the same coins",
+        "The Mint notices orders of up to $696,000 and sets a limit",
+        "July 2011: card payments for the coins end",
+        "Payoff: by 2011 about 1.4 billion unwanted dollar coins sat in Federal Reserve vaults"
+      ],
+      "sources": [
+        "https://foxbusiness.com/features/us-mint-closes-long-standing-credit-card-loophole",
+        "https://www.npr.org/2011/06/28/137394348/-1-billion-that-nobody-wants"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "$1",
+        "back": "FREE MILES",
+        "metal": "gold",
+        "stamp": true,
+        "cross": false,
+        "title": "THE FREE FLIGHT\nCOIN TRICK"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-costco-chicken-loss",
+      "title": "Costco loses money on this chicken on purpose",
+      "hook": "THIS CHICKEN IS A $4.99 TRAP",
+      "angle": "Costco has kept its rotisserie chicken at $4.99 since 2009, gives up tens of millions a year for it and even built its own poultry plant to protect the price.",
+      "beats": [
+        "Hook: this chicken has cost $4.99 since 2009, and Costco is happy to earn less on it",
+        "In 2015 its finance chief said the price costs $30 to $40 million a year in lost margin",
+        "So why do it? Look at where it stands: at the back of the store",
+        "You walk past everything else to reach it",
+        "And you need a membership to buy it at all",
+        "To hold the price, Costco backed its own poultry operation in Nebraska, reported at $450 million",
+        "A 2026 report counts 157.4 million chickens sold worldwide in a year",
+        "Payoff: the chicken is not the product. The trip is"
+      ],
+      "sources": [
+        "https://money.com/costco-rotisserie-chicken-price-deal",
+        "https://marginalrevolution.com/marginalrevolution/2026/08/costco-facts-of-the-day.html"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$4.99",
+        "metal": "gold",
+        "title": "SAME PRICE\nSINCE 2009"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-disneyland-one-dollar",
+      "title": "Disneyland cost $1 on opening day",
+      "hook": "DISNEYLAND: $1. NOW UP TO $224.",
+      "angle": "In 1955 an adult got in for $1, about $12 in today's money. The top one-day ticket is now $224. The fair comparison has a twist: back then every ride cost extra.",
+      "beats": [
+        "Hook: on opening day in 1955 you got into Disneyland for one dollar",
+        "Adjusted for inflation that is about $12",
+        "Today the most expensive one-day ticket is $224",
+        "The catch: in 1955 the dollar only opened the gate. You paid for each ride",
+        "Now the price depends on the date, like a plane ticket",
+        "The cheapest day has stayed at $104 since 2019, the busy days keep climbing",
+        "For 2027 Disney left top and bottom alone and raised the middle by $5",
+        "Payoff: the headline price stands still while the days most people can go get pricier"
+      ],
+      "sources": [
+        "https://www.cnbc.com/2015/07/17/this-is-how-much-disneyland-cost-when-it-opened.html",
+        "https://deadline.com/2026/10/disneyland-disney-world-ticket-prices-2026-2027-1237149556/"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "1955",
+            "value": 1,
+            "color": "green"
+          },
+          {
+            "label": "1955 today",
+            "value": 12,
+            "color": "gold"
+          },
+          {
+            "label": "2027 peak",
+            "value": 224,
+            "color": "red"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "DISNEYLAND\nDAY TICKET"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-million-dollar-homepage",
+      "title": "He sold a million pixels for $1 each",
+      "hook": "1 PIXEL = $1. HE SOLD A MILLION.",
+      "angle": "A 21-year-old student needed money for university and sold a web page pixel by pixel. It made $1,037,100, and he later co-founded the Calm app.",
+      "beats": [
+        "Hook: this ugly web page made over a million dollars",
+        "2005: student Alex Tew is broke and has one simple idea",
+        "One page, one million pixels, one dollar each, sold in blocks of 100",
+        "The odd idea makes news, and the news sells more pixels",
+        "The last 1,000 pixels go on eBay for $38,100",
+        "Total: $1,037,100",
+        "By 2017 Harvard researchers find 547 of 2,816 links completely dead",
+        "Payoff: Tew later co-founds Calm, a meditation app valued at $2 billion in 2020"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Million_Dollar_Homepage",
+        "https://lil.law.harvard.edu/blog/2017/07/21/a-million-squandered-the-million-dollar-homepage-as-a-decaying-digital-artifact"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$1,037,100",
+        "metal": "gold",
+        "title": "ONE PAGE\n1 MILLION PIXELS"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-silver-thursday-hunt",
+      "title": "The brothers who tried to own all the silver",
+      "hook": "TWO BROTHERS. A THIRD OF THE SILVER.",
+      "angle": "The Hunt brothers bought so much silver that the price hit almost $50 in 1980, then it halved in one day. In January 2026 silver had its worst day since that crash. History only, no advice.",
+      "beats": [
+        "Hook: two brothers once held about a third of the silver in private hands",
+        "The Hunts, heirs to Texas oil money, fear paper money is losing value",
+        "They buy silver, mostly with borrowed money, and the price climbs",
+        "January 1980: it peaks near $50 an ounce",
+        "The exchange changes the rules and limits buying on credit",
+        "March 27, 1980, Silver Thursday: from $21.62 to $10.80 in a day",
+        "The brothers are left with a debt of about $1.7 billion",
+        "Payoff: on January 30, 2026 silver futures fell 31 percent, the worst day since 1980. Same metal, same borrowed money"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Silver_Thursday",
+        "https://learn.apmex.com/learning-guide/history/silver-thursday-the-hunt-brothers-scheme/",
+        "https://www.itiger.com/news/2607257350"
+      ],
+      "score": 8,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Morning",
+            "value": 21.62,
+            "color": "green"
+          },
+          {
+            "label": "Evening",
+            "value": 10.8,
+            "color": "red"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "SILVER\nMARCH 27, 1980"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-social-security-raise-2027",
+      "title": "The $75 raise that shrinks before it arrives",
+      "hook": "YOUR $75 RAISE IS ALREADY SMALLER",
+      "angle": "In January the average retired worker's Social Security check rises from $2,095 to $2,170. The Medicare premium takes a bite out of it first. Facts only, no advice.",
+      "beats": [
+        "Hook: millions of Americans get a raise in January, and part of it is gone before it lands",
+        "The 2027 adjustment is 3.6 percent, the biggest since 2023",
+        "Average retired worker: from $2,095 to $2,170 a month, so $75 more",
+        "But for most people the Medicare Part B premium comes straight out of the check",
+        "It rises $6.50 to $209.40 a month",
+        "That leaves about $68.50",
+        "And the raise is not a bonus. It follows prices that already went up",
+        "Payoff: it is less a raise than a refund for last year's inflation"
+      ],
+      "sources": [
+        "https://401kspecialistmag.com/2027-medicare-part-b-premium-increase-smaller-than-social-security-cola/",
+        "https://www.myfederalretirement.com/social-security-numbers/"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Raise",
+            "value": 75,
+            "color": "green"
+          },
+          {
+            "label": "Medicare",
+            "value": 6.5,
+            "color": "red"
+          },
+          {
+            "label": "Left",
+            "value": 68.5,
+            "color": "gold"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "SOCIAL SECURITY\nRAISE 2027"
+      },
+      "timely": true,
+      "expires": "2027-01-31",
+      "status": "new",
+      "added_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-25-onion-futures-ban",
+      "title": "The vegetable that is illegal to bet on",
+      "hook": "BETTING ON ONIONS IS ILLEGAL",
+      "angle": "You can trade futures on corn, cattle and oil, but not onions. In 1955 two traders cornered the market, then crashed it so hard that the empty bag cost more than the onions in it.",
+      "beats": [
+        "Hook: in America you can bet on the price of corn, cattle or oil, but onions are against the law",
+        "1955: Vincent Kosuga and Sam Siegel buy onions and onion futures until they control about 99 percent of the onions in Chicago",
+        "Then they bet on the price falling, and flood the market with their own onions",
+        "August 1955: a 50-pound bag costs $2.75. March 1956: 10 cents",
+        "The empty bag cost about 20 cents, so the onions made it worth less",
+        "Growers are ruined, and unsold onions are reportedly dumped in the Chicago River",
+        "1958: Congress passes the Onion Futures Act",
+        "Payoff: in 2010 one more thing joined the ban list: movie box office futures"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Onion_Futures_Act",
+        "https://www.kcur.org/2015-10-23/the-great-onion-corner-and-the-futures-market"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Aug 1955",
+            "value": 275,
+            "color": "gold"
+          },
+          {
+            "label": "Mar 1956",
+            "value": 10,
+            "color": "red"
+          }
+        ],
+        "prefix": "",
+        "suffix": "¢",
+        "title": "50 POUNDS\nOF ONIONS"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-gas-nine-tenths-cent",
+      "title": "Why every gas price ends in 9/10 of a cent",
+      "hook": "THE HIDDEN CENT ON EVERY GALLON",
+      "angle": "No coin is worth a tenth of a cent, yet gas stations still charge nine of them. It started with a tax and stayed because it works. Rounded over all US gasoline it is about $1.2 billion a year.",
+      "beats": [
+        "Hook: look closely at a gas sign. There is a tiny 9/10 of a cent, and no coin can pay it",
+        "Early gas taxes were set in tenths of a cent, and stations passed them on",
+        "Gas cost around 10 cents a gallon, so rounding up a full penny would have been a 10 percent jump",
+        "In 1932 a federal gas tax arrived. It was meant to be temporary",
+        "By the 1950s signs got bigger and stations settled on 9/10: it looks a cent cheaper",
+        "For one driver it is tiny: about $4.50 on 500 gallons",
+        "But America burns about 374 million gallons of gasoline a day",
+        "Payoff: nine tenths of a cent on each is roughly $1.2 billion a year (own calculation from EIA data; say \"roughly\")"
+      ],
+      "sources": [
+        "https://www.cbsnews.com/minnesota/news/why-do-gas-prices-always-end-in-nine-tenths-of-a-cent",
+        "https://www.eia.gov/todayinenergy/detail.php?id=67426"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "9/10¢",
+        "metal": "gold",
+        "title": "THE HIDDEN CENT\nON EVERY GALLON"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-government-cheese",
+      "title": "Why the US government hoarded 560 million pounds of cheese",
+      "hook": "AMERICA HOARDED 560M POUNDS OF CHEESE",
+      "angle": "To keep milk prices up, Washington promised to buy the surplus. Milk rots, cheese does not, so it ended up with a mountain of cheese it could not get rid of.",
+      "beats": [
+        "Hook: in 1981 the US government owned more than 560 million pounds of cheese",
+        "It never wanted cheese. It wanted to keep dairy farmers in business",
+        "So it promised to buy the surplus milk, and turned it into something that lasts",
+        "Farmers did the logical thing and made more milk",
+        "The cheese filled warehouses across 35 states, and some of it went moldy",
+        "One official said dumping it in the ocean might be the cheapest option",
+        "December 1981: Reagan releases 30 million pounds for people in need",
+        "Payoff: about 300 million pounds were handed out in the end, and government cheese became a legend. Guarantee a price, and you get a mountain"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Government_cheese",
+        "https://www.history.com/articles/government-cheese-dairy-farmers-reagan"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Stockpile",
+            "value": 560,
+            "color": "gold"
+          },
+          {
+            "label": "First giveaway",
+            "value": 30,
+            "color": "green"
+          }
+        ],
+        "prefix": "",
+        "suffix": "M lb",
+        "title": "GOVERNMENT\nCHEESE 1981"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-nike-swoosh-35-dollars",
+      "title": "The most famous logo in sports cost $35",
+      "hook": "THIS LOGO COST $35",
+      "angle": "A design student billed 17.5 hours at $2 for the Swoosh. Twelve years later the company handed her an envelope that became worth far more.",
+      "beats": [
+        "Hook: one of the most famous logos on Earth cost 35 dollars",
+        "1971: Phil Knight needs a stripe for a new shoe and asks student Carolyn Davidson",
+        "She bills 17 and a half hours at 2 dollars an hour",
+        "Knight is not impressed: he does not love it, but thinks it will grow on him",
+        "It did. The company became Nike",
+        "1983: he invites her to a reception and gives her a gold Swoosh ring and an envelope",
+        "Inside: 500 shares of Nike stock",
+        "Payoff: after stock splits that is 32,000 shares, valued at about $3 million in 2023. Recheck with the current share price; ignore the wrong \"17 cents a share\" figure"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carolyn_Davidson_(graphic_designer)",
+        "https://www.businessinsider.in/nike-bought-its-iconic-swoosh-logo-design-for-a-measly-35-in-1971/articleshow/39000295.cms"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$35",
+        "metal": "gold",
+        "title": "THE LOGO THAT\nBUILT AN EMPIRE"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-ice-cream-machine-broken",
+      "title": "Why the McDonald's ice cream machine was always broken",
+      "hook": "FIXING THIS MACHINE WAS ILLEGAL",
+      "angle": "The machine showed cryptic error codes, and breaking its digital lock to repair it could violate copyright law. About a quarter of the maker's revenue came from service.",
+      "beats": [
+        "Hook: the ice cream machine is broken again, and copyright law was part of the reason",
+        "The machines come from one company: Taylor",
+        "When one stops, it shows an error code that staff often cannot read",
+        "The software is locked, and breaking the lock could violate a 1998 copyright law",
+        "Reported: about 25 percent of Taylor's revenue comes from maintenance and repair",
+        "A startup, Kytch, built a gadget that read the codes, then sued McDonald's and Taylor for $900 million (allegations). The McDonald's case was settled in 2025, terms secret",
+        "October 2024: the Copyright Office allows owners and outside technicians to get past the lock",
+        "Payoff: it took a federal rule to let people fix an ice cream machine"
+      ],
+      "sources": [
+        "https://www.npr.org/2024/11/02/g-s1-31893/mcdonalds-broken-ice-cream-machine-copyright-law",
+        "https://www.fox9.com/news/mcdonalds-ice-cream-machines-fixed-copyright-office-exemption"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "25%",
+        "metal": "silver",
+        "title": "REVENUE FROM\nREPAIRS"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-paypal-92-quadrillion",
+      "title": "The man who was a quadrillionaire by accident",
+      "hook": "PAYPAL GAVE HIM $92 QUADRILLION",
+      "angle": "In 2013 a Pennsylvania man opened his PayPal statement and was the richest person in history, until he logged in. The number itself points to the bug.",
+      "beats": [
+        "Hook: he opened an email and was the richest human who ever lived",
+        "2013: Chris Reynolds from Pennsylvania reads his monthly PayPal statement",
+        "Balance: $92,233,720,368,547,800",
+        "That is about 92,000 trillion dollars, far more than all the money in the world",
+        "He logs in, and the real balance is zero",
+        "The number is a clue: it matches the largest value a 64-bit computer number can hold, counted in cents (likely cause, PayPal did not confirm)",
+        "PayPal apologised and offered a donation to a cause of his choice",
+        "Payoff: asked what he would have done with it, he said he would probably have paid down the national debt"
+      ],
+      "sources": [
+        "https://www.cnn.com/2013/07/17/tech/paypal-error",
+        "https://www.npr.org/transcripts/203207413"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$92Q",
+        "metal": "gold",
+        "title": "RICHEST MAN\nIN HISTORY"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-credit-card-minimum-trap",
+      "title": "How a $6,678 card bill can take 18 years to pay",
+      "hook": "THIS BILL TAKES 18 YEARS",
+      "angle": "Card debt is at a record $1.29 trillion and the Fed just raised rates again. The minimum payment on the holiday bill is built so that most of it is interest. Facts only, no advice.",
+      "beats": [
+        "Hook: pay the minimum on an average card balance and you could still be paying 18 years from now",
+        "Americans owe a record $1.29 trillion on credit cards (New York Fed, Q3 2026)",
+        "On December 9 the Fed raised rates for the second time in 2026, and card rates follow",
+        "Average rate on cards that are charged interest: 22.36 percent (Q3 2026)",
+        "Take a balance of $6,678. The first minimum payment is about $191",
+        "About $124 of that is interest. Only $67 pays off the debt",
+        "And as the balance shrinks, the minimum shrinks too, so it drags on",
+        "Payoff: about 18 years and roughly $10,900 in interest (own calculation: 1% of balance plus interest, $35 floor, no new purchases; name the assumption on screen)"
+      ],
+      "sources": [
+        "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+        "https://www.moneyunder30.com/fed-rate-hike-december-2026/"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Interest",
+            "value": 124,
+            "color": "red"
+          },
+          {
+            "label": "Debt paid",
+            "value": 67,
+            "color": "green"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "YOUR MINIMUM\nPAYMENT"
+      },
+      "timely": true,
+      "expires": "2027-02-28",
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-illinois-junk-fee-ban",
+      "title": "On January 1, hidden fees become illegal in Illinois",
+      "hook": "HIDDEN FEES ARE NOW ILLEGAL HERE",
+      "angle": "From January 1, 2027 a price advertised in Illinois must include every mandatory fee. The story is why companies split prices in the first place.",
+      "beats": [
+        "Hook: from January 1, the price you see in Illinois has to be the price you pay, before tax",
+        "The trick has a name: drip pricing. Show a low price, add the fees at the end",
+        "It works because by checkout you have already decided to buy",
+        "Classic example: the hotel resort fee you cannot refuse",
+        "The new law, HB 228, says an advertised price must include every mandatory fee",
+        "Delivery apps must show their fees clearly before checkout",
+        "The catch: taxes can still be added, and credit card surcharges are not banned",
+        "Payoff: the fee does not have to vanish. It just cannot hide anymore"
+      ],
+      "sources": [
+        "https://gov-pritzker-newsroom.prezly.com/gov-pritzker-signs-legislation-to-ban-junk-fees-and-protect-consumers",
+        "https://www.recordinglaw.com/us-laws/new-laws/illinois-new-laws/"
+      ],
+      "score": 8,
+      "fit_3d": 1,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$0",
+        "metal": "silver",
+        "title": "HIDDEN FEES\nFROM JANUARY 1"
+      },
+      "timely": true,
+      "expires": "2027-01-31",
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-beatles-catalog-jackson",
+      "title": "Paul McCartney gave Michael Jackson the worst advice ever",
+      "hook": "HE BOUGHT HIS FRIEND'S SONGS",
+      "angle": "McCartney told Jackson that owning songs is where the money is. Jackson then bought the Beatles catalog for $47.5 million, and half of what it grew into sold for about $750 million.",
+      "beats": [
+        "Hook: Paul McCartney gave a friend a business tip, and lost his own songs to him",
+        "McCartney had explained to Michael Jackson that owning song rights makes money",
+        "Jackson joked: one day I will own your songs",
+        "1985: he pays $47.5 million for ATV, home to most of the Beatles songs, against the advice of his own team",
+        "Every time a song is played, sold or used in an ad, the publisher gets a share",
+        "1995: he merges it with Sony's catalog and keeps half",
+        "2016: Sony buys that half from his estate for about $750 million",
+        "Payoff: the singer gets the applause, but the owner gets the check"
+      ],
+      "sources": [
+        "https://www.npr.org/sections/thetwo-way/2016/03/15/470537451/sony-buys-michael-jacksons-stake-in-lucrative-music-catalog",
+        "https://www.billboard.com/music/music-news/timeline-michael-jacksons-best-bet-sony-atv-7262944"
+      ],
+      "score": 8,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "1985",
+            "value": 47.5,
+            "color": "gold"
+          },
+          {
+            "label": "2016 (half)",
+            "value": 750,
+            "color": "green"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "M",
+        "title": "THE BEATLES\nCATALOG"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-happy-birthday-copyright",
+      "title": "Why movies never sang Happy Birthday",
+      "hook": "THIS SONG COST $2 MILLION A YEAR",
+      "angle": "For decades a music company collected fees for the most sung song in the world. A filmmaker who got a bill sued, and the claim fell apart.",
+      "beats": [
+        "Hook: for decades, singing Happy Birthday in a movie could get you a bill",
+        "That is why restaurants and films so often used their own birthday song",
+        "Warner/Chappell claimed the copyright and, according to the lawsuit, earned over $2 million a year",
+        "It expected to keep the rights until 2030",
+        "Filmmakers who were charged for using it sued",
+        "2015: a judge rules the 1935 copyright only covered a specific piano arrangement, not the words",
+        "2016: the company settles for $14 million, and the song goes into the public domain",
+        "Payoff: the most famous song in the world has only been officially free since 2016"
+      ],
+      "sources": [
+        "https://www.rollingstone.com/music/music-news/warner-music-settles-happy-birthday-lawsuit-for-14-million-182584/",
+        "https://www.engadget.com/2016/02/09/happy-birthday-song-settlement/"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$14M",
+        "metal": "gold",
+        "title": "THE HAPPY\nBIRTHDAY BILL"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-lottery-bought-every-number",
+      "title": "The man who tried to buy every lottery number",
+      "hook": "HE BOUGHT 5.6 MILLION LOTTERY TICKETS",
+      "angle": "In 1992 a syndicate set up by mathematician Stefan Mandel tried to buy every possible number in the Virginia lottery. It won $27 million, and the investors still got very little each.",
+      "beats": [
+        "Hook: one group bought 5.6 million tickets for a single lottery draw",
+        "The Virginia game had about 7.1 million possible combinations at $1 each",
+        "The jackpot grew to $27 million, far more than the cost of every ticket",
+        "Stefan Mandel's system: print the tickets in advance and buy them in bulk through stores",
+        "They did not get all of them: at least 5.6 million of 7.1 million, so they could still have lost",
+        "February 15, 1992: the winning ticket is theirs, bought at a Farm Fresh supermarket",
+        "The lottery reviews whether the ticket was valid, then pays the fund",
+        "Payoff: the prize came over 20 years and was split among so many investors that a local paper put it at about $400 a year each"
+      ],
+      "sources": [
+        "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1992/rt9203/920308/03080092.htm",
+        "https://www.npr.org/transcripts/659988605"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "ALL TICKETS",
+            "value": 7.1,
+            "color": "red"
+          },
+          {
+            "label": "JACKPOT",
+            "value": 27,
+            "color": "gold"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "M",
+        "title": "HE TRIED TO BUY\nEVERY NUMBER"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25",
+      "fact_check": "Many retellings say all 7.1M tickets were bought; the 1992 Roanoke Times says at least 5.6M. Use 5.6M. Recheck which article has the $400 figure. Tell it as history, no gambling advice."
+    },
+    {
+      "id": "2026-12-25-hoover-free-flights",
+      "title": "The vacuum cleaner that came with two free flights",
+      "hook": "BUY A VACUUM, FLY TO AMERICA FREE",
+      "angle": "In 1992 Hoover UK offered two free return flights to anyone spending 100 pounds. The flights were worth far more than the vacuum, and the promotion wrecked the company.",
+      "beats": [
+        "Hook: in 1992 a 100 pound vacuum came with two free return flights",
+        "Hoover UK had too much stock and a recession to fight",
+        "The flights were worth around 600 pounds, so people bought vacuums just for the tickets",
+        "Hoover bet that most people would spend more or give up on the paperwork",
+        "It expected about 50,000 applications and got around 300,000",
+        "Customers who got no tickets formed a pressure group and went to court until 1998",
+        "About 220,000 people did fly, and the bill was reported at up to 50 million pounds",
+        "Payoff: the European business was sold to a rival, all because the gift was worth more than the product"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hoover_free_flights_promotion",
+        "https://www.inc.com/bill-murphy-jr/happy-31st-birthday-to-biggest-marketing-mistake-ive-ever-seen-the-hoover-free-flights-disaster.html"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "VACUUM",
+            "value": 100,
+            "color": "grey"
+          },
+          {
+            "label": "2 FLIGHTS",
+            "value": 600,
+            "color": "gold"
+          }
+        ],
+        "prefix": "£",
+        "suffix": "",
+        "title": "THE GIFT THAT\nSANK HOOVER"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25",
+      "fact_check": "Cost differs by source (20 to 50 million pounds, one says 70). Say \"up to 50 million pounds, reportedly\"."
+    },
+    {
+      "id": "2026-12-25-bond-from-1648",
+      "title": "This bond from 1648 still pays interest",
+      "hook": "THIS 1648 LOAN STILL PAYS TODAY",
+      "angle": "A Dutch water board borrowed 1,000 guilders in 1648 to fix a dike and promised interest forever. Yale owns the goatskin bond and has collected on it.",
+      "beats": [
+        "Hook: a loan from 1648 is still paying interest",
+        "A Dutch water board needed money to repair the works along a river",
+        "It sold a bond for 1,000 guilders, handwritten on goatskin",
+        "The trick: no end date. It pays interest forever",
+        "The rate started at 5 percent and was later cut",
+        "Yale bought the bond in 2003 for about 24,000 euros as a museum piece",
+        "In 2015 a curator carried the paperwork to Amsterdam and collected 12 years of interest: 136.20 euros",
+        "Payoff: it earns about 11 euros a year, but the promise has outlived kings, wars and the guilder itself"
+      ],
+      "sources": [
+        "https://news.yale.edu/2015/09/22/living-artifact-dutch-golden-age-yale-s-367-year-old-water-bond-still-pays-interest",
+        "https://www.cnbc.com/2015/09/18/yale-gets-interest-from-1648-dutch-bond-report.html"
+      ],
+      "score": 8,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "1648",
+        "metal": "gold",
+        "title": "THIS LOAN\nSTILL PAYS"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25",
+      "fact_check": "Last confirmed payout found: 2015. A 2026 Yale SOM page discusses the bond at 378 years old; check it before saying \"today\"."
+    },
+    {
+      "id": "2026-12-25-one-square-inch-land",
+      "title": "The cereal box that gave you land in Canada",
+      "hook": "THIS CEREAL BOX CAME WITH LAND",
+      "angle": "In 1955 Quaker Oats put deeds for one square inch of Yukon land in cereal boxes. The deeds were worthless as land, and the whole plot was lost over a $37.20 tax bill.",
+      "beats": [
+        "Hook: in 1955 a cereal box could make you a landowner in Canada",
+        "Quaker Oats bought about 19 acres in the Yukon for $1,000",
+        "It printed 21 million deeds, one square inch each",
+        "Ohio regulators stepped in: trading box tops for foreign land needed a license",
+        "So Quaker simply put a deed inside each box for free",
+        "The catch: the deeds were never registered, so nobody owned anything",
+        "1965: Canada takes the land back over $37.20 in unpaid taxes",
+        "Payoff: the land is gone, but collectors have paid about $40 for a deed"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Klondike_Big_Inch_Land_Promotion",
+        "https://amusingplanet.com/2020/12/the-yukon-square-inch-land-rush-of-1955.html"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "1 SQ INCH",
+        "metal": "gold",
+        "title": "LAND IN A\nCEREAL BOX"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25",
+      "fact_check": "21 million deeds were printed; do not claim 21 million different owners."
+    },
+    {
+      "id": "2026-12-25-salad-oil-scandal",
+      "title": "The billion-pound salad oil that was mostly water",
+      "hook": "THE TANKS WERE FULL OF WATER",
+      "angle": "In 1963 a trader borrowed huge sums against salad oil that did not exist. Inspectors were fooled because oil floats on water. American Express nearly paid the price.",
+      "beats": [
+        "Hook: one man borrowed a fortune against tanks of salad oil that were mostly water",
+        "Tino De Angelis ran one of the biggest vegetable oil traders in America",
+        "Lenders accepted the oil in his tanks as security, and American Express vouched for it",
+        "Inspectors dipped the tanks from the top and found oil, because oil floats",
+        "On paper he held more oil than the whole country had",
+        "1963: it collapses, with losses of about $180 million",
+        "American Express stock falls by around half, and a young Warren Buffett studies it and buys",
+        "Payoff: De Angelis served seven years, and the trick only worked because nobody checked the bottom"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Salad_oil_scandal",
+        "https://fortune.com/2024/09/22/warren-buffett-investing-strategy-american-express-stock-scandal"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "ON PAPER",
+            "value": 1800,
+            "color": "gold"
+          },
+          {
+            "label": "REAL OIL",
+            "value": 110,
+            "color": "red"
+          }
+        ],
+        "prefix": "",
+        "suffix": "M lb",
+        "title": "THE OIL THAT\nWAS NOT THERE"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25",
+      "fact_check": "1.8B vs 110M pounds comes from one source (Benzinga). Mention Buffett only as history, no stock tip."
+    },
+    {
+      "id": "2026-12-25-mcdonalds-1984-olympics",
+      "title": "The Olympics that cost McDonald's millions",
+      "hook": "AMERICA WON TOO MANY MEDALS",
+      "angle": "McDonald's promised free food for every US medal in 1984, budgeting from the 1976 results. Then the Soviet bloc stayed home and the US nearly doubled its medals.",
+      "beats": [
+        "Hook: in 1984 McDonald's had a problem: America kept winning",
+        "Every customer got a scratch card with an Olympic event",
+        "US gold meant a free Big Mac, silver meant fries, bronze meant a Coke",
+        "The budget was based on 1976, when the US won 94 medals, 34 of them gold",
+        "Then the Soviet Union and most of its allies boycotted the Los Angeles Games",
+        "The US won 174 medals, 83 of them gold",
+        "Some restaurants reportedly ran out of Big Macs",
+        "Payoff: McDonald's never published the bill, but experts estimate millions, all because a rival did not show up"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/McDonald%27s_1984_Olympics_promotion",
+        "https://www.thetakeout.com/1763221/mcdonalds-olympics-1984-promotion/"
+      ],
+      "score": 9,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "GOLD 1976",
+            "value": 34,
+            "color": "grey"
+          },
+          {
+            "label": "GOLD 1984",
+            "value": 83,
+            "color": "gold"
+          }
+        ],
+        "prefix": "",
+        "suffix": "",
+        "title": "TOO MANY\nFREE BIG MACS"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-endless-shrimp-red-lobster",
+      "title": "Did $20 endless shrimp really sink Red Lobster?",
+      "hook": "$20 SHRIMP, $11 MILLION LOSS",
+      "angle": "Everyone blames the all-you-can-eat shrimp. The bankruptcy filing points to something duller and bigger: rent.",
+      "beats": [
+        "Hook: Red Lobster sold endless shrimp for $20 and lost $11 million in one quarter",
+        "2023: the chain makes the deal permanent to bring people in",
+        "People came, and they ate a lot more than planned",
+        "The part owner, Thai Union, admitted it did not work. It is also a giant seafood company",
+        "May 2024: Red Lobster files for bankruptcy",
+        "But the filing names another problem: leases on 687 locations, many above market rent",
+        "So the chain was paying too much for its buildings before the first shrimp was served",
+        "Payoff: the shrimp made the headlines, the rent did a lot of the damage"
+      ],
+      "sources": [
+        "https://dallasnews.com/business/2024/05/20/red-lobster-files-for-bankruptcy-after-closing-restaurants-endless-shrimp-debacle",
+        "https://ca.finance.yahoo.com/news/wasnt-just-endless-shrimp-red-092712645.html"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$20",
+        "metal": "gold",
+        "title": "THE SHRIMP THAT\nATE A COMPANY"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25",
+      "fact_check": "The $11M is the whole operating loss of Q3 2023, not only the shrimp. Do not say the shrimp alone cost $11M."
+    },
+    {
+      "id": "2026-12-25-alaska-two-cents-acre",
+      "title": "America bought Alaska for 2 cents an acre",
+      "hook": "ALASKA COST 2 CENTS AN ACRE",
+      "angle": "In 1867 the US bought Alaska from Russia for $7.2 million. Critics mocked it, then came the gold and the oil.",
+      "beats": [
+        "Hook: the biggest US state cost 2 cents an acre",
+        "Russia needed money and feared losing Alaska to Britain",
+        "1867: Secretary of State William Seward agrees to pay $7.2 million",
+        "Critics called it Seward's Folly",
+        "The payment was a single Treasury warrant from 1868, still kept in the National Archives",
+        "The land: about 586,000 square miles, more than twice the size of Texas",
+        "Later came gold rushes, and then giant oil fields",
+        "Payoff: in today's money the price is only about $136 million, less than some single buildings cost"
+      ],
+      "sources": [
+        "https://education.blogs.archives.gov/2015/08/18/alaska-check/",
+        "https://en.wikipedia.org/wiki/Alaska_Purchase"
+      ],
+      "score": 8,
+      "fit_3d": 3,
+      "scene_3d": {
+        "type": "3d_coin",
+        "label": "2¢",
+        "back": "ONE ACRE",
+        "metal": "copper",
+        "stamp": true,
+        "cross": false,
+        "title": "THE PRICE\nOF ALASKA"
+      },
+      "timely": false,
+      "expires": null,
+      "status": "new",
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-25-tax-refund-free-loan",
+      "title": "Your tax refund is not a gift",
+      "hook": "YOUR REFUND WAS ALREADY YOUR MONEY",
+      "angle": "The average US refund was about $3,400 this spring. It is mostly money people overpaid during the year, without interest.",
+      "beats": [
+        "Hook: the average tax refund is about $3,400, and for most people it is not a gift",
+        "It is usually money taken out of your paychecks that you never owed",
+        "$3,397 a year is about $283 a month you did not see",
+        "The government normally pays no interest on it when it pays on time",
+        "Why people still love it: it feels like a bonus and works as forced saving",
+        "The exception: some credits can pay out more than you put in",
+        "By April 10, 2026 the IRS had sent back $265 billion to 78 million people",
+        "Payoff: the happiest payday of the year is often just your own money coming home"
+      ],
+      "sources": [
+        "https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-april-10-2026",
+        "https://settlementinsight.com/when-does-tax-season-start"
+      ],
+      "score": 9,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "$3,397",
+        "metal": "gold",
+        "title": "YOUR REFUND IS\nNOT A GIFT"
+      },
+      "timely": true,
+      "expires": "2027-04-15",
+      "status": "new",
+      "added_at": "2026-12-25",
+      "fact_check": "$283 a month is our own calculation (3,397 / 12). Explain only, no tax advice. The 2027 season start date was not announced yet on Dec 25."
+    },
+    {
+      "id": "2026-12-25-fed-quarter-point-card-debt",
+      "title": "What a tiny 0.25% costs America",
+      "hook": "0.25% COSTS AMERICANS $3 BILLION",
+      "angle": "The Fed raised rates by a quarter point on December 9, 2026. On record credit card debt, that small number becomes billions a year.",
+      "beats": [
+        "Hook: twelve people voted, and card debt got up to $3 billion a year more expensive",
+        "December 9, 2026: the Fed lifts its rate to 4.00 to 4.25 percent, the second hike this year",
+        "Most card rates are tied to the prime rate, which moves along with it",
+        "The change usually shows up within one or two bills",
+        "Americans owe a record $1.285 trillion on cards",
+        "A quarter point of that is about $3.2 billion a year",
+        "For one person with $6,000 of debt it is only about $15 a year",
+        "Payoff: nobody notices the $15, and that is how a tiny number turns into billions"
+      ],
+      "sources": [
+        "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+        "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+      ],
+      "score": 8,
+      "fit_3d": 2,
+      "scene_3d": {
+        "type": "3d_text",
+        "text": "0.25%",
+        "metal": "gold",
+        "title": "THE $3 BILLION\nVOTE"
+      },
+      "timely": true,
+      "expires": "2027-01-27",
+      "status": "new",
+      "added_at": "2026-12-25",
+      "fact_check": "$3.2B is our own calculation (1.285T x 0.25%) and an upper bound, since balances paid in full carry no interest. Say \"up to\"."
     }
   ],
   "formats": [
@@ -270,7 +3928,823 @@
       "why": "Splitting a big story into parts drives profile visits and follows; works with existing renderer.",
       "example": null,
       "pipeline_needs": "Only the script writer: add 'Part N' to hook_text and caption."
+    },
+    {
+      "name": "One-object 3D story",
+      "why": "One iconic object (gold bar, banana, container) fills the frame from second one and the whole story is told through it. Matches Master's preferred 3D look. A Blender creator reports about 1.8M TikTok views for a single Blender-made clip (self-reported); no hard data found for money topics yet.",
+      "example": "https://www.blendernation.com/2023/04/07/how-i-made-a-viral-video-with-blender/",
+      "pipeline_needs": "Works today with 3d_text/3d_bars as hook. Better: a few free or procedural models (gold bar, box, banana) as a new 3d_object type in autopilot/blender3d.py. Nothing paid."
+    },
+    {
+      "name": "What happens inside (cutaway 3D)",
+      "why": "Zack D. Films makes short, fast 3D animations about one odd question. Channel trackers list about 29M subscribers and 81 billion views (October 2026). One question, one object, an answer that is shown instead of explained. Money version: what is inside a gold medal, a nickel, a light bulb.",
+      "example": "https://socialblade.com/youtube/handle/zackdfilms",
+      "pipeline_needs": "Later: a cutaway option in autopilot/blender3d.py (coin or box splits open and shows layers). Today 3d_coin plus a chart of the layers comes close. Nothing paid.",
+      "evidence_2026_12_23": "vidIQ (mid-December 2026): 85.18B total views, 136 videos in the last 28 days. Job ads for the channel ask for 3D clips of 20-45 seconds, Blender skills valued. Reads as: very high output of single-question clips. No source found with hook or retention data for money topics. Links: https://vidiq.com/youtube-stats/channel/UCvz84_Q0BbvZThy75mbd-Dg/"
+    },
+    {
+      "name": "Talking object",
+      "why": "A product or coin tells its own money story in first person ('I cost 11 cents to make'). A creator post claims single clips above 4M views and 4-6x the median views of narrated faceless videos; that is self-reported and promotional, so treat it as a test idea only.",
+      "example": "https://james-palm.medium.com/how-talking-objects-are-getting-4m-views-on-youtube-shorts-while-faceless-channels-die-38e12e332c0a",
+      "pipeline_needs": "Script in first person plus a different edge-tts voice works today with 3d_coin/3d_text. Optional later: simple eyes and mouth on the object in Blender. Nothing paid."
+    },
+    {
+      "name": "Stick figure explainer",
+      "why": "Simple stick figures and meme-style drawings act out the money story while the voice explains. In a vendor benchmark (Faceless, 4,604 TikTok posts) this format got 2.4x the median 7-day views of narrated AI stories. Small sample (127 posts, 23 teams), read via search results only, so treat it as a test idea.",
+      "example": "https://faceless.so/research/faceless-shorts-benchmark",
+      "pipeline_needs": "Stick figures can be drawn and animated in Manim, which the chart format already uses. Needs a small set of reusable poses and props. Keep the 3D hook as scene 1. Nothing paid."
+    },
+    {
+      "name": "Coded 3D simulation (what if)",
+      "why": "Physics-style 'what if' clips where a language model writes the Blender or Unreal code instead of using a paid video model. A TikTok explainer on this trend had about 68,600 likes. For us: what if $1 trillion in bills fell on a football field, or 21 million deeds were stacked up. Matches Master's preferred 3D look. No verified view figures for money topics yet.",
+      "example": "https://www.tiktok.com/@jeremyfindsai/video/7696257960523173134",
+      "pipeline_needs": "A new visual type in autopilot/blender3d.py using rigid body physics (falling coins, bills or blocks). Free, but render time on CPU must be tested first.",
+      "added_at": "2026-12-25",
+      "status": "idea"
     }
   ],
-  "grandma_rounds": []
+  "grandma_rounds": [
+    {
+      "id": "2026-12-20-grandma-christmas",
+      "theme": "Christmas dinner at Grandma's",
+      "pairs": [
+        [
+          "Mincemeat pie with suet",
+          "Gingerbread cookies"
+        ],
+        [
+          "Lutefisk",
+          "Roast turkey with gravy"
+        ],
+        [
+          "Oyster stuffing",
+          "Mashed potatoes with butter"
+        ],
+        [
+          "Eggnog with raw egg",
+          "Hot chocolate with marshmallows"
+        ],
+        [
+          "Canned cranberry sauce log",
+          "Honey glazed ham"
+        ],
+        [
+          "Boiled Brussels sprouts",
+          "Crispy roast potatoes"
+        ],
+        [
+          "Carp in jelly",
+          "Potato pierogi"
+        ],
+        [
+          "Head cheese",
+          "Frosted sugar cookies"
+        ],
+        [
+          "Chitterlings",
+          "Baked macaroni and cheese"
+        ],
+        [
+          "Turkey neck soup",
+          "Cinnamon rolls"
+        ]
+      ],
+      "status": "used",
+      "added_at": "2026-12-20",
+      "expires": "2026-12-26",
+      "video_id": "2026-12-23-christmas-grandma"
+    },
+    {
+      "id": "2026-12-20-grandma-70s-party",
+      "theme": "Grandma's 1970s party buffet",
+      "pairs": [
+        [
+          "Pineapple hedgehog with cheese and cocktail onions",
+          "Pigs in a blanket"
+        ],
+        [
+          "Tuna mousse mold",
+          "Deviled eggs"
+        ],
+        [
+          "Liver pate ring",
+          "Swedish meatballs"
+        ],
+        [
+          "Olive and cream cheese log",
+          "Cheese fondue"
+        ],
+        [
+          "Banana candle salad",
+          "Black Forest cake"
+        ],
+        [
+          "Vienna sausages in barbecue sauce",
+          "Mini quiche"
+        ],
+        [
+          "Celery sticks stuffed with cheese spread",
+          "Potato salad"
+        ],
+        [
+          "Mayonnaise and peanut butter sandwich",
+          "Club sandwich"
+        ],
+        [
+          "Shrimp mousse",
+          "Chicken a la king"
+        ],
+        [
+          "Watergate salad",
+          "Pineapple upside-down cake"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-grandma-german-oma",
+      "theme": "German Oma's Sunday table",
+      "pairs": [
+        [
+          "Sauerkraut with pork knuckle",
+          "Apple strudel with vanilla sauce"
+        ],
+        [
+          "Blood and liver sausage plate",
+          "Potato dumplings with roast pork"
+        ],
+        [
+          "Pickled pork in aspic",
+          "Spaetzle with melted cheese"
+        ],
+        [
+          "Tripe stew",
+          "Schnitzel with fries"
+        ],
+        [
+          "Herring salad with beets",
+          "Potato pancakes with applesauce"
+        ],
+        [
+          "Pig trotters with peas",
+          "Beef roulade with red cabbage"
+        ],
+        [
+          "Raw minced pork on a bread roll",
+          "Bratwurst with mustard"
+        ],
+        [
+          "Sour lung stew",
+          "Chicken fricassee with rice"
+        ],
+        [
+          "Buttermilk soup with dumplings",
+          "Plum cake with whipped cream"
+        ],
+        [
+          "Cheese with mold mites",
+          "Soft pretzel with butter"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-21-grandma-wartime",
+      "theme": "Grandma's war-time ration kitchen",
+      "status": "new",
+      "added_at": "2026-12-21",
+      "pairs": [
+        [
+          "Mock apple pie made with crackers",
+          "Bread and butter pudding"
+        ],
+        [
+          "Woolton vegetable pie",
+          "Chicken pot pie"
+        ],
+        [
+          "Powdered egg omelette",
+          "Fluffy pancakes with syrup"
+        ],
+        [
+          "Whale meat steak",
+          "Beef stew with potatoes"
+        ],
+        [
+          "Carrot fudge",
+          "Chocolate brownies"
+        ],
+        [
+          "Mock banana made from mashed parsnip",
+          "Banana bread"
+        ],
+        [
+          "Lard sandwich with salt",
+          "Grilled cheese sandwich"
+        ],
+        [
+          "Beef dripping on toast",
+          "Cheese on toast"
+        ],
+        [
+          "Acorn coffee",
+          "Hot apple cider"
+        ],
+        [
+          "Mock goose made from lentils",
+          "Roast chicken with stuffing"
+        ]
+      ]
+    },
+    {
+      "id": "2026-12-21-grandma-italian-nonna",
+      "theme": "Italian Nonna's Sunday lunch",
+      "pairs": [
+        [
+          "Casu marzu cheese with live maggots",
+          "Lasagna with meat sauce"
+        ],
+        [
+          "Tripe in tomato sauce",
+          "Spaghetti carbonara"
+        ],
+        [
+          "Lamb head roasted whole",
+          "Chicken parmigiana"
+        ],
+        [
+          "Fried calf brains",
+          "Gnocchi with pesto"
+        ],
+        [
+          "Eel stew",
+          "Margherita pizza"
+        ],
+        [
+          "Sea urchin on bread",
+          "Tiramisu"
+        ],
+        [
+          "Spleen sandwich",
+          "Meatballs in marinara"
+        ],
+        [
+          "Horse meat stew",
+          "Mushroom risotto"
+        ],
+        [
+          "Lard spread on crostini",
+          "Bruschetta with tomatoes"
+        ],
+        [
+          "Fried rooster combs",
+          "Cannoli with ricotta"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-grandma-school-lunch",
+      "theme": "Grandma's 1960s school cafeteria tray",
+      "pairs": [
+        [
+          "Creamed spinach with boiled egg",
+          "Sloppy joe on a bun"
+        ],
+        [
+          "Fish sticks with sardine paste",
+          "Chicken nuggets with ketchup"
+        ],
+        [
+          "Lima bean casserole",
+          "Corn dog"
+        ],
+        [
+          "Pea and ham jelly cubes",
+          "Tater tots"
+        ],
+        [
+          "Mystery meat with brown gravy",
+          "Cheeseburger"
+        ],
+        [
+          "Stewed prunes",
+          "Chocolate pudding cup"
+        ],
+        [
+          "Beet and cottage cheese salad",
+          "Peanut butter and jelly sandwich"
+        ],
+        [
+          "Canned spinach",
+          "Rectangle cafeteria pizza"
+        ],
+        [
+          "Tomato aspic",
+          "Apple crisp"
+        ],
+        [
+          "Hot dog in tomato soup",
+          "Chicken noodle soup"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-22-grandma-new-years-eve",
+      "theme": "New Year's Eve at Grandma's",
+      "pairs": [
+        [
+          "Pickled herring in cream sauce",
+          "Mini beef sliders"
+        ],
+        [
+          "Jellied eel",
+          "Garlic butter shrimp"
+        ],
+        [
+          "Hoppin John with pig tail",
+          "Glazed cocktail meatballs with rice"
+        ],
+        [
+          "Cotechino sausage with lentils",
+          "Raclette with potatoes"
+        ],
+        [
+          "Beef tongue canapes",
+          "Spinach artichoke dip with bread"
+        ],
+        [
+          "Caviar on cold boiled eggs",
+          "Loaded nachos"
+        ],
+        [
+          "Smoked oysters on crackers",
+          "Mozzarella sticks"
+        ],
+        [
+          "Ham and banana hollandaise",
+          "Beef Wellington"
+        ],
+        [
+          "Sardine butter toast",
+          "Buffalo chicken wings"
+        ],
+        [
+          "Champagne jelly with grapes",
+          "Jam-filled doughnuts"
+        ]
+      ],
+      "status": "used",
+      "added_at": "2026-12-22",
+      "expires": "2027-01-02",
+      "video_id": "2026-12-24-new-years-eve-grandma"
+    },
+    {
+      "id": "2026-12-22-grandma-polish-babcia",
+      "theme": "Polish Babcia's kitchen",
+      "pairs": [
+        [
+          "Duck blood soup",
+          "Sour rye soup with white sausage"
+        ],
+        [
+          "Pork jelly with vinegar",
+          "Breaded pork cutlet with potatoes"
+        ],
+        [
+          "Kaszanka blood sausage with onions",
+          "Grilled kielbasa with mustard"
+        ],
+        [
+          "Raw beef tartare with egg yolk",
+          "Cabbage rolls in tomato sauce"
+        ],
+        [
+          "Fermented beet juice",
+          "Red borscht with dumplings"
+        ],
+        [
+          "Herring in oil with onions",
+          "Potato pancakes with goulash"
+        ],
+        [
+          "Chicken gizzard stew",
+          "Roast duck with apples"
+        ],
+        [
+          "Chicken feet broth",
+          "Tomato soup with noodles"
+        ],
+        [
+          "Pasta with strawberries and cream",
+          "Sweet cheese crepes"
+        ],
+        [
+          "Buckwheat with sour milk",
+          "Polish cheesecake"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-22",
+      "expires": null
+    },
+    {
+      "id": "2026-12-22-grandma-1950s-diner",
+      "theme": "Grandma's 1950s diner menu",
+      "pairs": [
+        [
+          "Liver and onions",
+          "Patty melt with fries"
+        ],
+        [
+          "Creamed chipped beef on toast",
+          "Biscuits with sausage gravy"
+        ],
+        [
+          "Pickled pigs feet from the jar",
+          "Fried chicken with waffles"
+        ],
+        [
+          "Prune whip",
+          "Banana split"
+        ],
+        [
+          "Cottage cheese with canned peach",
+          "Cherry pie with ice cream"
+        ],
+        [
+          "Tongue sandwich on rye",
+          "Turkey club with bacon"
+        ],
+        [
+          "Scrambled eggs with brains",
+          "Blueberry pancakes"
+        ],
+        [
+          "Clam juice cocktail",
+          "Strawberry milkshake"
+        ],
+        [
+          "Jellied consomme",
+          "French onion soup"
+        ],
+        [
+          "Spam and pineapple loaf",
+          "Meatloaf with ketchup glaze"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-22",
+      "expires": null
+    },
+    {
+      "id": "2026-12-23-grandma-british-nan",
+      "theme": "British Nan's Sunday kitchen",
+      "pairs": [
+        [
+          "Steak and kidney pudding",
+          "Fish and chips"
+        ],
+        [
+          "Black pudding slices",
+          "Full English breakfast"
+        ],
+        [
+          "Haggis with turnips",
+          "Cottage pie with cheddar crust"
+        ],
+        [
+          "Stargazy pie with fish heads",
+          "Yorkshire pudding with gravy"
+        ],
+        [
+          "Mushy peas with mint sauce",
+          "Cauliflower cheese"
+        ],
+        [
+          "Pickled eggs",
+          "Sausage roll"
+        ],
+        [
+          "Faggots in onion gravy",
+          "Bangers and mash"
+        ],
+        [
+          "Potted shrimp in butter",
+          "Scones with jam and clotted cream"
+        ],
+        [
+          "Spotted dick with custard",
+          "Sticky toffee pudding"
+        ],
+        [
+          "Marmite on toast",
+          "Victoria sponge cake"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-23",
+      "expires": null
+    },
+    {
+      "id": "2026-12-23-grandma-game-day",
+      "theme": "Grandma's football game day table",
+      "pairs": [
+        [
+          "Braunschweiger cheese ball",
+          "Seven layer bean dip"
+        ],
+        [
+          "Pickled turkey gizzards",
+          "Potato skins with bacon"
+        ],
+        [
+          "Ham salad finger rolls",
+          "Pulled pork sliders"
+        ],
+        [
+          "Hot crab and Velveeta dip",
+          "Chili con carne with cornbread"
+        ],
+        [
+          "Deviled ham on white bread",
+          "Philly cheesesteak"
+        ],
+        [
+          "Pork rinds with onion dip",
+          "Soft pretzel bites with beer cheese"
+        ],
+        [
+          "Frozen fruit and mayonnaise salad",
+          "Chocolate chip cookies"
+        ],
+        [
+          "Boiled peanuts from the can",
+          "Caramel popcorn"
+        ],
+        [
+          "Bologna and cream cheese stack",
+          "Pepperoni pizza"
+        ],
+        [
+          "Sauerkraut meat balls",
+          "Jalapeno poppers"
+        ]
+      ],
+      "status": "used",
+      "added_at": "2026-12-23",
+      "expires": "2027-02-14",
+      "video_id": "2026-12-25-game-day-grandma"
+    },
+    {
+      "id": "2026-12-24-grandma-greek-yiayia",
+      "theme": "Greek Yiayia's kitchen",
+      "pairs": [
+        [
+          "Lamb offal soup",
+          "Moussaka with bechamel"
+        ],
+        [
+          "Grilled octopus tentacles",
+          "Chicken gyros in pita"
+        ],
+        [
+          "Offal wrapped in intestines on a spit",
+          "Pork souvlaki skewers"
+        ],
+        [
+          "Fish roe dip",
+          "Tzatziki with warm bread"
+        ],
+        [
+          "Boiled dandelion greens",
+          "Spinach and feta pie"
+        ],
+        [
+          "Snails in tomato sauce",
+          "Baked pasta with ground beef"
+        ],
+        [
+          "Cuttlefish in black ink",
+          "Fried calamari with lemon"
+        ],
+        [
+          "Salt cod with garlic paste",
+          "Lemon roasted potatoes with chicken"
+        ],
+        [
+          "Stuffed vine leaves with cold rice",
+          "Stuffed peppers with beef"
+        ],
+        [
+          "Grape must pudding",
+          "Baklava with honey"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-24",
+      "expires": null
+    },
+    {
+      "id": "2026-12-24-grandma-french-meme",
+      "theme": "French Grand-mere's country kitchen",
+      "pairs": [
+        [
+          "Calf head with herb sauce",
+          "Beef bourguignon"
+        ],
+        [
+          "Frog legs in garlic",
+          "Coq au vin"
+        ],
+        [
+          "Andouillette tripe sausage",
+          "Croque monsieur"
+        ],
+        [
+          "Snails in parsley butter",
+          "Quiche Lorraine"
+        ],
+        [
+          "Veal kidneys in mustard sauce",
+          "Steak frites"
+        ],
+        [
+          "Pressed duck in blood sauce",
+          "Duck confit with potatoes"
+        ],
+        [
+          "Sweetbreads in cream",
+          "Potato gratin"
+        ],
+        [
+          "Pike fish dumplings",
+          "Ratatouille"
+        ],
+        [
+          "Sorrel soup",
+          "Butter croissants"
+        ],
+        [
+          "Boiled chestnut puree",
+          "Creme brulee"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-24",
+      "expires": null
+    },
+    {
+      "id": "2026-12-24-grandma-1980s-microwave",
+      "theme": "Grandma's 1980s microwave dinner",
+      "pairs": [
+        [
+          "Microwaved whole fish with lemon",
+          "Lasagna TV dinner"
+        ],
+        [
+          "Tuna noodle casserole with crushed chips",
+          "Macaroni with hot dog slices"
+        ],
+        [
+          "Salisbury steak in a foil tray",
+          "Beef tacos"
+        ],
+        [
+          "Microwave poached eggs in a cup",
+          "French bread pizza"
+        ],
+        [
+          "Cabbage and corned beef hash from a can",
+          "Beef burrito with cheese"
+        ],
+        [
+          "Rice cakes with cottage cheese",
+          "Popcorn with butter"
+        ],
+        [
+          "Imitation crab pasta salad",
+          "Chicken Alfredo"
+        ],
+        [
+          "Instant mashed potato with canned gravy",
+          "Baked potato with sour cream"
+        ],
+        [
+          "Lime gelatin with shredded carrots",
+          "Pudding pops"
+        ],
+        [
+          "Diet grapefruit half",
+          "Chocolate lava mug cake"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-24",
+      "expires": null
+    },
+    {
+      "id": "2026-12-25-grandma-mexican-abuela",
+      "theme": "Mexican Abuela's kitchen",
+      "pairs": [
+        [
+          "Fried grasshoppers with lime",
+          "Chicken enchiladas"
+        ],
+        [
+          "Corn fungus quesadilla",
+          "Chiles rellenos with cheese"
+        ],
+        [
+          "Ant larvae in butter",
+          "Guacamole with tortilla chips"
+        ],
+        [
+          "Cow stomach soup with chili",
+          "Pozole with pork and hominy"
+        ],
+        [
+          "Cactus paddle salad",
+          "Tamales in corn husks"
+        ],
+        [
+          "Pickled pork skin tostada",
+          "Carne asada with rice and beans"
+        ],
+        [
+          "Beef cheek and eye tacos",
+          "Carnitas with fresh salsa"
+        ],
+        [
+          "Chicken feet in chili sauce",
+          "Chicken in mole sauce"
+        ],
+        [
+          "Dried shrimp patties with cactus",
+          "Grilled street corn with cheese"
+        ],
+        [
+          "Fermented pineapple drink",
+          "Churros with chocolate sauce"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-25",
+      "expires": null
+    },
+    {
+      "id": "2026-12-25-grandma-scandinavian-mormor",
+      "theme": "Scandinavian Mormor's kitchen",
+      "pairs": [
+        [
+          "Fermented herring from the can",
+          "Cinnamon buns with pearl sugar"
+        ],
+        [
+          "Reindeer blood pancakes",
+          "Swedish pancakes with strawberry jam"
+        ],
+        [
+          "Smoked sheep head",
+          "Salmon with dill potatoes"
+        ],
+        [
+          "Fermented shark cubes",
+          "Fish soup with cream"
+        ],
+        [
+          "Liver paste with pickled cucumber",
+          "Open-faced shrimp sandwich"
+        ],
+        [
+          "Salty licorice pudding",
+          "Cardamom coffee cake"
+        ],
+        [
+          "Brown goat cheese on crispbread",
+          "Waffles with sour cream and jam"
+        ],
+        [
+          "Fish pudding in white sauce",
+          "Danish hot dog with crispy onions"
+        ],
+        [
+          "Pea soup with salted pork",
+          "Creamy sausage stroganoff with rice"
+        ],
+        [
+          "Beer and rye bread porridge",
+          "Princess cake with green marzipan"
+        ]
+      ],
+      "status": "new",
+      "added_at": "2026-12-25",
+      "expires": null
+    }
+  ]
 }
