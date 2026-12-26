@@ -1,0 +1,150 @@
+{
+  "id": "2026-12-26-the-gold-vault-under-new-york",
+  "format": "chart",
+  "title": "The gold vault under a New York street",
+  "caption": "Countries can pay each other here without the gold ever leaving the basement 🏦 #money #economics #gold #newyork #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "gold",
+    "newyork",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "Under a street in New York lie five hundred seven thousand bars of gold.",
+      "visual": {
+        "type": "3d_text",
+        "text": "507,000",
+        "metal": "gold",
+        "title": "GOLD BARS\nUNDER NEW YORK"
+      }
+    },
+    {
+      "text": "Together they weigh more than six thousand tons. That is even more gold than the government keeps in Fort Knox.",
+      "visual": {
+        "type": "bars",
+        "title": "Tons of gold",
+        "source": "New York Fed (2024), US Mint",
+        "items": [
+          {
+            "label": "New York Fed vault",
+            "value": 6331,
+            "color": "gold"
+          },
+          {
+            "label": "Fort Knox",
+            "value": 4582,
+            "color": "grey"
+          }
+        ]
+      }
+    },
+    {
+      "text": "The vault sits eighty feet below the street, on the solid rock of Manhattan. But here is the twist. The bank that guards this gold does not own it.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 80,
+        "suffix": " ft",
+        "label": "below the street",
+        "color": "gold",
+        "source": "New York Fed"
+      }
+    },
+    {
+      "text": "It belongs to customers. Foreign governments, central banks, and international organizations. Many sent their gold here during and after World War Two, because they wanted a safe place.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "The bank owns",
+          "NONE OF IT.",
+          "It only guards it."
+        ],
+        "highlight": 1,
+        "color": "red",
+        "source": "New York Fed"
+      }
+    },
+    {
+      "text": "And it is very safe. There is no normal door. The only way in is a nine foot steel cylinder. It turns, and the vault is sealed, airtight and watertight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "No normal door.",
+          "Just a 9-foot",
+          "STEEL CYLINDER."
+        ],
+        "highlight": 2,
+        "color": "blue",
+        "source": "New York Fed"
+      }
+    },
+    {
+      "text": "Nobody goes near the gold alone. Three people must be present every time a compartment opens. Even to change a light bulb.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 3,
+        "suffix": " people",
+        "label": "to change a light bulb",
+        "color": "gold",
+        "source": "New York Fed"
+      }
+    },
+    {
+      "text": "So what does all this cost? Storing the gold is free. The bank only charges a fee when gold moves.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "to store it",
+          "value": "FREE",
+          "color": "green"
+        },
+        "right": {
+          "label": "to move it",
+          "value": "A FEE",
+          "color": "red"
+        },
+        "source": "New York Fed"
+      }
+    },
+    {
+      "text": "At its peak in 1973, the vault held over twelve thousand tons. Since then, about half has left.",
+      "visual": {
+        "type": "bars",
+        "title": "Tons in the vault",
+        "source": "New York Fed",
+        "items": [
+          {
+            "label": "1973 (more than)",
+            "value": 12000,
+            "color": "gold"
+          },
+          {
+            "label": "2019",
+            "value": 6190,
+            "color": "grey"
+          },
+          {
+            "label": "2024",
+            "value": 6331,
+            "color": "grey"
+          }
+        ]
+      }
+    },
+    {
+      "text": "And the best part? When one country pays another, the gold can simply roll from one locker to the next. It changes owner without ever leaving the basement. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "New owner.",
+          "SAME BASEMENT."
+        ],
+        "highlight": 1,
+        "color": "gold"
+      }
+    }
+  ]
+}

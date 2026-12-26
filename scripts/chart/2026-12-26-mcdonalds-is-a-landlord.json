@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-26-mcdonalds-is-a-landlord",
+  "format": "chart",
+  "title": "McDonald's makes more from rent than from royalties",
+  "caption": "The biggest item on the menu is not a burger 🍟 #money #economics #mcdonalds #business #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "mcdonalds",
+    "business",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "In 2025, McDonald's collected more than ten billion dollars. In rent.",
+      "visual": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Rent",
+            "value": 10.4,
+            "color": "gold"
+          },
+          {
+            "label": "Royalties",
+            "value": 6.0,
+            "color": "grey"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "B",
+        "title": "MCDONALD'S\nIS A LANDLORD"
+      }
+    },
+    {
+      "text": "Here is how that works. About ninety five percent of its restaurants are not run by McDonald's at all. They are run by local owners, called franchisees.",
+      "visual": {
+        "type": "number",
+        "to": 95,
+        "suffix": "%",
+        "label": "run by franchisees",
+        "color": "gold",
+        "source": "McDonald's 10-K, 2025"
+      }
+    },
+    {
+      "text": "Those owners pay a royalty for using the brand. In 2025, that added up to six billion dollars.",
+      "visual": {
+        "type": "number",
+        "to": 6.0,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "B",
+        "label": "royalties in 2025",
+        "color": "blue",
+        "source": "McDonald's 10-K, 2025"
+      }
+    },
+    {
+      "text": "But they also pay for the place itself. McDonald's usually owns the building and the land, or holds a long lease on them. Then it rents the restaurant to the owner.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "You run",
+          "the restaurant.",
+          "THEIR BUILDING."
+        ],
+        "highlight": 2,
+        "color": "gold",
+        "source": "McDonald's 10-K, 2025"
+      }
+    },
+    {
+      "text": "And that rent keeps growing. Nine point eight billion in 2023. Ten billion in 2024. Ten point four billion in 2025.",
+      "visual": {
+        "type": "bars",
+        "title": "Rent collected",
+        "prefix": "$",
+        "suffix": "B",
+        "decimals": 2,
+        "source": "McDonald's 10-K, 2025",
+        "items": [
+          {
+            "label": "2023",
+            "value": 9.84,
+            "color": "grey"
+          },
+          {
+            "label": "2024",
+            "value": 10.02,
+            "color": "grey"
+          },
+          {
+            "label": "2025",
+            "value": 10.44,
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Now comes the clever part. The rent is a share of sales, with a minimum. So when a restaurant sells more burgers, the landlord earns more too. And in a slow month, the minimum is still due.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Good month:",
+          "more rent.",
+          "Bad month:",
+          "STILL RENT."
+        ],
+        "highlight": 3,
+        "color": "red",
+        "source": "McDonald's 10-K, 2025"
+      }
+    },
+    {
+      "text": "This idea is seventy years old. In 1956, a finance man named Harry Sonneborn told founder Ray Kroc to control the land, and lease it to the owners.",
+      "visual": {
+        "type": "title",
+        "top": "The idea is from",
+        "big": "1956",
+        "bottom": "Harry Sonneborn",
+        "color": "gold"
+      }
+    },
+    {
+      "text": "Today, for every dollar of royalties, McDonald's collects about one dollar and seventy cents in rent.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "royalties",
+          "value": "$1.00"
+        },
+        "right": {
+          "label": "rent",
+          "value": "$1.73",
+          "color": "gold"
+        },
+        "source": "McDonald's 10-K, 2025"
+      }
+    },
+    {
+      "text": "So the biggest thing on the menu is not the burger. It is the building. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Not the burger.",
+          "THE BUILDING."
+        ],
+        "highlight": 1,
+        "color": "gold"
+      }
+    }
+  ]
+}

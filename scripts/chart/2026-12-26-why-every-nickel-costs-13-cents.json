@@ -1,0 +1,210 @@
+{
+  "id": "2026-12-26-why-every-nickel-costs-13-cents",
+  "format": "chart",
+  "title": "Why every nickel costs 13 cents to make",
+  "caption": "The penny is gone. This coin loses even more 🪙 #money #economics #nickel #coins #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "nickel",
+    "coins",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "This coin is worth five cents. Making it costs the government more than thirteen.",
+      "visual": {
+        "type": "3d_coin",
+        "label": "5¢",
+        "back": "FIVE CENTS",
+        "metal": "silver",
+        "stamp": true,
+        "cross": false,
+        "title": "COSTS 13 CENTS\nTO MAKE"
+      }
+    },
+    {
+      "text": "In fiscal 2025, the US Mint paid thirteen point three one cents to make and ship a single nickel. So every new one loses more than eight cents, before anybody even spends it.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "worth",
+          "value": "5¢"
+        },
+        "right": {
+          "label": "cost",
+          "value": "13.31¢",
+          "color": "red"
+        },
+        "source": "US Mint, fiscal 2025"
+      }
+    },
+    {
+      "text": "And it got worse fast. In 2020, a nickel cost about seven cents. By 2024, it was almost fourteen.",
+      "visual": {
+        "type": "line",
+        "series": [
+          {
+            "name": "Cost of one nickel",
+            "color": "red",
+            "points": [
+              [
+                2020,
+                7.4
+              ],
+              [
+                2021,
+                8.52
+              ],
+              [
+                2022,
+                10.41
+              ],
+              [
+                2023,
+                11.54
+              ],
+              [
+                2024,
+                13.78
+              ],
+              [
+                2025,
+                13.31
+              ]
+            ]
+          },
+          {
+            "name": "What it is worth",
+            "color": "green",
+            "points": [
+              [
+                2020,
+                5
+              ],
+              [
+                2025,
+                5
+              ]
+            ]
+          }
+        ],
+        "y_suffix": "¢",
+        "x_ticks": [
+          2020,
+          2022,
+          2025
+        ],
+        "y_ticks": [
+          5,
+          10,
+          15
+        ],
+        "y_max": 16,
+        "source": "US Mint annual reports"
+      }
+    },
+    {
+      "text": "Now compare it with the other coins. A dime costs less than seven cents to make, and it is worth twice as much. The nickel costs almost as much as a quarter.",
+      "visual": {
+        "type": "bars",
+        "title": "Cost to make one coin",
+        "suffix": "¢",
+        "decimals": 2,
+        "source": "US Mint, fiscal 2025",
+        "items": [
+          {
+            "label": "Penny",
+            "value": 3.02,
+            "color": "grey"
+          },
+          {
+            "label": "Nickel",
+            "value": 13.31,
+            "color": "red"
+          },
+          {
+            "label": "Dime",
+            "value": 6.77,
+            "color": "grey"
+          },
+          {
+            "label": "Quarter",
+            "value": 14.53,
+            "color": "grey"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Why? Because the nickel is big, heavy, and solid metal. And here is the strange part. It is not even mostly nickel. It is seventy five percent copper.",
+      "visual": {
+        "type": "bars",
+        "title": "What is in a nickel?",
+        "suffix": "%",
+        "source": "US Mint",
+        "items": [
+          {
+            "label": "Copper",
+            "value": 75,
+            "color": "#C9753D"
+          },
+          {
+            "label": "Nickel",
+            "value": 25,
+            "color": "grey"
+          }
+        ]
+      }
+    },
+    {
+      "text": "The nickel has cost more than its face value for twenty years in a row.",
+      "visual": {
+        "type": "number",
+        "to": 20,
+        "suffix": " years",
+        "label": "above face value",
+        "color": "red",
+        "source": "US Mint annual reports"
+      }
+    },
+    {
+      "text": "The penny had the same problem, and it lost. In November 2026, a new law ended the penny for everyday use.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "November 2026:",
+          "THE PENNY",
+          "is history."
+        ],
+        "highlight": 1,
+        "color": "red",
+        "source": "Common Cents Act"
+      }
+    },
+    {
+      "text": "But that same law threw the nickel a lifeline. The Mint may now use a cheaper recipe, with zinc on the inside and nickel on the outside.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Zinc inside.",
+          "Nickel outside.",
+          "CHEAPER COIN?"
+        ],
+        "highlight": 2,
+        "color": "gold",
+        "source": "Common Cents Act"
+      }
+    },
+    {
+      "text": "So the nickel gets a second chance. But until the recipe changes, America keeps paying thirteen cents to make five. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "title",
+        "top": "America pays",
+        "big": "13 cents",
+        "bottom": "to make five.",
+        "color": "red"
+      }
+    }
+  ]
+}
