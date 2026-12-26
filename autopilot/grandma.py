@@ -191,7 +191,10 @@ def frame(top: tuple[str, Path] | None, bottom: tuple[str, Path] | None,
         name, path = slot
         dish = whiten(Image.open(path))
         img.paste(dish, (x, y), fade_mask())
-        d.text((W // 2, y + PLATE + 14), name, font=font(46), fill=INK, anchor="mt")
+        size = 46  # shrink long dish names so they stay in frame
+        while size > 24 and d.textlength(name, font=font(size)) > W - 100:
+            size -= 2
+        d.text((W // 2, y + PLATE + 14), name, font=font(size), fill=INK, anchor="mt")
     return img
 
 

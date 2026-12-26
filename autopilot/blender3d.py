@@ -300,7 +300,7 @@ def _build_and_render(spec_path: str, frame_dir: str) -> None:
         k(hero, "rotation_euler", 1, math.radians(-25), 2)
         k(hero, "rotation_euler", F(0.18), 0.0, 2)
         if v.get("title"):
-            ttl = text(v["title"], title_size(0.48, 6.0), title_m, (0, 0, 3.2))
+            ttl = text(v["title"], title_size(0.48, 5.0), title_m, (0, 0, 3.2))
             pop(ttl, 0.4, 0.5)
         k(cam, "location", 1, (-4.0, -6.5, 1.6))
         k(cam, "location", F(0.5), (0, -6.2, 2.2))
