@@ -1,0 +1,164 @@
+{
+  "id": "2026-12-27-the-35-cent-banana-that-sold-for-6-million",
+  "format": "chart",
+  "title": "The 35-cent banana that sold for $6.2 million",
+  "caption": "He did not pay six million for the fruit. He paid for the paper 🍌 #money #economics #art #banana #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "art",
+    "banana",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "This banana cost thirty-five cents in the morning. That night, it sold for six point two million dollars.",
+      "visual": {
+        "type": "3d_text",
+        "text": "$6.2M",
+        "metal": "gold",
+        "title": "THE 35-CENT\nBANANA"
+      }
+    },
+    {
+      "text": "It came from a fruit stand in New York, right outside the auction house Sotheby's. Someone taped it to a wall, and the bidding began.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "fruit stand",
+          "value": "35¢"
+        },
+        "right": {
+          "label": "auction",
+          "value": "$6.2M",
+          "color": "gold"
+        },
+        "vs": "to",
+        "source": "New York Times, Nov 2024"
+      }
+    },
+    {
+      "text": "The work is called Comedian, by the artist Maurizio Cattelan. In 2019, the first ones sold for about one hundred twenty thousand dollars.",
+      "visual": {
+        "type": "bars",
+        "title": "Price of one taped banana",
+        "prefix": "$",
+        "source": "Perrotin 2019, Sotheby's 2024",
+        "items": [
+          {
+            "label": "2019, art fair",
+            "value": 120000,
+            "color": "grey"
+          },
+          {
+            "label": "2024, with fees",
+            "value": 6200000,
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Five years later, experts expected up to one and a half million. It went for more than four times that.",
+      "visual": {
+        "type": "bars",
+        "title": "Million dollars",
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 1,
+        "source": "Sotheby's, November 2024",
+        "items": [
+          {
+            "label": "High estimate",
+            "value": 1.5,
+            "color": "grey"
+          },
+          {
+            "label": "Final price with fees",
+            "value": 6.2,
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "So what does the buyer get? One banana. One roll of tape. Instructions. And a certificate.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "1 banana",
+          "1 roll of tape",
+          "Instructions",
+          "1 CERTIFICATE"
+        ],
+        "highlight": 3,
+        "color": "gold",
+        "source": "Sotheby's, November 2024"
+      }
+    },
+    {
+      "text": "And here is the secret. The banana does not matter. It rots, so the owner simply buys a new one. What he really bought is the paper.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "The fruit rots.",
+          "THE PAPER",
+          "does not."
+        ],
+        "highlight": 1,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "The buyer, a crypto founder, proved it. Days later, he stood in front of reporters, and ate the banana. The artwork survived.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "He ate it.",
+          "The art",
+          "SURVIVED."
+        ],
+        "highlight": 2,
+        "color": "green",
+        "source": "News reports, Nov 29, 2024"
+      }
+    },
+    {
+      "text": "But one man was not laughing. The vendor at the stand was seventy-four, and earned twelve dollars an hour. When he heard the price, he cried.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 12,
+        "prefix": "$",
+        "label": "an hour, selling the fruit",
+        "color": "red",
+        "source": "New York Times, Nov 2024"
+      }
+    },
+    {
+      "text": "At that wage, he would have to work full time for about two hundred fifty years to earn one taped banana.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 250,
+        "suffix": " years",
+        "label": "of work for one banana",
+        "color": "red",
+        "source": "Own math: 2,080 hours a year"
+      }
+    },
+    {
+      "text": "Same fruit. Two prices. Because value is not always in the thing. Sometimes, it is in the paper that says what it is. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Same fruit.",
+          "DIFFERENT",
+          "PAPER."
+        ],
+        "highlight": 1,
+        "color": "gold"
+      }
+    }
+  ]
+}

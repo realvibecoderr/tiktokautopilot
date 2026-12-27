@@ -1,0 +1,288 @@
+{
+  "id": "2026-12-27-the-card-bill-that-takes-18-years",
+  "format": "chart",
+  "title": "The $6,678 card bill that takes 18 years to pay",
+  "caption": "The minimum payment shrinks with your debt. That is the trap 💳 #money #economics #creditcard #debt #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "creditcard",
+    "debt",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "Pay only the minimum on this credit card bill, and you will still be paying in eighteen years.",
+      "visual": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "Interest",
+            "value": 124,
+            "color": "red"
+          },
+          {
+            "label": "Debt paid",
+            "value": 67,
+            "color": "green"
+          }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "title": "YOUR MINIMUM\nPAYMENT"
+      }
+    },
+    {
+      "text": "Americans now owe one point two nine trillion dollars on their credit cards. That is a record.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 1.29,
+        "decimals": 2,
+        "prefix": "$",
+        "suffix": "T",
+        "label": "owed on US credit cards",
+        "color": "red",
+        "source": "New York Fed, Q3 2026"
+      }
+    },
+    {
+      "text": "And carrying that debt is expensive. The average card that charges interest now charges more than twenty-two percent a year.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 22.36,
+        "decimals": 2,
+        "suffix": "%",
+        "label": "average interest rate",
+        "color": "red",
+        "source": "Federal Reserve G.19, Q3 2026"
+      }
+    },
+    {
+      "text": "So take a balance of six thousand six hundred seventy-eight dollars. A typical minimum payment is the interest, plus one percent of the debt. That makes about one hundred ninety-one dollars.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "balance",
+          "value": "$6,678"
+        },
+        "right": {
+          "label": "first minimum",
+          "value": "$191",
+          "color": "gold"
+        },
+        "vs": "to",
+        "source": "Own math: interest + 1% of balance"
+      }
+    },
+    {
+      "text": "Now look where that money goes. One hundred twenty-four dollars is interest. Only sixty-seven dollars pays off the debt.",
+      "visual": {
+        "type": "bars",
+        "title": "Where your $191 goes",
+        "prefix": "$",
+        "source": "Own math: 22.36% APR, no new purchases",
+        "items": [
+          {
+            "label": "Interest",
+            "value": 124,
+            "color": "red"
+          },
+          {
+            "label": "Debt paid off",
+            "value": 67,
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "text": "But here is the real trap. When your debt shrinks, the minimum shrinks too. It feels like progress. But you pay a little less every month, so the finish line keeps moving away from you.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Smaller debt,",
+          "smaller payment,",
+          "SAME TRAP."
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "The result? Almost nineteen years of payments, and about ten thousand nine hundred dollars in interest. That is more than the bill itself.",
+      "visual": {
+        "type": "bars",
+        "title": "What you really pay",
+        "prefix": "$",
+        "source": "Own math: 22.36% APR, $35 minimum",
+        "items": [
+          {
+            "label": "The bill",
+            "value": 6678,
+            "color": "grey"
+          },
+          {
+            "label": "The interest",
+            "value": 10938,
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Now change one thing. Keep paying the same one hundred ninety-one dollars, and never let it shrink. The debt is gone in under five years, and you save more than six thousand dollars in interest.",
+      "visual": {
+        "type": "line",
+        "series": [
+          {
+            "name": "Minimum only",
+            "color": "red",
+            "points": [
+              [
+                0,
+                6678
+              ],
+              [
+                1,
+                5919
+              ],
+              [
+                2,
+                5247
+              ],
+              [
+                3,
+                4651
+              ],
+              [
+                4,
+                4122
+              ],
+              [
+                5,
+                3654
+              ],
+              [
+                6,
+                3239
+              ],
+              [
+                7,
+                2871
+              ],
+              [
+                8,
+                2545
+              ],
+              [
+                9,
+                2256
+              ],
+              [
+                10,
+                1999
+              ],
+              [
+                11,
+                1772
+              ],
+              [
+                12,
+                1571
+              ],
+              [
+                13,
+                1392
+              ],
+              [
+                14,
+                1234
+              ],
+              [
+                15,
+                1074
+              ],
+              [
+                16,
+                874
+              ],
+              [
+                17,
+                625
+              ],
+              [
+                18,
+                315
+              ],
+              [
+                18.8,
+                0
+              ]
+            ]
+          },
+          {
+            "name": "Always $191",
+            "color": "green",
+            "points": [
+              [
+                0,
+                6678
+              ],
+              [
+                1,
+                5792
+              ],
+              [
+                2,
+                4686
+              ],
+              [
+                3,
+                3306
+              ],
+              [
+                4,
+                1584
+              ],
+              [
+                4.8,
+                0
+              ]
+            ]
+          }
+        ],
+        "y_prefix": "$",
+        "x_ticks": [
+          0,
+          5,
+          10,
+          15
+        ],
+        "y_ticks": [
+          2000,
+          4000,
+          6000
+        ],
+        "y_max": 7000,
+        "counter": true,
+        "source": "Own math, years on the x-axis"
+      }
+    },
+    {
+      "text": "Same bill. Same rate. Fourteen years apart. The minimum was never built to get you out quickly. Follow for more money traps hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Same bill.",
+          "Same rate.",
+          "14 YEARS APART."
+        ],
+        "highlight": 2,
+        "color": "gold",
+        "source": "Own math: 22.36% APR, no new purchases"
+      }
+    }
+  ]
+}
