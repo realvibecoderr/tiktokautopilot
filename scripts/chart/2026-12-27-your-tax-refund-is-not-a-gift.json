@@ -1,0 +1,151 @@
+{
+  "id": "2026-12-27-your-tax-refund-is-not-a-gift",
+  "format": "chart",
+  "title": "Your tax refund is not a gift",
+  "caption": "The happiest payday of the year is usually your own money coming home 💸 #money #economics #taxes #taxrefund #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "taxes",
+    "taxrefund",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "The average American tax refund is almost three thousand four hundred dollars. And it is not a gift.",
+      "visual": {
+        "type": "3d_text",
+        "text": "$3,397",
+        "metal": "gold",
+        "title": "YOUR REFUND IS\nNOT A GIFT"
+      }
+    },
+    {
+      "text": "By April tenth this year, the I R S had sent back two hundred sixty-five billion dollars, in seventy-eight million refunds.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 265,
+        "prefix": "$",
+        "suffix": "B",
+        "label": "sent back by April 10",
+        "color": "green",
+        "source": "IRS, week ending April 10, 2026"
+      }
+    },
+    {
+      "text": "It feels like free money. But for most people, it was already theirs. Here is how that works.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "It was",
+          "ALREADY",
+          "YOURS."
+        ],
+        "highlight": 1,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "Every payday, your employer holds back some of your wages and sends it to the government. That amount is only an estimate of your tax.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Every paycheck",
+          "is taxed on an",
+          "ESTIMATE."
+        ],
+        "highlight": 2,
+        "color": "blue"
+      }
+    },
+    {
+      "text": "If the estimate is too high, you overpay, again and again, all year long. The refund is simply the difference coming back.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "you paid",
+          "value": "TOO MUCH",
+          "color": "red"
+        },
+        "right": {
+          "label": "you get back",
+          "value": "THE EXTRA",
+          "color": "green"
+        },
+        "vs": "so"
+      }
+    },
+    {
+      "text": "Spread the average refund over twelve months, and it is about two hundred eighty-three dollars. Every single month.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 283,
+        "prefix": "$",
+        "label": "a month, for a whole year",
+        "color": "red",
+        "source": "Own math: $3,397 / 12"
+      }
+    },
+    {
+      "text": "And what does the government pay you for holding it? Normally nothing. If your refund arrives within forty-five days of the deadline, the law says no interest is owed.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 0,
+        "prefix": "$",
+        "label": "interest, if paid in 45 days",
+        "color": "red",
+        "source": "26 U.S. Code 6611(e)"
+      }
+    },
+    {
+      "text": "There is an exception. Some tax credits can pay out more than you put in. For those families, part of the refund really is extra money.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "The exception:",
+          "REFUNDABLE",
+          "tax credits."
+        ],
+        "highlight": 1,
+        "color": "green"
+      }
+    },
+    {
+      "text": "And refunds just got bigger. At the same point last year, the average was three thousand fifty-five dollars.",
+      "visual": {
+        "type": "bars",
+        "title": "Average refund, mid-April",
+        "prefix": "$",
+        "source": "IRS filing season statistics",
+        "items": [
+          {
+            "label": "2025",
+            "value": 3055,
+            "color": "grey"
+          },
+          {
+            "label": "2026",
+            "value": 3397,
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "text": "So why do people love it? Because it works like a piggy bank you cannot open. The happiest payday of the year is often just your own money coming home. Follow for more money stories hiding in plain sight.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Not a bonus.",
+          "YOUR MONEY,",
+          "coming home."
+        ],
+        "highlight": 1,
+        "color": "gold"
+      }
+    }
+  ]
+}
