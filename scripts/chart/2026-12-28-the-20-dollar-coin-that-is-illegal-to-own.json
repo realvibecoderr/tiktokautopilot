@@ -1,0 +1,146 @@
+{
+  "id": "2026-12-28-the-20-dollar-coin-that-is-illegal-to-own",
+  "format": "chart",
+  "title": "The $20 coin that sold for $18.9 million",
+  "caption": "Same coin, same year. One is worth millions, the others get seized 🪙 #money #economics #coins #gold #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "coins",
+    "gold",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "Own this twenty dollar coin, and the government can take it from you. Except for one.",
+      "visual": {
+        "label": "$20",
+        "back": "1933",
+        "metal": "gold",
+        "stamp": false,
+        "cross": false,
+        "title": "ILLEGAL\nTO OWN",
+        "type": "3d_coin"
+      }
+    },
+    {
+      "text": "In 1933, the United States Mint struck almost half a million of these gold coins. They are called Double Eagles.",
+      "visual": {
+        "from": 0,
+        "to": 445500,
+        "label": "Double Eagles dated 1933",
+        "color": "gold",
+        "source": "US Mint records, via NGC",
+        "type": "number"
+      }
+    },
+    {
+      "text": "But America was in a banking crisis, and President Roosevelt pulled gold coins out of circulation. So the new coins were never released. Nearly all of them were melted down.",
+      "visual": {
+        "lines": [
+          "Struck.",
+          "Never released.",
+          "MELTED."
+        ],
+        "highlight": 2,
+        "color": "red",
+        "type": "statement"
+      }
+    },
+    {
+      "text": "Nearly all. A few slipped out of the Mint. One ended up with the king of Egypt, because an American official approved its export by mistake.",
+      "visual": {
+        "lines": [
+          "One coin",
+          "went to the",
+          "KING OF EGYPT."
+        ],
+        "highlight": 2,
+        "color": "gold",
+        "source": "PCGS",
+        "type": "statement"
+      }
+    },
+    {
+      "text": "Then it vanished for decades. In 1996 it turned up in New York, and the Secret Service seized it in a sting at a luxury hotel.",
+      "visual": {
+        "top": "Secret Service sting",
+        "big": "1996",
+        "bottom": "Waldorf Astoria, New York",
+        "color": "red",
+        "source": "PCGS",
+        "type": "title"
+      }
+    },
+    {
+      "text": "After a long legal fight came a deal. This single coin became legal to own. In 2002 it sold for seven point six million dollars.",
+      "visual": {
+        "from": 0,
+        "to": 7.59,
+        "decimals": 2,
+        "prefix": "$",
+        "suffix": "M",
+        "label": "auction price in 2002",
+        "color": "gold",
+        "source": "Sotheby's, via NGC",
+        "type": "number"
+      }
+    },
+    {
+      "text": "Now a family in Philadelphia got excited. They had found ten more in an old safe deposit box. They sent them to the Mint to check. The Mint kept all ten, and in 2016 a federal appeals court agreed.",
+      "visual": {
+        "left": {
+          "label": "coins found",
+          "value": "10"
+        },
+        "right": {
+          "label": "coins returned",
+          "value": "0",
+          "color": "red"
+        },
+        "vs": "to",
+        "source": "US Third Circuit, 2016",
+        "type": "compare"
+      }
+    },
+    {
+      "text": "And the one legal coin? In 2021 it sold again, for almost nineteen million dollars. At the time, no coin had ever sold for more at auction.",
+      "visual": {
+        "title": "One coin, three prices",
+        "prefix": "$",
+        "source": "Sotheby's 2002 and 2021, via NGC",
+        "items": [
+          {
+            "label": "Face value",
+            "value": 20,
+            "color": "grey"
+          },
+          {
+            "label": "Sold in 2002",
+            "value": 7590020,
+            "color": "gold"
+          },
+          {
+            "label": "Sold in 2021",
+            "value": 18872250,
+            "color": "green"
+          }
+        ],
+        "type": "bars"
+      }
+    },
+    {
+      "text": "Same gold. Same year. Same design. The only difference is a piece of paper that says you may keep it. Follow for more strange money stories.",
+      "visual": {
+        "lines": [
+          "Same gold.",
+          "Same year.",
+          "ONE IS LEGAL."
+        ],
+        "highlight": 2,
+        "color": "gold",
+        "type": "statement"
+      }
+    }
+  ]
+}
