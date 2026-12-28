@@ -1,0 +1,154 @@
+{
+  "id": "2026-12-28-the-ticket-that-cost-an-airline-21-million",
+  "format": "chart",
+  "title": "The $250,000 ticket that cost an airline $21 million",
+  "caption": "Unlimited is almost never unlimited ✈️ #money #economics #travel #airlines #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "travel",
+    "airlines",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "Pay once, and fly first class for the rest of your life. An airline really sold this.",
+      "visual": {
+        "text": "$250K",
+        "metal": "gold",
+        "title": "FLY FREE\nFOR LIFE",
+        "type": "3d_text"
+      }
+    },
+    {
+      "text": "In 1981, American Airlines needed cash. So it sold a golden ticket called the AAirpass. Two hundred fifty thousand dollars, for unlimited first class flights. For life.",
+      "visual": {
+        "top": "Unlimited first class",
+        "big": "$250,000",
+        "bottom": "one payment, for life",
+        "color": "gold",
+        "source": "Wikipedia: AAirpass",
+        "type": "title"
+      }
+    },
+    {
+      "text": "It sounded expensive. Only about sixty-six people reportedly bought the unlimited version. The airline thought it had made a great deal.",
+      "visual": {
+        "from": 0,
+        "to": 66,
+        "label": "unlimited passes sold (reported)",
+        "color": "gold",
+        "source": "Wikipedia: AAirpass",
+        "type": "number"
+      }
+    },
+    {
+      "text": "Then came one customer from Chicago. In 1987 he paid about a quarter of a million. Two years later he added a companion seat, for one hundred fifty thousand more.",
+      "visual": {
+        "title": "What he paid",
+        "prefix": "$",
+        "source": "Wikipedia: AAirpass",
+        "items": [
+          {
+            "label": "His lifetime pass (list price)",
+            "value": 250000,
+            "color": "gold"
+          },
+          {
+            "label": "Companion seat",
+            "value": 150000,
+            "color": "blue"
+          }
+        ],
+        "type": "bars"
+      }
+    },
+    {
+      "text": "And he used it. A lot. By 2008 he had reportedly flown thirty million miles. That is about twelve hundred times around the Earth.",
+      "visual": {
+        "from": 0,
+        "to": 1200,
+        "suffix": "x",
+        "label": "around the Earth",
+        "color": "blue",
+        "source": "Own math: 30M miles / 24,901",
+        "type": "number"
+      }
+    },
+    {
+      "text": "Now look at the bill. He paid about four hundred thousand dollars. His flights were worth a reported twenty-one million.",
+      "visual": {
+        "title": "One customer",
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 1,
+        "source": "Reported figures, via Wikipedia",
+        "items": [
+          {
+            "label": "He paid",
+            "value": 0.4,
+            "color": "green"
+          },
+          {
+            "label": "Value of his flights",
+            "value": 21,
+            "color": "red"
+          }
+        ],
+        "type": "bars"
+      }
+    },
+    {
+      "text": "The airline had already seen the problem. It raised the price to six hundred thousand, then to over a million. In 1994 it stopped selling them.",
+      "visual": {
+        "title": "Price of a lifetime pass",
+        "prefix": "$",
+        "source": "Wikipedia: AAirpass",
+        "items": [
+          {
+            "label": "1981",
+            "value": 250000,
+            "color": "grey"
+          },
+          {
+            "label": "1990",
+            "value": 600000,
+            "color": "gold"
+          },
+          {
+            "label": "1993",
+            "value": 1010000,
+            "color": "red"
+          }
+        ],
+        "type": "bars"
+      }
+    },
+    {
+      "text": "Then in 2008 it cancelled his pass. It accused him of booking seats he never meant to use. He sued, and years later the case was reportedly settled out of court.",
+      "visual": {
+        "lines": [
+          "Lifetime pass:",
+          "CANCELLED."
+        ],
+        "highlight": 1,
+        "color": "red",
+        "source": "Wikipedia: AAirpass",
+        "type": "statement"
+      }
+    },
+    {
+      "text": "The mistake was simple. The airline sold something with no limit, to the people most likely to use it. Unlimited is almost never unlimited. Follow for more deals that went wrong.",
+      "visual": {
+        "lines": [
+          "Unlimited is",
+          "almost never",
+          "UNLIMITED."
+        ],
+        "highlight": 2,
+        "color": "gold",
+        "type": "statement"
+      }
+    }
+  ]
+}
