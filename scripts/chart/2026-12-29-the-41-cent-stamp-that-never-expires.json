@@ -1,0 +1,317 @@
+{
+  "id": "2026-12-29-the-41-cent-stamp-that-never-expires",
+  "format": "chart",
+  "title": "The 41 cent stamp that never expires",
+  "caption": "Check your drawers, old Forever stamps still work ✉️ #money #economics #inflation #usps #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "inflation",
+    "usps",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "This stamp cost forty-one cents in 2007. It still mails a letter that now costs eighty-two.",
+      "visual": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "2007",
+            "value": 41
+          },
+          {
+            "label": "2026",
+            "value": 82,
+            "color": "red"
+          }
+        ],
+        "prefix": "",
+        "suffix": "¢",
+        "title": "THE STAMP\nTHAT DOUBLED"
+      }
+    },
+    {
+      "text": "Stamps used to be annoying. Every time the price went up, your old ones were a few cents short. So you had to buy tiny one cent stamps to fix it.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Old stamp",
+          "+ 1¢ stamp",
+          "= ANNOYING."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "In April 2007, the US Postal Service tried something new. The Forever stamp. No price printed on it. Just a promise.",
+      "visual": {
+        "type": "title",
+        "top": "April 2007",
+        "big": "FOREVER",
+        "bottom": "no price, just a promise",
+        "color": "blue",
+        "source": "USPS"
+      }
+    },
+    {
+      "text": "However high the price climbs, one Forever stamp always covers a standard one ounce letter. And the price did climb.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "1 stamp",
+          "= 1 letter.",
+          "ALWAYS."
+        ],
+        "highlight": 2,
+        "color": "green"
+      }
+    },
+    {
+      "text": "Since 2007 it went up sixteen times, and down only once. In July 2026 it reached eighty-two cents. Exactly double.",
+      "visual": {
+        "type": "line",
+        "series": [
+          {
+            "name": "Forever stamp",
+            "color": "red",
+            "points": [
+              [
+                2007.4,
+                41
+              ],
+              [
+                2008.39,
+                41
+              ],
+              [
+                2008.4,
+                42
+              ],
+              [
+                2009.39,
+                42
+              ],
+              [
+                2009.4,
+                44
+              ],
+              [
+                2012.04,
+                44
+              ],
+              [
+                2012.05,
+                45
+              ],
+              [
+                2013.06,
+                45
+              ],
+              [
+                2013.07,
+                46
+              ],
+              [
+                2014.06,
+                46
+              ],
+              [
+                2014.07,
+                49
+              ],
+              [
+                2016.26,
+                49
+              ],
+              [
+                2016.27,
+                47
+              ],
+              [
+                2017.04,
+                47
+              ],
+              [
+                2017.05,
+                49
+              ],
+              [
+                2018.04,
+                49
+              ],
+              [
+                2018.05,
+                50
+              ],
+              [
+                2019.06,
+                50
+              ],
+              [
+                2019.07,
+                55
+              ],
+              [
+                2021.64,
+                55
+              ],
+              [
+                2021.65,
+                58
+              ],
+              [
+                2022.51,
+                58
+              ],
+              [
+                2022.52,
+                60
+              ],
+              [
+                2023.04,
+                60
+              ],
+              [
+                2023.05,
+                63
+              ],
+              [
+                2023.51,
+                63
+              ],
+              [
+                2023.52,
+                66
+              ],
+              [
+                2024.04,
+                66
+              ],
+              [
+                2024.05,
+                68
+              ],
+              [
+                2024.51,
+                68
+              ],
+              [
+                2024.52,
+                73
+              ],
+              [
+                2025.51,
+                73
+              ],
+              [
+                2025.52,
+                78
+              ],
+              [
+                2026.51,
+                78
+              ],
+              [
+                2026.52,
+                82
+              ],
+              [
+                2026.94,
+                82
+              ],
+              [
+                2026.95,
+                82
+              ]
+            ]
+          }
+        ],
+        "y_suffix": "¢",
+        "x_ticks": [
+          2007,
+          2012,
+          2017,
+          2022,
+          2026
+        ],
+        "y_ticks": [
+          20,
+          40,
+          60,
+          80
+        ],
+        "y_max": 90,
+        "counter": false,
+        "source": "USPS price history"
+      }
+    },
+    {
+      "text": "But was that just inflation? Not quite. If stamps had simply followed consumer prices, one would cost about sixty-six cents today. Not eighty-two.",
+      "visual": {
+        "type": "bars",
+        "title": "Price of one stamp",
+        "items": [
+          {
+            "label": "2007",
+            "value": 41,
+            "color": "grey"
+          },
+          {
+            "label": "2026 if it followed inflation",
+            "value": 66,
+            "color": "gold"
+          },
+          {
+            "label": "2026 real price",
+            "value": 82,
+            "color": "red"
+          }
+        ],
+        "suffix": "¢",
+        "source": "USPS, BLS CPI-U, own math"
+      }
+    },
+    {
+      "text": "So why would the post office sell a stamp that beats its own price increases? Because it gets your money today, and does the work later.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Your cash: today.",
+          "Their work:",
+          "LATER."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "Its latest annual report counts about one point eight billion dollars in Forever stamps that were sold, but not used yet. Some sit in drawers. Some are lost, and will never be used at all.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 1.8,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "B",
+        "label": "in unused Forever stamps",
+        "color": "gold",
+        "source": "USPS 10-K, fiscal 2026"
+      }
+    },
+    {
+      "text": "So go and check that old drawer. A stamp from 2007 has not lost a single letter. Forever really meant forever. Follow for more hidden money stories.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Forever",
+          "really meant",
+          "FOREVER."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    }
+  ]
+}
