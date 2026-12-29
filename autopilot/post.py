@@ -3,6 +3,7 @@
 Usage:
     python -m autopilot.post output/<id>.json [output/<id2>.json ...] [--time 18:00] [--now]
     python -m autopilot.post --stats     # views of every published video
+    python -m autopilot.post --waiting   # finished videos that are not in Buffer yet
 
 One post per day (Master's decision, 2026-12-23): each video goes to the next
 day (Europe/Berlin) on which nothing was sent or scheduled yet, in the order
@@ -40,6 +41,7 @@ UPLOADS = "https://uploads.buffer.com/uploads"
 TZ = ZoneInfo("Europe/Berlin")
 DEFAULT_TIME = "18:00"
 MAX_DAYS = 7
+VIDEOS = Path("/mnt/project-files/tiktok-autopilot/videos")
 
 
 def _key() -> str:
@@ -195,9 +197,26 @@ def stats() -> None:
     print("account cold (0 views everywhere):", account_is_cold(posts))
 
 
+def known_texts(posts: list[dict]) -> set[str]:
+    """Captions that are already in Buffer (failed posts may be retried)."""
+    return {p["text"].strip() for p in posts if p["status"] != "error"}
+
+
+def waiting(videos: Path = VIDEOS) -> None:
+    """List the metadata JSON of every delivered video that is not in Buffer."""
+    known = known_texts(channel_posts(*tiktok_channel()))
+    for mp4 in sorted(videos.glob("*/*.mp4")):
+        meta = mp4.with_suffix(".json")
+        if meta.exists() and caption_text(json.loads(meta.read_text(encoding="utf-8"))) not in known:
+            print(meta)
+
+
 def main() -> None:
     if sys.argv[1:] == ["--stats"]:
         stats()
+        return
+    if sys.argv[1:] == ["--waiting"]:
+        waiting()
         return
     ap = argparse.ArgumentParser()
     ap.add_argument("meta", nargs="+", help="metadata JSON(s) written by autopilot.render")
@@ -211,7 +230,7 @@ def main() -> None:
     posts = channel_posts(org_id, channel_id)
     if account_is_cold(sent_posts(posts)):
         print("warning: all published videos have 0 views", file=sys.stderr)
-    known = {p["text"].strip() for p in posts if p["status"] != "error"}
+    known = known_texts(posts)
     busy = busy_days(posts)
     for mpath in map(Path, args.meta):
         meta = json.loads(mpath.read_text(encoding="utf-8"))

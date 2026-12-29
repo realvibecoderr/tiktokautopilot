@@ -1,15 +1,16 @@
-# Daily autopilot run (3 chart videos + 1 Grandma video per day)
+# Daily autopilot run (1 to 2 videos per day)
 
-Run this once per day. Goal: three finished, monetizable videos (65-90 s)
+Run this once per day. Goal: one finished, monetizable video (65-90 s)
 for the finance/economics explainer account in the **chart format** (Manim:
 animated charts, numbers and text on a dark background, real data, voice-over),
-plus one Grandma video, all posted to TikTok automatically. Master picked the
+sometimes plus one Grandma video, posted to TikTok automatically. Master picked the
 chart format on 2026-12-21; it replaces the AI-image explainers and costs
 nothing per video (no image API).
 
-Videos per day: **3 chart + 1 Grandma** (decided 2026-12-21). Only
-**one per day** is posted (Master, 2026-12-23), the rest is queued for the
-following days. Do it all without asking questions; report the result at the end.
+Videos per day: **1 to 2** (Master, 2026-12-29): always **1 chart video**, and
+**1 Grandma video** on top only while fewer than 5 finished videos are waiting
+unposted (see "Waiting videos" in step 4). One video per day is posted
+(Master, 2026-12-23), so making more only grows the pile. Do it all without asking questions; report the result at the end.
 
 ## 1. Get the latest code
 
@@ -38,14 +39,14 @@ python3.11 -m venv .venv-bpy && .venv-bpy/bin/pip install bpy
 Run every `python -m autopilot...` command below with `.venv/bin/python`, and
 `export SSL_CERT_FILE=~/.ccr/ca-bundle.crt` (edge-tts needs it behind the proxy).
 
-## 2. Pick three new topics
+## 2. Pick one new topic
 
 - Idea queue: `/mnt/project-files/tiktok-autopilot/ideas/backlog.json`
   (field `topics`, filled twice a day by the idea scout, see
   `prompts/idea_scout.md`). Read it fresh right before you change it. Take the
-  three `status: "new"` topics with the highest `score` (count `fit_3d` >= 2
+  `status: "new"` topic with the highest `score` (count `fit_3d` >= 2
   as +1 point, Master prefers the 3D look); on a tie prefer
-  `timely` ones with the nearest `expires`. Set them to `"in_progress"` now and
+  the `timely` one with the nearest `expires`. Set it to `"in_progress"` now and
   to `"used"` after rendering (add `"video_id"`). Never delete entries.
 - If the queue is missing or empty: choose topics yourself. Never repeat a
   topic: check every file name under `scripts/` on all remote branches
@@ -58,10 +59,10 @@ Run every `python -m autopilot...` command below with `.venv/bin/python`, and
 ## 3. Write and render (chart format)
 
 Prefer topics that have numbers to show (prices over time, costs, margins,
-comparisons). Write `scripts/chart/<YYYY-MM-DD>-<slug>.json` for each video
+comparisons). Write `scripts/chart/<YYYY-MM-DD>-<slug>.json`
 (schema and visual types: docstring of `autopilot/chart.py`, example:
 `scripts/chart/2026-12-21-why-coke-cost-5-cents-for-73-years.json`), check
-215-250 spoken words, then render one after the other:
+215-250 spoken words, then render:
 
 ```
 .venv/bin/python -m autopilot.chart scripts/chart/<file>.json --out output
@@ -86,7 +87,7 @@ Rules for the chart format:
   find data, use a `statement` instead of a chart.
 - Visual text is short: up to ~18 characters per line, 2-3 lines.
 - A video takes about 4 minutes in Manim plus ~20-25 minutes per 3D scene.
-  Render the videos one after the other (in the background, check the log).
+  Render in the background and check the log.
   Check 3 stills, one of them inside the 3D hook (chart drawn, text
   not cut off at the edges, captions readable).
 
@@ -104,10 +105,11 @@ images. Check `output/<id>.json`: `monetizable_length` must be true. Look at
 2-3 stills (`ffmpeg -ss <t> -i x.mp4 -frames:v 1 x.jpg`) to catch broken
 images or captions.
 
-## 3b. Grandma video (third video of the day)
+## 3b. Grandma video (second video, only if fewer than 5 are waiting)
 
 Master's own format "Would you eat this at Grandma's?" (white background, two
-dishes per round, calm voice) is posted on the same account. Make one per day:
+dishes per round, calm voice) is posted on the same account. If fewer than 5 finished
+videos are waiting unposted, make one:
 
 ```
 python -m autopilot.grandma --next --out output
@@ -116,8 +118,8 @@ python -m autopilot.grandma --next --out output
 (seasonal rounds with the soonest `expires` first), writes
 `scripts/grandma/<id>.json`, marks the round `in_progress` and, after a
 successful render, `used`. Dish images are cached in `cache/dishes/`; FLUX is
-used first (square images), Pollinations as fallback. Start it after the three
-chart renders, not in parallel. Check 2 stills (dishes visible, white
+used first (square images), Pollinations as fallback. Start it after the
+chart render. Check 2 stills (dishes visible, white
 background, labels readable) and `monetizable_length: true`. If the queue has
 no new round, skip it and say so in the report.
 
@@ -130,17 +132,22 @@ no new round, skip it and say so in the report.
 - If the Mac is reachable (`device_commit_files`), also copy them to
   `/Users/lenn.art/Movies/TikTok-Videos/<YYYY-MM-DD>/`.
 - Commit the new scripts (not the MP4s) and push your branch.
+- Waiting videos: every `videos/<date>/<id>.json` in the project folder whose
+  caption is not in Buffer yet is finished but unposted (list them with
+  `.venv/bin/python -m autopilot.post --waiting`). They were checked on the day
+  they were made, so they need no new render.
 - Posting (automatic, via the Buffer API). Master wants finished videos always
-  posted, also while the account has 0 views (2026-12-23). Once the videos
-  passed the checks, run one command with all of them, most urgent first
-  (seasonal ones before evergreen ones):
-  `.venv/bin/python -m autopilot.post output/<id1>.json output/<id2>.json output/<id3>.json output/<grandma-id>.json`
+  posted, also while the account has 0 views (2026-12-23). Once the new video
+  passed the checks, run one command with the new and the waiting videos, most
+  urgent first (seasonal ones whose date is near, then the new video, then the
+  oldest waiting ones; leave out seasonal ones whose date has passed):
+  `.venv/bin/python -m autopilot.post <file1>.json <file2>.json ...`
   It uploads each MP4 to Buffer and schedules it with caption, hashtags and
   the AI-generated label at 18:00 Berlin on the next day that has no post yet:
   one post per day, at most 7 days ahead. It skips a video whose caption is
   already in Buffer, so nothing goes out twice and a re-run is safe. Videos
-  without a free day (`"skipped": "no free day"`) stay in the videos folder;
-  name them in the report. If a seasonal video would come too late, say so.
+  without a free day (`"skipped": "no free day"`) stay in the videos folder for
+  the next run; give only their number in the report. If a seasonal video would come too late, say so.
   Write the returned post ids and dates into `posted.json` in the day's videos
   folder. The key is a network secret on the cloud environment
   (api.buffer.com and uploads.buffer.com), so nothing has to be exported. If
@@ -151,5 +158,5 @@ no new round, skip it and say so in the report.
 
 ## 5. Report
 
-One short message in German: the titles (including the Grandma round), durations, where the files are,
+One short message in German: the titles, durations, where the files are,
 the day each video is posted, and anything that failed.
