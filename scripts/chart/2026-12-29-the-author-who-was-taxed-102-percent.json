@@ -1,0 +1,154 @@
+{
+  "id": "2026-12-29-the-author-who-was-taxed-102-percent",
+  "format": "chart",
+  "title": "The author who was taxed 102 percent",
+  "caption": "She fought a 102% tax with a fairy tale 📖 #money #economics #taxes #history #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "taxes",
+    "history",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "She earned one more dollar, and the tax on it was a dollar and two cents.",
+      "visual": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "SHE EARNS",
+            "value": 100,
+            "color": "green"
+          },
+          {
+            "label": "TAX",
+            "value": 102,
+            "color": "red"
+          }
+        ],
+        "prefix": "",
+        "suffix": "",
+        "title": "TAXED MORE\nTHAN 100%"
+      }
+    },
+    {
+      "text": "Her name was Astrid Lindgren. She wrote Pippi Longstocking, and she was one of the most loved authors in the world. In 1976, she looked at her Swedish tax bill.",
+      "visual": {
+        "type": "title",
+        "top": "The author of Pippi",
+        "big": "1976",
+        "bottom": "opens her tax bill",
+        "color": "gold",
+        "source": "Wikipedia: Astrid Lindgren"
+      }
+    },
+    {
+      "text": "Because she was self-employed, she had to pay twice. Normal income tax, plus the fees an employer usually pays.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Income tax",
+          "+ employer fees",
+          "= OVER 100%"
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    },
+    {
+      "text": "On her highest income, the two together were reported at one hundred two percent. So every extra hundred she earned left her two poorer.",
+      "visual": {
+        "type": "bars",
+        "title": "Her next 100 kronor",
+        "items": [
+          {
+            "label": "She earns",
+            "value": 100,
+            "color": "green"
+          },
+          {
+            "label": "Tax on it",
+            "value": 102,
+            "color": "red"
+          }
+        ],
+        "source": "Reported marginal rate, Wikipedia"
+      }
+    },
+    {
+      "text": "She did not hire a lawyer. She did what she did best. She wrote a fairy tale, about an author in a strange land called Monismania.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "No lawyer.",
+          "She wrote a",
+          "FAIRY TALE."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "A big newspaper printed it in March 1976, and the whole country argued about taxes. One politician reportedly said she could tell stories, but she could not count.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "\"She can tell stories",
+          "but she sure",
+          "CAN'T COUNT.\""
+        ],
+        "highlight": 2,
+        "color": "blue",
+        "source": "As quoted by Expressen's editor"
+      }
+    },
+    {
+      "text": "That September, the ruling party lost power, after about forty years. Her story was not the only reason. But many people say it helped.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 40,
+        "prefix": "~",
+        "suffix": " years",
+        "label": "in power, then voted out",
+        "color": "red",
+        "source": "Wikipedia: 1976 election"
+      }
+    },
+    {
+      "text": "Now the part most people get wrong. That was a marginal rate. It only hits your next dollar, not all your money. America's top rate was once ninety-four percent. Today it is thirty-seven.",
+      "visual": {
+        "type": "bars",
+        "title": "Top US federal income tax rate",
+        "items": [
+          {
+            "label": "1944",
+            "value": 94,
+            "color": "red"
+          },
+          {
+            "label": "Today",
+            "value": 37,
+            "color": "gold"
+          }
+        ],
+        "suffix": "%",
+        "source": "IRS, Tax Policy Center"
+      }
+    },
+    {
+      "text": "So a higher tax bracket does not normally make you poorer. Unless you wrote Pippi Longstocking in 1976. Follow for more strange money stories.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Only the",
+          "NEXT DOLLAR",
+          "is taxed more."
+        ],
+        "highlight": 1,
+        "color": "green"
+      }
+    }
+  ]
+}

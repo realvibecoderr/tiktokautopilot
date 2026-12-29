@@ -1,0 +1,162 @@
+{
+  "id": "2026-12-29-your-raise-was-a-pay-cut",
+  "format": "chart",
+  "title": "Your raise was actually a pay cut",
+  "caption": "Did your raise beat prices this year? 💸 #money #economics #inflation #salary #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "inflation",
+    "salary",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "The average American worker got a raise this year. And still got poorer.",
+      "visual": {
+        "type": "3d_bars",
+        "items": [
+          {
+            "label": "PAY",
+            "value": 3.0,
+            "color": "green"
+          },
+          {
+            "label": "PRICES",
+            "value": 3.7,
+            "color": "red"
+          }
+        ],
+        "prefix": "+",
+        "suffix": "%",
+        "title": "YOUR RAISE\nVS PRICES"
+      }
+    },
+    {
+      "text": "Start with the good news. In November, average hourly pay in the United States reached thirty-eight dollars and ten cents. That is three percent more than a year before.",
+      "visual": {
+        "type": "number",
+        "from": 30,
+        "to": 38.1,
+        "decimals": 2,
+        "prefix": "$",
+        "label": "average hourly pay",
+        "color": "green",
+        "source": "BLS, November 2026"
+      }
+    },
+    {
+      "text": "Now the bad news. In the same twelve months, prices rose three point seven percent. Your pay took the stairs. Prices took the elevator.",
+      "visual": {
+        "type": "bars",
+        "title": "12 months to Nov 2026",
+        "items": [
+          {
+            "label": "Hourly pay",
+            "value": 3.0,
+            "color": "green"
+          },
+          {
+            "label": "Prices",
+            "value": 3.7,
+            "color": "red"
+          }
+        ],
+        "prefix": "+",
+        "suffix": "%",
+        "decimals": 1,
+        "source": "BLS"
+      }
+    },
+    {
+      "text": "Here is what that looks like. Imagine a basket of groceries, gas and rent that cost one hundred dollars last year. Today it costs one hundred three dollars and seventy cents.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "last year",
+          "value": "$100"
+        },
+        "right": {
+          "label": "today",
+          "value": "$103.70",
+          "color": "red"
+        },
+        "vs": "→",
+        "source": "Own example, BLS CPI-U"
+      }
+    },
+    {
+      "text": "But the hundred dollars you earned back then is only one hundred three now. So seventy cents are missing. On every single hundred.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 0.7,
+        "decimals": 2,
+        "prefix": "$",
+        "label": "missing per $100",
+        "color": "red",
+        "source": "Own example, BLS data"
+      }
+    },
+    {
+      "text": "Economists have a name for this. Your nominal wage is the number on your paycheck. Your real wage is what that paycheck can actually buy.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Nominal: the number",
+          "Real: what it",
+          "CAN BUY."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    },
+    {
+      "text": "And real hourly pay fell zero point seven percent. For workers who are not managers, the loss was smaller. Just zero point two percent.",
+      "visual": {
+        "type": "bars",
+        "title": "Drop in real hourly pay",
+        "items": [
+          {
+            "label": "All workers",
+            "value": 0.7,
+            "color": "red"
+          },
+          {
+            "label": "Non-managers",
+            "value": 0.2,
+            "color": "gold"
+          }
+        ],
+        "prefix": "-",
+        "suffix": "%",
+        "decimals": 1,
+        "source": "BLS Real Earnings, Nov 2026"
+      }
+    },
+    {
+      "text": "There is a small bright spot. From October to November, prices dipped a little, and real pay went up zero point three percent.",
+      "visual": {
+        "type": "title",
+        "top": "In one month, real pay",
+        "big": "+0.3%",
+        "bottom": "October to November",
+        "color": "green",
+        "source": "BLS Real Earnings"
+      }
+    },
+    {
+      "text": "So next time you get a raise, ask one question. Is it bigger than inflation? If not, it is a pay cut wearing a nice suit. Follow for more money explained.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "A raise below",
+          "inflation is a",
+          "PAY CUT."
+        ],
+        "highlight": 2,
+        "color": "red"
+      }
+    }
+  ]
+}
