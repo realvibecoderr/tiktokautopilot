@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-30-the-typo-that-cost-340-million",
+  "format": "chart",
+  "title": "The typo that cost $340 million",
+  "caption": "One swapped order, about $340 million gone 😳 #money #economics #history #stockmarket #didyouknow",
+  "hashtags": [
+    "money",
+    "economics",
+    "history",
+    "stockmarket",
+    "didyouknow"
+  ],
+  "scenes": [
+    {
+      "text": "Two numbers in the wrong boxes. The cost? About three hundred forty million dollars.",
+      "visual": {
+        "type": "3d_coin",
+        "label": "¥1",
+        "back": "ONE YEN",
+        "metal": "silver",
+        "stamp": true,
+        "title": "THE $340M\nTYPO"
+      }
+    },
+    {
+      "text": "December eighth, 2005. A small company called J-Com starts trading in Tokyo. A client of Mizuho Securities wants to sell one single share, for six hundred ten thousand yen.",
+      "visual": {
+        "type": "title",
+        "top": "The plan: sell",
+        "big": "1 share",
+        "bottom": "for ¥610,000",
+        "color": "green",
+        "source": "Japan Times"
+      }
+    },
+    {
+      "text": "But the order goes in backwards. Six hundred ten thousand shares, for one yen each. That is less than one cent per share.",
+      "visual": {
+        "type": "title",
+        "top": "What was typed:",
+        "big": "610,000",
+        "bottom": "shares for ¥1 each",
+        "color": "red",
+        "source": "Japan Times"
+      }
+    },
+    {
+      "text": "Here is the crazy part. The company only had about fourteen thousand five hundred shares. The order was more than forty times everything that existed.",
+      "visual": {
+        "type": "bars",
+        "title": "J-Com shares",
+        "items": [
+          {
+            "label": "Really existed",
+            "value": 14500,
+            "color": "green"
+          },
+          {
+            "label": "For sale by mistake",
+            "value": 610000,
+            "color": "red"
+          }
+        ],
+        "source": "Japan Times, press reports"
+      }
+    },
+    {
+      "text": "The computer even flashed a warning. It was ignored. Then Mizuho tried to cancel, but the exchange's system did not process it.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Warning: ignored.",
+          "Cancel order:",
+          "FAILED."
+        ],
+        "highlight": 2,
+        "color": "red",
+        "source": "Japan Times"
+      }
+    },
+    {
+      "text": "Buyers grabbed the shares within minutes. And you cannot deliver shares that do not exist. So Mizuho had to pay cash. Nine hundred twelve thousand yen for each one.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "label": "typed price",
+          "value": "¥1"
+        },
+        "right": {
+          "label": "paid back",
+          "value": "¥912,000",
+          "color": "red"
+        },
+        "vs": "→",
+        "source": "Japan Times, Dec 2005"
+      }
+    },
+    {
+      "text": "The first estimate was a loss of twenty-seven billion yen. In the end, it was about forty billion.",
+      "visual": {
+        "type": "bars",
+        "title": "Mizuho's loss",
+        "items": [
+          {
+            "label": "First estimate",
+            "value": 27,
+            "color": "gold"
+          },
+          {
+            "label": "Final loss",
+            "value": 40.7,
+            "color": "red"
+          }
+        ],
+        "prefix": "¥",
+        "suffix": "B",
+        "decimals": 1,
+        "source": "NBC News, Wikipedia"
+      }
+    },
+    {
+      "text": "But then something rare happened. Six big brokerages agreed to give up their windfall, almost seventeen billion yen. And a court made the exchange pay Mizuho more than ten billion.",
+      "visual": {
+        "type": "number",
+        "from": 0,
+        "to": 16.8,
+        "decimals": 1,
+        "prefix": "¥",
+        "suffix": "B",
+        "label": "given up by six brokerages",
+        "color": "green",
+        "source": "Japan Times, Dec 2005"
+      }
+    },
+    {
+      "text": "So the next time a screen asks, are you sure? Read it twice. Mizuho paid a fortune to learn that. Follow for more money explained.",
+      "visual": {
+        "type": "statement",
+        "lines": [
+          "Before you click:",
+          "READ IT",
+          "TWICE."
+        ],
+        "highlight": 2,
+        "color": "gold"
+      }
+    }
+  ]
+}
