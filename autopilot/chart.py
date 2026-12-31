@@ -281,9 +281,12 @@ def render(script_path: Path, out_dir: Path, offline: bool = False) -> Path:
         work = Path(tmp)
         clips, all_words, t0 = [], [], 0.0
         n = len(script["scenes"])
+        # all voices first: if the voice service stays down, fail before the slow 3D render
+        voices = [narrate(s["text"], voice, rate, work, i, offline)
+                  for i, s in enumerate(script["scenes"])]
         for i, scene in enumerate(script["scenes"]):
             print(f"[{vid}] scene {i + 1}/{n}")
-            wav, words, dur = narrate(scene["text"], voice, rate, work, i, offline)
+            wav, words, dur = voices[i]
             if scene["visual"].get("type") in blender3d.TYPES:
                 silent = blender3d.render_clip(scene["visual"], dur, work / f"3d{i:02d}.mp4")
             else:
