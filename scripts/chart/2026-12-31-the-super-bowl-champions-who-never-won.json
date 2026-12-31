@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-31-the-super-bowl-champions-who-never-won",
+  "format": "chart",
+  "title": "The Super Bowl champions who never won",
+  "caption": "The champion shirts nobody in America is allowed to buy 🏈 #money #economics #superbowl #football #didyouknow",
+  "hashtags": ["money", "economics", "superbowl", "football", "didyouknow"],
+  "scenes": [
+    {
+      "text": "One hundred thousand champion shirts and hats, for a team that lost the Super Bowl.",
+      "visual": {"type": "3d_text", "text": "100,000", "metal": "gold", "title": "SHIRTS FOR\nTHE LOSER"}
+    },
+    {
+      "text": "It is real. When the final whistle blows, fans want a champion shirt right now. Not next week. So the shirts have to exist before anybody knows who won.",
+      "visual": {"type": "statement", "lines": ["Fans want it", "the second", "the game ends."], "highlight": 1, "color": "gold"}
+    },
+    {
+      "text": "The solution is simple, and a little crazy. Make them for both teams. One pile sells out. The other pile is wrong forever.",
+      "visual": {"type": "compare", "left": {"label": "winner's pile", "value": "SOLD", "color": "green"}, "right": {"label": "loser's pile", "value": "WRONG", "color": "red"}, "vs": "vs"}
+    },
+    {
+      "text": "The most famous wrong pile came in 2008. The Patriots had won every single game. Stores ordered more than one hundred thousand pieces of perfect season gear. Nineteen wins, zero losses. Then they lost the last game.",
+      "visual": {"type": "title", "top": "Printed: 19-0", "big": "18-1", "bottom": "is what happened", "color": "red", "source": "ESPN"}
+    },
+    {
+      "text": "The size of the pile changes. In 2016, it was only about thirty thousand items.",
+      "visual": {"type": "bars", "title": "Champion gear for the loser", "items": [{"label": "Patriots, 2008 (more than)", "value": 100000, "color": "red"}, {"label": "Panthers, 2016 (about)", "value": 30000, "color": "gold"}], "source": "ESPN, Culture Trip / Good360"}
+    },
+    {
+      "text": "So where does it all go? Until the nineties, it was simply destroyed. Then a charity asked for it. In an average year, it received about two million dollars worth of clothes.",
+      "visual": {"type": "number", "from": 0, "to": 2, "decimals": 1, "prefix": "$", "suffix": "M", "label": "of clothes in an average year", "color": "green", "source": "World Vision via CBS News, KNKX"}
+    },
+    {
+      "text": "But there is one strict rule. The shirts must leave the United States. They have gone to places like Zambia, Romania and Armenia.",
+      "visual": {"type": "statement", "lines": ["Zambia", "Romania", "Armenia", "NOT THE USA"], "highlight": 3, "color": "red", "source": "CBS News, 2011"}
+    },
+    {
+      "text": "Why so strict? A champion shirt for the loser is a collector's item. The charity works hard to keep them off the resale market.",
+      "visual": {"type": "statement", "lines": ["Too wrong to sell.", "Too rare", "TO KEEP HERE."], "highlight": 2, "color": "gold", "source": "Good360"}
+    },
+    {
+      "text": "The next Super Bowl is on February fourteenth. One team will lose. And somewhere far away, they will be champions anyway. Follow for more money explained.",
+      "visual": {"type": "statement", "lines": ["February 14:", "one loser,", "STILL", "CHAMPIONS."], "highlight": 3, "color": "gold", "source": "NFL.com"}
+    }
+  ]
+}

@@ -123,15 +123,15 @@ def narrate(text: str, voice: str, rate: str, workdir: Path, idx: int,
              "-t", f"{dur:.2f}", str(wav)])
         return wav, words, dur
     mp3 = workdir / f"scene{idx:02d}.mp3"
-    for attempt in range(6):
+    for attempt in range(15):
         try:
             words = asyncio.run(_tts(text, voice, rate, mp3))
             break
         except Exception as e:  # the service drops connections now and then
-            if attempt == 5:
+            if attempt == 14:
                 raise
             print(f"  . voice retry {attempt + 1}: {type(e).__name__}")
-            time.sleep(10 * (attempt + 1))
+            time.sleep(min(30, 5 * (attempt + 1)))
     words = _restore_punctuation(words, text)
     # pad a short pause after each scene so cuts don't feel rushed
     run(["ffmpeg", "-y", "-i", str(mp3), "-af", "apad=pad_dur=0.25",
