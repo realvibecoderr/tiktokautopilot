@@ -1,0 +1,45 @@
+{
+  "id": "2027-01-01-the-old-quarter-worth-30-quarters",
+  "format": "chart",
+  "title": "The old quarter worth 30 quarters",
+  "caption": "One date decides if a quarter is worth 25 cents or 30 times more 🪙 #money #economics #silver #coins #didyouknow",
+  "hashtags": ["money", "economics", "silver", "coins", "didyouknow"],
+  "scenes": [
+    {
+      "text": "This quarter says twenty-five cents. The metal inside is worth more than seven dollars.",
+      "visual": {"type": "3d_coin", "label": "25¢", "back": "1964", "metal": "silver", "stamp": false, "cross": false, "title": "THE QUARTER\nWORTH $7"}
+    },
+    {
+      "text": "It looks almost like every other quarter. The secret is the date. If it says 1964 or earlier, the coin is ninety percent silver.",
+      "visual": {"type": "title", "top": "Look at the date:", "big": "1964", "bottom": "or earlier", "color": "gold", "source": "PCGS"}
+    },
+    {
+      "text": "So what changed? In the sixties, silver was getting expensive. By 1965, the silver in one quarter was worth about twenty-three cents. Almost the same as the coin itself.",
+      "visual": {"type": "compare", "left": {"label": "the coin", "value": "25¢"}, "right": {"label": "its silver, 1965", "value": "23¢", "color": "gold"}, "vs": "vs", "source": "0.18084 oz x $1.29 per ounce"}
+    },
+    {
+      "text": "A little higher, and melting money would pay better than spending it. So in July 1965, Congress took the silver out. New quarters became copper and nickel.",
+      "visual": {"type": "statement", "lines": ["July 1965:", "silver out,", "COPPER IN."], "highlight": 2, "color": "red", "source": "Coinage Act of 1965"}
+    },
+    {
+      "text": "People noticed. They kept the old coins and spent the new ones. Economists have a name for that. Bad money drives out good.",
+      "visual": {"type": "statement", "lines": ["Spend the new.", "KEEP THE OLD."], "highlight": 1, "color": "gold", "source": "Gresham's law"}
+    },
+    {
+      "text": "And there were a lot of them. With the date 1964 alone, the Mint made more than one point two billion quarters.",
+      "visual": {"type": "number", "from": 0, "to": 1.26, "decimals": 2, "suffix": "B", "label": "quarters dated 1964", "color": "blue", "source": "PCGS, washingtonquarters.org"}
+    },
+    {
+      "text": "But the value jumps around. In January 2026, silver hit a record, and the metal in one old quarter was worth about twenty-two dollars. By the end of the year, it was under eight.",
+      "visual": {"type": "bars", "title": "Silver in one old quarter", "prefix": "$", "decimals": 2, "items": [{"label": "1965", "value": 0.23, "color": "grey"}, {"label": "January 29, 2026 (record)", "value": 21.99, "color": "red"}, {"label": "December 31, 2026 (about)", "value": 7.6, "color": "gold"}], "source": "0.18084 oz x silver price"}
+    },
+    {
+      "text": "That is still about thirty times the number on the front.",
+      "visual": {"type": "number", "from": 1, "to": 30, "prefix": "", "suffix": "x", "label": "its face value", "color": "green", "source": "silver at about $42, Dec 31, 2026"}
+    },
+    {
+      "text": "At the store, both coins still buy exactly the same thing. The government never changed what a quarter says. It changed what a quarter is. Follow for more money explained.",
+      "visual": {"type": "statement", "lines": ["Same number.", "Same size.", "DIFFERENT", "METAL."], "highlight": 2, "color": "gold"}
+    }
+  ]
+}
