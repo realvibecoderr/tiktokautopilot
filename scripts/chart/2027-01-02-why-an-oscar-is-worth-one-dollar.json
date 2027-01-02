@@ -1,0 +1,45 @@
+{
+  "id": "2027-01-02-why-an-oscar-is-worth-one-dollar",
+  "format": "chart",
+  "title": "Why an Oscar is worth exactly $1",
+  "caption": "The same gold statue can be worth $1 or $861,542. It depends on the year 🏆 #money #economics #oscars #movies #didyouknow",
+  "hashtags": ["money", "economics", "oscars", "movies", "didyouknow"],
+  "scenes": [
+    {
+      "text": "The most famous trophy in the world has an official price. Exactly one dollar.",
+      "visual": {"type": "3d_text", "text": "$1", "metal": "gold", "title": "WHAT AN OSCAR\nIS WORTH"}
+    },
+    {
+      "text": "It is solid bronze, covered in real gold. Making one costs around four hundred dollars, by common estimates. So why can't a winner sell it for more?",
+      "visual": {"type": "compare", "left": {"label": "to make", "value": "~$400"}, "right": {"label": "to sell", "value": "$1", "color": "red"}, "vs": "vs", "source": "press estimates; Academy rules"}
+    },
+    {
+      "text": "Because of a signature. Winners agree that before they sell their Oscar, they must offer it to the Academy first. For one dollar.",
+      "visual": {"type": "statement", "lines": ["Want to sell?", "Academy first.", "FOR $1."], "highlight": 2, "color": "gold", "source": "Academy rules, CBS News"}
+    },
+    {
+      "text": "And it does not end with the winner. The rule also covers the heirs. Your grandmother's Oscar comes with your grandmother's contract.",
+      "visual": {"type": "statement", "lines": ["The heirs", "inherit", "THE RULE."], "highlight": 2, "color": "red", "source": "Academy rules, CBS News"}
+    },
+    {
+      "text": "But there is a gap. The rule started around 1950. Many older Oscars were never covered, and collectors fight over them.",
+      "visual": {"type": "title", "top": "The rule started", "big": "~1950", "bottom": "Older ones can escape.", "color": "gold", "source": "AP, CBS News"}
+    },
+    {
+      "text": "Clark Gable's Oscar sold for over six hundred thousand dollars. Orson Welles' went for eight hundred sixty-one thousand. And in 1999, Michael Jackson paid one and a half million for the Best Picture award of Gone with the Wind.",
+      "visual": {"type": "bars", "title": "Oscars sold at auction", "prefix": "$", "items": [{"label": "Clark Gable (1996)", "value": 607500, "color": "grey"}, {"label": "Orson Welles (2011)", "value": 861542, "color": "blue"}, {"label": "Gone with the Wind (1999)", "value": 1542000, "color": "gold"}], "source": "Guinness World Records, AP, press reports"}
+    },
+    {
+      "text": "The Academy takes this seriously. When heirs wanted to sell an Oscar of silent film star Mary Pickford, it went to court. In 2008, a jury sided with the Academy.",
+      "visual": {"type": "statement", "lines": ["Heirs", "vs. Academy:", "ACADEMY WINS"], "highlight": 2, "color": "red", "source": "NBC Los Angeles, 2008"}
+    },
+    {
+      "text": "Why fight over a one dollar statue? Because an Oscar should be won, not bought. If anyone could buy one, winning one would mean less.",
+      "visual": {"type": "statement", "lines": ["Meant to be won.", "NOT BOUGHT."], "highlight": 1, "color": "gold"}
+    },
+    {
+      "text": "So two golden statues can look almost the same. One is worth a fortune. The other, one dollar. The difference is a signature. Follow for more money explained.",
+      "visual": {"type": "compare", "left": {"label": "signed", "value": "$1", "color": "red"}, "right": {"label": "not signed", "value": "$861,542", "color": "gold"}, "vs": "or"}
+    }
+  ]
+}
