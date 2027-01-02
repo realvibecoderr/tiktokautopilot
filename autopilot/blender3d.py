@@ -43,6 +43,7 @@ RENDER_W, RENDER_H = 720, 1280
 OUT_W, OUT_H = 1080, 1920
 SAMPLES = 16
 MAX_SECONDS = 9.0
+DIGIT_FONT = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 TYPES = {"3d_coin", "3d_text", "3d_bars"}
 
 METALS = {"copper": (1.0, 0.55, 0.32), "gold": (1.0, 0.78, 0.34),
@@ -292,6 +293,9 @@ def _build_and_render(spec_path: str, frame_dir: str) -> None:
         hero = text(body, size, metal(v.get("metal", "gold")), (0, 0, 9), extrude=0.35)
         hero.data.bevel_depth = 0.03
         hero.data.align_y = "BOTTOM"
+        # the built-in font draws "1" as a plain bar that reads like "I"
+        if "1" in body and os.path.exists(DIGIT_FONT):
+            hero.data.font = bpy.data.fonts.load(DIGIT_FONT)
         k(hero, "location", 1, 9.0, 2)
         k(hero, "location", F(0.18), 0.02, 2)
         k(hero, "location", F(0.22), 0.25, 2)
