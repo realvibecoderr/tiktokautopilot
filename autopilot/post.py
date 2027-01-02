@@ -15,6 +15,9 @@ Each JSON is the metadata file that autopilot.render writes next to the MP4.
 The video is uploaded to Buffer's upload service, then a TikTok post is
 created with the caption, the hashtags and the "AI-generated" disclosure.
 
+Story videos (autopilot.story) are invented and do not fit the fact-checked
+explainer account, so they are left out unless --story is given.
+
 --now posts today even if the day is taken (still never a video twice). A
 --time that has already passed today is posted right away.
 
@@ -207,7 +210,10 @@ def waiting(videos: Path = VIDEOS) -> None:
     known = known_texts(channel_posts(*tiktok_channel()))
     for mp4 in sorted(videos.glob("*/*.mp4")):
         meta = mp4.with_suffix(".json")
-        if meta.exists() and caption_text(json.loads(meta.read_text(encoding="utf-8"))) not in known:
+        if not meta.exists():
+            continue
+        data = json.loads(meta.read_text(encoding="utf-8"))
+        if data.get("format") != "story" and caption_text(data) not in known:
             print(meta)
 
 
@@ -224,6 +230,8 @@ def main() -> None:
     ap.add_argument("--now", action="store_true", help="post everything immediately")
     ap.add_argument("--max-days", type=int, default=MAX_DAYS,
                     help="how many days ahead to look for a free day")
+    ap.add_argument("--story", action="store_true",
+                    help="also post story videos (invented stories, see autopilot.story)")
     args = ap.parse_args()
 
     org_id, channel_id = tiktok_channel()
@@ -234,6 +242,9 @@ def main() -> None:
     busy = busy_days(posts)
     for mpath in map(Path, args.meta):
         meta = json.loads(mpath.read_text(encoding="utf-8"))
+        if meta.get("format") == "story" and not args.story:
+            print(json.dumps({"id": meta.get("id"), "skipped": "story video, needs --story"}), flush=True)
+            continue
         text = caption_text(meta)
         if text in known:
             print(json.dumps({"id": meta.get("id"), "skipped": "already in Buffer"}), flush=True)
